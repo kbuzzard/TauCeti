@@ -95,11 +95,9 @@ noncomputable def pointsEquiv :
   have hh (x) : h x = F.equiv.restrictPointsMulEquiv ℂ x := by
     ext a
     simp [h]
-  { F.equiv.restrictPointsMulEquiv ℂ with
-    continuous_toFun := h.continuous.congr hh
-    continuous_invFun := h.symm.continuous.congr fun x ↦ by
-      refine (F.equiv.restrictPointsMulEquiv ℂ).eq_symm_apply.mpr ?_
-      rw [← hh, Homeomorph.apply_symm_apply] }
+  (F.equiv.restrictPointsMulEquiv ℂ).toContinuousMulEquiv fun s ↦ by
+    rw [← funext hh]
+    exact h.isOpen_preimage
 
 /-- The restriction of a complex point to the real coordinate ring evaluates it on the elements
 `1 ⊗ a` of the complexification. -/

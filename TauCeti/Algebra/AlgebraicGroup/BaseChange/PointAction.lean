@@ -44,6 +44,16 @@ def restrictPointsMulEquiv : WithConv (B →ₐ[K] R) ≃* WithConv (A →ₐ[k]
   (e.mapDomainMulEquiv (A := R)).trans
     (TauCeti.AlgHom.baseChangePointsMulEquiv (k := k) (K := K) (A := A) (R := R)).symm
 
+@[simp] theorem restrictPointsMulEquiv_refl :
+    (BialgEquiv.refl K (K ⊗[k] A)).restrictPointsMulEquiv R =
+      (TauCeti.AlgHom.baseChangePointsMulEquiv (k := k) (K := K) (A := A) (R := R)).symm := by
+  ext x a
+  rw [restrictPointsMulEquiv, MulEquiv.trans_apply,
+    TauCeti.AlgHom.baseChangePointsMulEquiv_symm_apply,
+    TauCeti.AlgHom.baseChangePointsMulEquiv_symm_apply,
+    mapDomainMulEquiv_apply, BialgHom.mapDomain_apply_apply, BialgEquiv.coe_toBialgHom,
+    BialgEquiv.refl_apply]
+
 variable {R}
 
 @[simp] theorem restrictPointsMulEquiv_apply (x : WithConv (B →ₐ[K] R)) (a : A) :
@@ -56,36 +66,34 @@ variable {R}
 @[simp] theorem restrictPointsMulEquiv_symm_apply_tmul (y : WithConv (A →ₐ[k] R))
     (r : K) (a : A) :
     ((e.restrictPointsMulEquiv R).symm y).ofConv (e (r ⊗ₜ[k] a)) = r • y.ofConv a := by
-  have hr : r ⊗ₜ[k] a = r • ((1 : K) ⊗ₜ[k] a) := by
-    rw [TensorProduct.smul_tmul', smul_eq_mul, mul_one]
-  rw [hr, map_smul, map_smul, ← restrictPointsMulEquiv_apply, MulEquiv.apply_symm_apply]
+  rw [TensorProduct.tmul_eq_smul_one_tmul r a, map_smul, map_smul,
+    ← restrictPointsMulEquiv_apply, MulEquiv.apply_symm_apply]
 
 end
 
 /-- Evaluation on the elements defined over the base determines a point. -/
-theorem point_ext {R : Type*} [CommSemiring R] [Algebra K R] {x y : WithConv (B →ₐ[K] R)}
+theorem point_ext {R : Type*} [Semiring R] [Algebra K R] {x y : WithConv (B →ₐ[K] R)}
     (h : ∀ a : A, x.ofConv (e (1 ⊗ₜ[k] a)) = y.ofConv (e (1 ⊗ₜ[k] a))) : x = y := by
   let : Algebra k R := Algebra.compHom R (algebraMap k K)
   let : IsScalarTower k K R := IsScalarTower.of_algebraMap_eq' rfl
-  apply (e.restrictPointsMulEquiv R).injective
-  ext a
-  simpa only [restrictPointsMulEquiv_apply] using h a
+  have he : x.ofConv.comp e.toAlgEquiv.toAlgHom = y.ofConv.comp e.toAlgEquiv.toAlgHom := by
+    apply Algebra.TensorProduct.ext_ring
+    exact AlgHom.ext h
+  apply WithConv.ofConv_injective
+  exact AlgHom.ext (e.surjective.forall.mpr fun z ↦ DFunLike.congr_fun he z)
 
 variable (R : Type*) [CommSemiring R] [Algebra K R] [Algebra k R] [IsScalarTower k K R]
 
 /-- The action on the model transported from the scalar action on the original points. -/
-def scalarActionOnPoints : (R ≃ₐ[k] R) →* MulAut (WithConv (B →ₐ[K] R)) where
-  toFun σ := (e.restrictPointsMulEquiv R).mulAutCongr.symm (AlgEquiv.mapValueMulEquiv σ)
-  map_one' := by
-    rw [← map_one (e.restrictPointsMulEquiv R).mulAutCongr.symm]
-    congr 1
-    ext x a
-    simp [AlgEquiv.mapValueMulEquiv_apply, AlgHom.mapValue_apply]
-  map_mul' σ τ := by
+def scalarActionOnPoints : (R ≃ₐ[k] R) →* MulAut (WithConv (B →ₐ[K] R)) :=
+  MonoidHom.mk' (fun σ ↦
+    (e.restrictPointsMulEquiv R).mulAutCongr.symm (AlgEquiv.mapValueMulEquiv σ)) fun σ τ ↦ by
     rw [← map_mul]
     congr 1
-    ext x a
-    simp [AlgEquiv.mapValueMulEquiv_apply, AlgHom.mapValue_apply]
+    ext x : 1
+    rw [MulAut.mul_apply, AlgEquiv.mapValueMulEquiv_apply, AlgEquiv.mapValueMulEquiv_apply,
+      AlgEquiv.mapValueMulEquiv_apply, AlgHom.mapValue_mapValue]
+    rfl
 
 variable {R}
 
@@ -95,7 +103,7 @@ postcomposition on values. -/
     (x : WithConv (B →ₐ[K] R)) :
     e.restrictPointsMulEquiv R (e.scalarActionOnPoints R σ x) =
       AlgEquiv.mapValueMulEquiv σ (e.restrictPointsMulEquiv R x) := by
-  rw [scalarActionOnPoints, MonoidHom.coe_mk, OneHom.coe_mk,
+  rw [scalarActionOnPoints, MonoidHom.mk'_apply,
     MulEquiv.mulAutCongr_symm_apply_apply, MulEquiv.apply_symm_apply]
 
 /-- The action is determined by applying the scalar automorphism to each value on the
@@ -126,9 +134,8 @@ theorem scalarActionOnPoints_mapValue {S : Type*} [CommSemiring S] [Algebra K S]
     (x : WithConv (B →ₐ[K] R)) (r : K) (a : A) :
     (e.scalarActionOnPoints R σ x).ofConv (e (r ⊗ₜ[k] a)) =
       r • σ (x.ofConv (e (1 ⊗ₜ[k] a))) := by
-  have hr : r ⊗ₜ[k] a = r • ((1 : K) ⊗ₜ[k] a) := by
-    rw [TensorProduct.smul_tmul', smul_eq_mul, mul_one]
-  rw [hr, map_smul, map_smul, scalarActionOnPoints_apply_one_tmul]
+  rw [TensorProduct.tmul_eq_smul_one_tmul r a, map_smul, map_smul,
+    scalarActionOnPoints_apply_one_tmul]
 
 /-- On a tensor product the formula applies directly to the embedded algebra. -/
 theorem scalarActionOnPoints_refl_apply_one_tmul (σ : R ≃ₐ[k] R)
