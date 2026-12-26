@@ -53,7 +53,7 @@ theorem ker_baseChangeMap_coordinateInl_le_ker
   let : CommRing B := (algebraMap K B).commSemiringToCommRing
   change RingHom.ker (Algebra.TensorProduct.map (AlgHom.id k K) (D).coordinateInl.hom.toAlgHom :
     K ⊗[k] (D).coordinateHopfAlgebra →+* K ⊗[k] H) ≤ _
-  rw [Algebra.TensorProduct.lTensor_ker _ (coordinateInl_surjective a),
+  rw [Algebra.TensorProduct.lTensor_ker _ (D).coordinateInl_surjective,
     Ideal.map_le_iff_le_comap]
   -- Factor the quotient point over the original base. Right exactness then suffices,
   -- even when the change of scalars is not flat.
@@ -107,7 +107,7 @@ theorem identityComponentHopfIdeal_toIdeal_eq_ker_baseChangeMap_coordinateInl_if
     rw [show I.toIdeal = _ from h] at hI
     let e := RingHom.quotientKerEquivOfSurjective
       (f := (baseChangeMap (K := K) (D).coordinateInl).hom.toAlgHom.toRingHom)
-      (baseChangeMap_surjective (D).coordinateInl (coordinateInl_surjective a))
+      (baseChangeMap_surjective (D).coordinateInl (D).coordinateInl_surjective)
     exact (PrimeSpectrum.homeomorphOfRingEquiv e).connectedSpace_iff.mp hI
   intro h
   refine le_antisymm (identityComponentHopfIdeal_toIdeal_le_ker_of_connected
