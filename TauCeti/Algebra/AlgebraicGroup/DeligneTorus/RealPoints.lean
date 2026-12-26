@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.DeligneTorus.Coordinate
 import TauCeti.Algebra.AlgebraicGroup.MultiplicativeGroup.WeilRestriction.Connected
+import TauCeti.Algebra.TensorProduct.BaseChange
 import TauCeti.LinearAlgebra.TensorProduct.Separation
 import TauCeti.RingTheory.WeilRestriction.Smooth
 import TauCeti.Topology.Algebra.PointTopology.Smooth.Group.ZariskiDense
@@ -50,17 +51,11 @@ theorem eq_zero_of_forall_realPoint_eq_zero (x : ℂ ⊗[ℝ] S)
     rw [← HopfIdeal.mem_bot (R := ℝ), ← hd, HopfIdeal.mem_vanishingIdeal]
     exact fun f ↦ hs f.val
   · intro f
-    suffices LinearMap.tensorComponent f.ofConv.toLinearMap x =
-        AlgHom.liftEquiv ℝ ℂ S ℂ (AlgHom.mapValue (Algebra.ofId ℝ ℂ) f).ofConv x by
-      exact this.trans (h f)
-    clear h
-    induction x using TensorProduct.inductionOn with
-    | add x y hx hy => rw [map_add, map_add, hx, hy]
-    | tmul z s =>
-      rw [LinearMap.tensorComponent_tmul, AlgHom.liftEquiv_tmul,
-        AlgHom.coe_toLinearMap, AlgHom.mapValue_apply, WithConv.ofConv_toConv,
-        AlgHom.comp_apply, Algebra.ofId_apply,
-        Algebra.smul_def, smul_eq_mul, mul_comm]
+    rw [LinearMap.tensorComponent_eq_liftBaseChange]
+    have e := h f
+    rw [← AlgHom.coe_toLinearMap, AlgHom.liftEquiv_toLinearMap, AlgHom.mapValue_apply,
+      WithConv.ofConv_toConv] at e
+    exact e
 
 /-- Two `ℂ`-algebra maps to the complexified coordinate ring of the Deligne torus are equal
 if their specializations at every real point agree. For commutative `A` this determines an
