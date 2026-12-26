@@ -191,13 +191,9 @@ theorem isUnramifiedWeilMatch_congr_lift {F' : WeilGroup K}
 @[simp]
 theorem isUnramifiedWeilMatch_smul_iff (y : H) :
     IsUnramifiedWeilMatch hμ hF t (y • c) ↔ IsUnramifiedWeilMatch hμ hF t c := by
-  have horb (d : CrossedCocycle μ) :
-      IsUnramifiedWeilMatch hμ hF t d ↔
-        ∃ d' ∈ MulAction.orbit H d, (d'.comap (weilToAbsolute K)).toSemidirectHom =
-          unramifiedWeilParameter hμ hF t := by
-    rw [isUnramifiedWeilMatch_def]
-    simp only [MulAction.mem_orbit_iff, exists_exists_eq_and]
-  rw [horb, horb, MulAction.orbit_smul]
+  simp only [isUnramifiedWeilMatch_def, smul_smul]
+  symm
+  exact (mul_right_surjective y).exists
 
 /-- Matching depends only on the twisted conjugacy class of the prescribed point
 over geometric Frobenius. -/
