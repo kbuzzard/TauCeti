@@ -7,10 +7,9 @@ module
 
 public import Mathlib.RepresentationTheory.Invariants
 public import TauCeti.RepresentationTheory.GKModule.Hom
-public import TauCeti.RepresentationTheory.GKModule.Irreducible
+public import TauCeti.RepresentationTheory.GKModule.Irreducible.Basic
 public import TauCeti.RepresentationTheory.Smooth.Basic
 import Mathlib.Algebra.Lie.IdealOperations
-import TauCeti.RepresentationTheory.Intertwining
 
 /-!
 # Commuting actions on a `(𝔤, K)`-module
@@ -137,6 +136,17 @@ theorem _root_.Representation.IsIntertwiningMap.comp_gkModuleHom {q : N.Hom P} {
   rw [LieModuleHom.coe_toLinearMap, Hom.coe_toLieModuleHom, Hom.coe_comp]
   exact h.trans (hq.isIntertwining g) v
 
+/-- A joint intertwiner with image in a stable submodule intertwines the restricted action. -/
+theorem _root_.Representation.IsIntertwiningMap.codRestrict_gkModuleHom {f : M.Hom N}
+    (hf : A.ρ.IsIntertwiningMap B.ρ f.toLieModuleHom.toLinearMap)
+    {U : GKSubmodule N} (hU : B.IsStable U) (h : ∀ v, f v ∈ U) :
+    A.ρ.IsIntertwiningMap (B.submodule U hU).ρ (f.codRestrict U h).toLieModuleHom.toLinearMap := by
+  refine ⟨fun g v ↦ ?_⟩
+  apply Subtype.ext
+  simp only [LieModuleHom.coe_toLinearMap, Hom.coe_toLieModuleHom,
+    submodule_ρ_apply_coe, Hom.codRestrict_apply_coe]
+  exact hf.isIntertwining g v
+
 /-- The image of a joint intertwiner is stable under the additional action. -/
 theorem _root_.Representation.IsIntertwiningMap.isStable_range {f : M.Hom N}
     (hf : A.ρ.IsIntertwiningMap B.ρ f.toLieModuleHom.toLinearMap) :
@@ -243,12 +253,8 @@ theorem isSubquotientOf_of_injective (q : N.Hom P)
     apply Subtype.ext
     exact q.codRestrict_apply_coe _ _ w
   have hs := hq.isStable_range
-  have h : B.ρ.IsIntertwiningMap (C.submodule q.range hs).ρ i.toLieModuleHom.toLinearMap := by
-    refine ⟨fun g w ↦ ?_⟩
-    apply Subtype.ext
-    simp only [LieModuleHom.coe_toLinearMap, Hom.coe_toLieModuleHom, i,
-      submodule_ρ_apply_coe, Hom.codRestrict_apply_coe]
-    exact hq.isIntertwining g w
+  have h : B.ρ.IsIntertwiningMap (C.submodule q.range hs).ρ i.toLieModuleHom.toLinearMap :=
+    hq.codRestrict_gkModuleHom hs (fun w ↦ Hom.mem_range.mpr ⟨w, rfl⟩)
   exact ⟨_, hs, i.inverse hi', isIntertwiningMap_inverse i h hi', (i.inverse_bijective hi').2⟩
 
 /-- Every stable submodule occurs as a joint subquotient. -/
@@ -283,16 +289,14 @@ theorem IsSubquotientOf.trans (h : B.IsSubquotientOf A) (h' : A.IsSubquotientOf 
     have hr (v : (U.comap q).toLieSubmodule) : r v ∈ U := by
       simp only [r, Hom.comp_apply, GKSubmodule.coe_incl]
       exact GKSubmodule.mem_comap.mp v.property
-    refine ⟨_, hq.isStable_comap hU, r.codRestrict U hr, ⟨fun g v ↦ ?_⟩, ?_⟩
-    · apply Subtype.ext
-      simp only [LieModuleHom.coe_toLinearMap, Hom.coe_toLieModuleHom, Hom.codRestrict_apply_coe,
-        submodule_ρ_apply_coe, r, Hom.comp_apply, GKSubmodule.coe_incl]
-      exact hq.isIntertwining g v.val
-    · intro u
-      obtain ⟨t, ht⟩ := sq u.val
-      have ht' : t ∈ U.comap q := GKSubmodule.mem_comap.mpr (ht.symm ▸ u.property)
-      refine ⟨⟨t, ht'⟩, Subtype.ext ?_⟩
-      simpa only [Hom.codRestrict_apply_coe, r, Hom.comp_apply, GKSubmodule.coe_incl] using ht
+    have hs := hq.isStable_comap hU
+    have hi := (C.submodule T hT).isIntertwiningMap_incl (U.comap q) hs
+    refine ⟨_, hs, r.codRestrict U hr, (hq.comp_gkModuleHom hi).codRestrict_gkModuleHom hU hr, ?_⟩
+    intro u
+    obtain ⟨t, ht⟩ := sq u.val
+    have ht' : t ∈ U.comap q := GKSubmodule.mem_comap.mpr (ht.symm ▸ u.property)
+    refine ⟨⟨t, ht'⟩, Subtype.ext ?_⟩
+    simpa only [Hom.codRestrict_apply_coe, r, Hom.comp_apply, GKSubmodule.coe_incl] using ht
   exact (hpre.of_injective T.incl (C.isIntertwiningMap_incl T hT)
     T.incl_injective).of_surjective f hf sf
 
