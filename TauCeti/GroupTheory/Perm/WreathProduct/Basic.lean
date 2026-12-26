@@ -8,9 +8,11 @@ module
 public import Mathlib.Algebra.Group.PUnit
 public import Mathlib.Data.Finite.Perm
 public import Mathlib.Data.Matrix.Mul
-public import Mathlib.GroupTheory.SemidirectProduct
 public import TauCeti.Algebra.Group.Action.End
+public import TauCeti.GroupTheory.SemidirectProduct
 
+import Mathlib.Algebra.BigOperators.Pi
+import Mathlib.Algebra.Group.Pi.Hom
 import Mathlib.Algebra.Group.Subgroup.Finite
 import Mathlib.Data.Int.Order.Units
 import Mathlib.GroupTheory.Index
@@ -336,19 +338,18 @@ variable (C : Type*) [CommGroup C] (κ : Type*) [Fintype κ]
 /-- For a commutative base group `C`, the product of the base coordinates is a homomorphism
 `C ≀ Sym(κ) →* C`, since the top permutation only reorders the factors. For `C = ℤˣ` it sends a
 signed permutation to the product of its signs. -/
-def baseProd : WreathProduct C κ →* C where
-  toFun w := ∏ i, w.left i
-  map_one' := by simp
-  map_mul' a b := by
-    simp only [PermutationWreathProduct.mul_left, Finset.prod_mul_distrib, Equiv.Perm.smul_def]
-    rw [Equiv.prod_comp a.right⁻¹ b.left]
+def baseProd : WreathProduct C κ →* C :=
+  SemidirectProduct.liftOfInvariant (∏ i, Pi.evalMonoidHom (fun _ : κ ↦ C) i) fun g x ↦ by
+    simp only [_root_.prod_apply, Pi.evalMonoidHom_apply,
+      mulAutArrow_apply_apply_eq_apply_inv_smul, Equiv.Perm.smul_def]
+    exact Equiv.prod_comp g⁻¹ x
 
 variable {C κ}
 
 /-- The base product of a wreath-product element is the product of its base coordinates. -/
 @[simp]
-theorem baseProd_apply (w : WreathProduct C κ) : baseProd C κ w = ∏ i, w.left i :=
-  (rfl)
+theorem baseProd_apply (w : WreathProduct C κ) : baseProd C κ w = ∏ i, w.left i := by
+  simp [baseProd]
 
 /-- Over a nonempty index type the base product is surjective: an element supported on one
 coordinate maps to its value there. -/
