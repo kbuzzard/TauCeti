@@ -6,6 +6,7 @@ Authors: The Tau Ceti contributors
 module
 
 public import Mathlib.RingTheory.Bialgebra.Quotient
+import TauCeti.Algebra.Bialgebra.Hom.Descend
 
 /-!
 # The universal property of a bialgebra quotient
@@ -38,8 +39,8 @@ of a `TauCeti.HopfIdeal`, use `Bialgebra.Quotient.liftBialgHom I.toIdeal` direct
 ## References
 
 The construction descends an algebra homomorphism through the algebra quotient
-`Ideal.Quotient.liftₐ` and upgrades it to a bialgebra morphism via `BialgHom.ofAlgHom`, on top of
-Mathlib's quotient bialgebra machinery (`Mathlib.RingTheory.Bialgebra.Quotient`).
+`Ideal.Quotient.liftₐ`. The surjectivity of the quotient map allows
+`BialgHom.ofCompOfSurjective` to promote it to a bialgebra morphism.
 -/
 
 public section
@@ -78,27 +79,17 @@ instance instRingHomSurjectiveMkBialgHom :
 quotient bialgebra `H ⧸ J`. -/
 noncomputable def liftBialgHom (f : H →ₐc[R] K)
     (hf : J ≤ RingHom.ker f.toAlgHom.toRingHom) : H ⧸ J →ₐc[R] K :=
-  BialgHom.ofAlgHom
+  (mkBialgHom J).ofCompOfSurjective (mkBialgHom_surjective J) f
     (Ideal.Quotient.liftₐ J f.toAlgHom
       fun _ ha ↦ (RingHom.mem_ker (f := f.toAlgHom.toRingHom)).mp (hf ha))
-    (by
-      apply Ideal.Quotient.algHom_ext R
-      simp only [AlgHom.comp_assoc, Ideal.Quotient.liftₐ_comp]
-      simpa only [mkBialgHom_toAlgHom] using
-        f.counitAlgHom_comp.trans (mkBialgHom (R := R) J).counitAlgHom_comp.symm)
-    (by
-      apply Ideal.Quotient.algHom_ext R
-      simp only [AlgHom.comp_assoc, Ideal.Quotient.liftₐ_comp]
-      rw [← mkBialgHom_toAlgHom J, ← (mkBialgHom (R := R) J).map_comp_comulAlgHom]
-      rw [← AlgHom.comp_assoc, ← Algebra.TensorProduct.map_comp]
-      simp only [mkBialgHom_toAlgHom, Ideal.Quotient.liftₐ_comp]
-      exact f.map_comp_comulAlgHom)
+    (by rw [mkBialgHom_toAlgHom, Ideal.Quotient.liftₐ_comp])
 
 /-- The quotient lift, evaluated on a quotient class. -/
 @[simp]
 theorem liftBialgHom_mk (f : H →ₐc[R] K)
     (hf : J ≤ RingHom.ker f.toAlgHom.toRingHom) (h : H) :
     liftBialgHom J f hf (Ideal.Quotient.mk J h) = f h := by
+  rw [liftBialgHom, BialgHom.ofCompOfSurjective_apply, Ideal.Quotient.liftₐ_apply]
   rfl
 
 /-- The quotient lift composed with the quotient map is the original bialgebra morphism. -/
@@ -112,8 +103,12 @@ theorem liftBialgHom_comp_mkBialgHom (f : H →ₐc[R] K)
 /-- The quotient lift is injective when the ideal contains the kernel of the morphism. -/
 theorem liftBialgHom_injective (f : H →ₐc[R] K)
     (hf : J ≤ RingHom.ker f.toAlgHom.toRingHom) (hJ : RingHom.ker f.toAlgHom.toRingHom ≤ J) :
-    Function.Injective (liftBialgHom J f hf) :=
-  RingHom.lift_injective_of_ker_le_ideal J (f := f.toAlgHom.toRingHom) (fun _ ha ↦ hf ha) hJ
+    Function.Injective (liftBialgHom J f hf) := by
+  intro x y hxy
+  rw [liftBialgHom, BialgHom.ofCompOfSurjective_apply,
+    BialgHom.ofCompOfSurjective_apply] at hxy
+  exact RingHom.lift_injective_of_ker_le_ideal J (f := f.toAlgHom.toRingHom)
+    (fun _ ha ↦ hf ha) hJ hxy
 
 /-- A bialgebra morphism out of the quotient is determined by its precomposition with the
 quotient map. -/
