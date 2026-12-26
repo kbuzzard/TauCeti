@@ -68,9 +68,8 @@ theorem complexLeftInvariantDerivation_one_tmul_apply (X : GroupLieAlgebra I G)
   have h : (tangentToLeftInvariantDerivation X).toDerivation =
       vectorFieldDerivation Y := by
     ext b y
-    rw [LeftInvariantDerivation.coe_derivation, tangentToLeftInvariantDerivation_apply,
-      ContMDiffSection.vectorFieldDerivation_apply_apply]
-    rfl
+    simp only [LeftInvariantDerivation.coe_derivation, tangentToLeftInvariantDerivation_apply,
+      ContMDiffSection.vectorFieldDerivation_apply_apply, Y, ContMDiffSection.coeFn_mk]
   rw [h]
   exact ContMDiffSection.complexify_vectorFieldDerivation_apply_apply Y a x
 

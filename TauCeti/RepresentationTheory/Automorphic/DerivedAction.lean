@@ -122,9 +122,10 @@ theorem inclusion_representationOnLevel (J : OpenSubgroup D)
   simp only [Subalgebra.coe_inclusion, representationOnLevel, AlgHom.comp_apply,
     AlgEquiv.coe_toAlgHom, LinearEquiv.conjAlgEquiv_apply, LinearMap.comp_apply,
     LinearEquiv.coe_toLinearMap, Submodule.comapSubtypeEquivOfLe_apply_coe]
-  -- Membership in the comap is membership of the underlying function at level J.
+  -- The action restricts to a submodule, but the functions here are subtypes of the
+  -- corresponding subalgebras. Plain rw does not unfold the coercion through toSubmodule.
   erw [AlgHom.coe_restrictEnd_apply, Submodule.comapSubtypeEquivOfLe_symm_apply]
-  -- The two subtype inclusions have the same underlying function.
+  -- Both the submodule subtype and Subalgebra.inclusion now project to the same function.
   rfl
 
 /-- The enveloping action on a fixed level agrees with the ambient action on functions. -/
