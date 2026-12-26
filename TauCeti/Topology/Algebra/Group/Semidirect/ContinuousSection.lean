@@ -40,8 +40,9 @@ variable {Γ Q : Type*} [Monoid Γ] [Group Q] [TopologicalSpace Γ] [Topological
 abbrev ContinuousLift (β : Q →* MulAut H) (η : Γ →ₜ* Q) :=
   {s : Γ →ₜ* (H ⋊[β] Q) // rightHom.comp s.toMonoidHom = η.toMonoidHom}
 
-/-- The first coordinate of a lift is a continuous crossed cocycle and
-determines the entire homomorphism. -/
+/-- Continuous crossed cocycles for the pullback action `β ∘ η` correspond to
+continuous lifts of `η`. The lift of `c` sends `g` to `(c g, η g)`, and the inverse
+takes the first coordinate. -/
 def ContinuousLift.equiv (β : Q →* MulAut H) (η : Γ →ₜ* Q) :
     {c : CrossedCocycle (β.comp (η : Γ →* Q)) // Continuous c} ≃ ContinuousLift β η where
   toFun c :=
