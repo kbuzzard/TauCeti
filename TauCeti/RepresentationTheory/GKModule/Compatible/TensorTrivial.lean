@@ -34,18 +34,6 @@ variable {k L : Type*} [NontriviallyNormedField k] [NormedAlgebra ℝ k] [LieRin
 
 local notation "T" => TrivialLieModule k L U
 
-/-- Both the differential of the constant action and the Lie action vanish. -/
-theorem isCompatible_trivial : (trivial Ad U).IsCompatible ι := by
-  constructor
-  · intro f u
-    simp only [trivial_ρ_apply]
-    exact contMDiff_const
-  · intro f u X
-    rw [show (fun g ↦ f ((trivial Ad U).ρ g u)) = fun _ : K ↦ f u by
-      simp only [trivial_ρ_apply], trivial_lie_zero, map_zero]
-    exact (DFunLike.congr_fun mfderiv_const X).trans
-      (zero_apply (F := TangentSpace I (1 : K) →L[ℝ] k) X)
-
 /-- Compatibility passes to tensor products with arbitrary trivial factors. -/
 theorem IsCompatible.tensorTrivial (h : M.IsCompatible ι) (U : Type*)
     [AddCommGroup U] [Module k U] : (M.tensorTrivial U).IsCompatible ι := by
@@ -53,6 +41,7 @@ theorem IsCompatible.tensorTrivial (h : M.IsCompatible ι) (U : Type*)
   exact h.tensor isCompatible_trivial
 
 /-- A nonzero trivial tensor factor also reflects compatibility. -/
+@[simp]
 theorem isCompatible_tensorTrivial_iff [Nontrivial U] :
     (M.tensorTrivial U).IsCompatible ι ↔ M.IsCompatible ι := by
   refine ⟨fun h ↦ ?_, fun h ↦ h.tensorTrivial U⟩

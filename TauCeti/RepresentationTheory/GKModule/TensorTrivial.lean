@@ -101,6 +101,13 @@ variable {M}
 
 local notation "T'" => TrivialLieModule k L U'
 
+/-- Morphisms from a tensor product with a trivial factor are determined on pure tensors. -/
+@[ext]
+theorem Hom.tensorTrivial_ext {φ ψ : (M.tensorTrivial U).Hom N}
+    (h : ∀ v u, φ (v ⊗ₜ[k] u) = ψ (v ⊗ₜ[k] u)) : φ = ψ := by
+  unfold GKModule.tensorTrivial at φ ψ
+  exact Hom.tensor_ext h
+
 variable (Ad) in
 /-- Regard a linear map as a morphism of trivial (𝔤, K)-modules. -/
 def Hom.trivial (f : U →ₗ[k] U') : (trivial Ad U).Hom (trivial Ad U') where

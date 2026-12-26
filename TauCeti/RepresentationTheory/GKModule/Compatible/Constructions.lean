@@ -7,7 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.GKModule.Compatible
 public import TauCeti.RepresentationTheory.GKModule.Hom
-public import TauCeti.RepresentationTheory.GKModule.Tensor
+public import TauCeti.RepresentationTheory.GKModule.TensorTrivial
 public import TauCeti.RepresentationTheory.GKModule.Twist
 import TauCeti.LinearAlgebra.Dual.Lemmas
 import TauCeti.LinearAlgebra.TensorProduct.Separation
@@ -106,6 +106,14 @@ private theorem isCompatible_iff_hasDifferential :
       HasDifferential (I := I) (fun g ↦ f (M.ρ g v)) fun X ↦ f ⁅ι X, v⁆ :=
   ⟨fun h f v ↦ ⟨h.contMDiff f v, h.mfderiv_apply f v⟩,
     fun h ↦ ⟨fun f v ↦ (h f v).1, fun f v ↦ (h f v).2⟩⟩
+
+/-- Both the differential of the constant action and the Lie action vanish. -/
+@[simp]
+theorem isCompatible_trivial {U : Type*} [AddCommGroup U] [Module k U] :
+    (trivial Ad U).IsCompatible ι := by
+  refine isCompatible_iff_hasDifferential.2 fun f u ↦ ?_
+  simp only [trivial_ρ_apply, trivial_lie_zero, map_zero]
+  exact HasDifferential.const (f u)
 
 /-- **Compatibility may be checked on a spanning set** of vectors. -/
 theorem IsCompatible.of_span_eq_top {S : Set V} (hS : Submodule.span k S = ⊤)

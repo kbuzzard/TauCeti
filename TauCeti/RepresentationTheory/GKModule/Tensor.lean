@@ -63,14 +63,11 @@ variable {M N}
 def Hom.tensor (q : M.Hom M') (r : N.Hom N') : (M.tensor N).Hom (M'.tensor N') where
   toLieModuleHom := TensorProduct.LieModule.map q.toLieModuleHom r.toLieModuleHom
   map_ρ a x := by
-    have e := (q.toIntertwiningMap.tensor r.toIntertwiningMap).isIntertwining' a
-    have hq : q.toIntertwiningMap.toLinearMap = q.toLieModuleHom.toLinearMap :=
-      LinearMap.ext fun v ↦ congrFun q.coe_toIntertwiningMap v
-    have hr : r.toIntertwiningMap.toLinearMap = r.toLieModuleHom.toLinearMap :=
-      LinearMap.ext fun w ↦ congrFun r.coe_toIntertwiningMap w
-    rw [Representation.IntertwiningMap.toLinearMap_tensor, hq, hr] at e
-    -- The Lie module tensor map has underlying linear map given by TensorProduct.map.
-    exact LinearMap.congr_fun e x
+    induction x using TensorProduct.inductionOn with
+    | tmul v w =>
+      rw [tensor_ρ_apply_tmul, TensorProduct.LieModule.map_tmul, q.map_ρ, r.map_ρ,
+        TensorProduct.LieModule.map_tmul, tensor_ρ_apply_tmul]
+    | add x y hx hy => rw [map_add, map_add, hx, hy, map_add, map_add]
 
 @[simp]
 theorem Hom.tensor_tmul (q : M.Hom M') (r : N.Hom N') (v : V) (w : W) :
@@ -87,13 +84,23 @@ theorem Hom.tensor_bijective {q : M.Hom M'} {r : N.Hom N'} (hq : Function.Biject
   rw [← Hom.coe_toLieModuleHom, ← LieModuleHom.coe_toLinearMap] at hq hr
   exact TensorProduct.map_bijective hq hr
 
+/-- Morphisms out of a tensor product agree if they agree on pure tensors. -/
+@[ext]
+theorem Hom.tensor_ext {φ ψ : (M.tensor N).Hom M'}
+    (h : ∀ v w, φ (v ⊗ₜ[k] w) = ψ (v ⊗ₜ[k] w)) : φ = ψ := by
+  have e : φ.toLieModuleHom.toLinearMap = ψ.toLieModuleHom.toLinearMap := by
+    apply TensorProduct.ext'
+    simp only [LieModuleHom.coe_toLinearMap, Hom.coe_toLieModuleHom]
+    exact h
+  refine Hom.ext fun x ↦ ?_
+  rw [← Hom.coe_toLieModuleHom, ← Hom.coe_toLieModuleHom ψ, ← LieModuleHom.coe_toLinearMap,
+    e, LieModuleHom.coe_toLinearMap, Hom.coe_toLieModuleHom]
+
 @[simp]
 theorem Hom.tensor_id (M : GKModule Ad V) (N : GKModule Ad W) :
     (Hom.id M).tensor (Hom.id N) = Hom.id (M.tensor N) := by
-  refine Hom.ext fun x ↦ ?_
-  induction x using TensorProduct.inductionOn with
-  | tmul v w => rw [tensor_tmul, id_apply, id_apply, id_apply]
-  | add x y hx hy => rw [map_add, map_add, hx, hy]
+  refine Hom.tensor_ext fun v w ↦ ?_
+  rw [tensor_tmul, id_apply, id_apply, id_apply]
 
 variable {V'' : Type*} [AddCommGroup V''] [Module k V''] [LieRingModule L V''] [LieModule k L V'']
   {W'' : Type*} [AddCommGroup W''] [Module k W''] [LieRingModule L W''] [LieModule k L W'']
@@ -101,9 +108,7 @@ variable {V'' : Type*} [AddCommGroup V''] [Module k V''] [LieRingModule L V''] [
 
 theorem Hom.tensor_comp (q : M.Hom M') (q' : M'.Hom M'') (r : N.Hom N') (r' : N'.Hom N'') :
     (q'.tensor r').comp (q.tensor r) = (q'.comp q).tensor (r'.comp r) := by
-  refine Hom.ext fun x ↦ ?_
-  induction x using TensorProduct.inductionOn with
-  | tmul v w => rw [comp_apply, tensor_tmul, tensor_tmul, tensor_tmul, comp_apply, comp_apply]
-  | add x y hx hy => rw [map_add, map_add, hx, hy]
+  refine Hom.tensor_ext fun v w ↦ ?_
+  rw [comp_apply, tensor_tmul, tensor_tmul, tensor_tmul, comp_apply, comp_apply]
 
 end TauCeti.GKModule
