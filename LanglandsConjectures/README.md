@@ -1,8 +1,10 @@
-# Buzzard–Gee 3.2.1 in Lean
+# Algebraic reciprocity for number fields
 
 [Read the statement](LAlgebraicReciprocity.lean#L25-L29) · [See the three conditions](../TauCeti/RepresentationTheory/Langlands/Association.lean#L109) · [Paper, p. 18](https://arxiv.org/pdf/1009.0785#page=18) · [Accepted roadmap](https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md)
 
-**Review snapshot, 28 December 2026.** This branch defines a proposition. It gives no proof of the conjecture and introduces no axiom asserting it. It includes unmerged work. The goal is to state this in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) using definitions from an audited release of Tau Ceti `main`.
+**All the code for the statement is written. We need [reviews of the open Tau Ceti pull requests](https://kbuzzard.github.io/TauCeti/#worker).** Please review existing PRs only.
+
+This branch states Buzzard–Gee Conjecture 3.2.1 as a proposition in Lean. The conjecture remains open. The branch includes unmerged definitions. Once those definitions are on Tau Ceti `main`, the statement can go into [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures).
 
 Given an L-algebraic automorphic representation π of a connected reductive group G over a number field F, a prime p and a field isomorphism ι from ℂ to ℚ̄ₚ, there should be a continuous Galois representation ρ into the L-group associated to π. Its projection is the identity. The **same** ρ must satisfy the conditions away from p, above p and at real places.
 
@@ -40,7 +42,7 @@ This checks the formal dependency chain. Whether it expresses the intended mathe
 | Real places | [Packet membership](../TauCeti/RepresentationTheory/Langlands/RealPacket.lean#L426) and [MatchesRealPlaces](../TauCeti/RepresentationTheory/Langlands/Association.lean#L54) |
 | One finite exceptional set | [Equivalent formulation](../TauCeti/RepresentationTheory/Langlands/Association.lean#L168) |
 
-## Questions for an adversarial review
+## Checks for reviewers
 
 * Can the fields of `Presentation` or `AutomorphicData` exclude a group or a representation in the paper? A universal statement over an empty type would miss that case. In particular, check nonsplit groups and disconnected groups of real points.
 * Does the occurrence predicate allow the required subquotients, including noncuspidal representations? Can one supply incompatible local factors or lose one of the two embeddings at a complex place?
@@ -49,7 +51,7 @@ This checks the formal dependency chain. Whether it expresses the intended mathe
 * At a real place, check whether the packet and sign determine the intended conjugacy class of complex conjugation. Could an unrelated real parameter pass?
 * Check the quantifiers over data, choices and representations against the paper. A concrete counterexample to the formalization, in either direction, would be particularly valuable.
 
-Please record the commit from `git rev-parse HEAD`, the declaration and line, the passage of the paper, and the mathematical discrepancy. Send findings to the person coordinating the review. Keep experiments local. Every remaining definition already has a draft. Please coordinate with Kevin Buzzard before authoring any code for this project.
+The [PR tracker](https://kbuzzard.github.io/TauCeti/#tracker) lists each change and its dependencies. Please keep experiments local. Do not submit the integration branch as a pull request.
 
 ## Provenance
 
