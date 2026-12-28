@@ -3,12 +3,12 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-28T20:03:17Z",
+  "generatedAt": "2026-12-28T20:15:11Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
   "goal": "State Conjecture 3.2.1 in Formal Conjectures with one import and every definition on Tau Ceti main.",
-  "main": "cdeab7204686757d5d913aafdeb7b75e6cbeadf2",
+  "main": "14737300615988e4a23e528695ecfb9b40c5c189",
   "mainOnlyVerified": false,
   "review": {
     "branch": "bg321",
@@ -29,22 +29,21 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [],
-    "workerScope": [
-      67896,
-      67933,
-      69650,
-      67893
+    "reviewCandidates": [
+      73843
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 67896,67933,69650,67893 --dry-run"
+    "workerScope": [
+      73843
+    ],
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 73843 --dry-run"
   },
   "counts": {
-    "merged": 49,
-    "open": 47,
+    "merged": 52,
+    "open": 44,
     "drafted": 45,
     "draftFiles": 61,
-    "staging": 4,
-    "review": 0
+    "staging": 1,
+    "review": 1
   },
   "mostDependedOn": [
     {
@@ -66,30 +65,12 @@
   ],
   "open": [
     {
-      "number": 69096,
-      "title": "the two algebraic exponents of a real Weil parameter",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/69096",
-      "head": "6ba1269789b2c20f6e234968b4433b15cc22f2c4",
-      "status": "staging",
-      "dependentDrafts": 7,
-      "waitingFor": []
-    },
-    {
-      "number": 68174,
-      "title": "square-integrability of matrix coefficients modulo the split centre",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/68174",
-      "head": "3cfd62e9a3e5105596d792609839ab648028f159",
-      "status": "staging",
+      "number": 73843,
+      "title": "the valuation cocharacter of an unramified torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
+      "head": "f9e0248cd645cfdf9338d51b41f890a7ede2bf66",
+      "status": "review",
       "dependentDrafts": 4,
-      "waitingFor": []
-    },
-    {
-      "number": 70539,
-      "title": "identify the identity component of a finite semidirect product after scalar extension",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/70539",
-      "head": "eabb9fa13d6b44c8f0c891ccbff2685616cb4661",
-      "status": "staging",
-      "dependentDrafts": 3,
       "waitingFor": []
     },
     {
@@ -102,12 +83,12 @@
       "waitingFor": []
     },
     {
-      "number": 73843,
-      "title": "the valuation cocharacter of an unramified torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
-      "head": "f9e0248cd645cfdf9338d51b41f890a7ede2bf66",
+      "number": 69054,
+      "title": "unramified parameters and matching on the full Weil group",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/69054",
+      "head": "e20cc57f66756ef92b92a5e377aac83a35b87f83",
       "status": "building",
-      "dependentDrafts": 4,
+      "dependentDrafts": 3,
       "waitingFor": []
     },
     {
@@ -408,15 +389,6 @@
       "waitingFor": []
     },
     {
-      "number": 69054,
-      "title": "unramified parameters and matching on the full Weil group",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/69054",
-      "head": "e20cc57f66756ef92b92a5e377aac83a35b87f83",
-      "status": "queued",
-      "dependentDrafts": 3,
-      "waitingFor": []
-    },
-    {
       "number": 69143,
       "title": "identify algebraic closures compatibly with the Galois embedding",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/69143",
@@ -517,10 +489,8 @@
           "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/GKModule/SquareIntegrable.lean"
         }
       ],
-      "waitingFor": [
-        68174
-      ],
-      "outstandingDependencies": 1
+      "waitingFor": [],
+      "outstandingDependencies": 0
     },
     {
       "name": "AdjointDeterminant",
@@ -627,6 +597,28 @@
       "outstandingDependencies": 1
     },
     {
+      "name": "RealRestrictionConjugation",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "RealRestrictionConjugation",
+          "section": "4.2",
+          "description": "Conjugation on the two algebraic exponents of a real parameter",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/RealRestrictionConjugation.lean"
+        },
+        {
+          "name": "AlgebraicRealParameter",
+          "section": "4.2",
+          "description": "Algebraic real Weil parameters and the involution attached to j",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/AlgebraicRealParameter.lean"
+        }
+      ],
+      "waitingFor": [
+        69029
+      ],
+      "outstandingDependencies": 1
+    },
+    {
       "name": "RegularFunction",
       "status": "draft",
       "modules": [
@@ -657,29 +649,6 @@
         66963
       ],
       "outstandingDependencies": 1
-    },
-    {
-      "name": "RealRestrictionConjugation",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "RealRestrictionConjugation",
-          "section": "4.2",
-          "description": "Conjugation on the two algebraic exponents of a real parameter",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/RealRestrictionConjugation.lean"
-        },
-        {
-          "name": "AlgebraicRealParameter",
-          "section": "4.2",
-          "description": "Algebraic real Weil parameters and the involution attached to j",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/AlgebraicRealParameter.lean"
-        }
-      ],
-      "waitingFor": [
-        69096,
-        69029
-      ],
-      "outstandingDependencies": 2
     },
     {
       "name": "DeRhamOfGL",
@@ -1035,7 +1004,7 @@
         "RealRestrictionConjugation",
         "DualGroup"
       ],
-      "outstandingDependencies": 9
+      "outstandingDependencies": 8
     },
     {
       "name": "DualCocharacter",
@@ -1088,7 +1057,7 @@
         70119,
         "RealParameter"
       ],
-      "outstandingDependencies": 11
+      "outstandingDependencies": 10
     },
     {
       "name": "RealLevi",
@@ -1105,7 +1074,7 @@
         73180,
         "RealParameter"
       ],
-      "outstandingDependencies": 11
+      "outstandingDependencies": 10
     },
     {
       "name": "InfinitesimalWeight",
@@ -1283,10 +1252,9 @@
       ],
       "waitingFor": [
         "ParameterComparison",
-        69143,
-        70539
+        69143
       ],
-      "outstandingDependencies": 23
+      "outstandingDependencies": 22
     },
     {
       "name": "RelativeDiscreteSeries",
@@ -1310,7 +1278,7 @@
         "SquareIntegrableTwist",
         67937
       ],
-      "outstandingDependencies": 36
+      "outstandingDependencies": 34
     },
     {
       "name": "UnramifiedComparison",
@@ -1348,7 +1316,7 @@
         "LocalAtPrime",
         "InfinitesimalTransport"
       ],
-      "outstandingDependencies": 56
+      "outstandingDependencies": 55
     },
     {
       "name": "RealPacket",
@@ -1370,7 +1338,7 @@
         "RealInduction",
         "RelativeDiscreteSeries"
       ],
-      "outstandingDependencies": 62
+      "outstandingDependencies": 60
     },
     {
       "name": "Association",
@@ -1389,7 +1357,7 @@
         "UnramifiedComparison",
         "LocalAtPrime"
       ],
-      "outstandingDependencies": 91
+      "outstandingDependencies": 88
     }
   ],
   "merged": [
@@ -1472,6 +1440,14 @@
       "head": "04622db5e965c59d9d02a6b7a0fa6b5f394ae114",
       "status": "merged",
       "commit": "e5cb9b467e5d5cc356dcd4b08791c9cb0c5e5b73"
+    },
+    {
+      "number": 70539,
+      "title": "identify the identity component of a finite semidirect product after scalar extension",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/70539",
+      "head": "eabb9fa13d6b44c8f0c891ccbff2685616cb4661",
+      "status": "merged",
+      "commit": "083834481061f972272d7b3a63e932c3aa67473a"
     },
     {
       "number": 70130,
@@ -1568,6 +1544,14 @@
       "head": "85ea8ea3817cde37a85ac5bc8b8e5012a848f2bb",
       "status": "merged",
       "commit": "f2cf8b875629bd42f11527cb0536fdce17524ab6"
+    },
+    {
+      "number": 69096,
+      "title": "the two algebraic exponents of a real Weil parameter",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/69096",
+      "head": "6ba1269789b2c20f6e234968b4433b15cc22f2c4",
+      "status": "merged",
+      "commit": "4daa5c815e8f1103677eb44f52b3ecf4ef003da8"
     },
     {
       "number": 69084,
@@ -1704,6 +1688,14 @@
       "head": "e932dd47e41160d0f46be23e83618a8204a2c180",
       "status": "merged",
       "commit": "6b499472c3d0a85cfd01265ba898e62e04b82f77"
+    },
+    {
+      "number": 68174,
+      "title": "square-integrability of matrix coefficients modulo the split centre",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/68174",
+      "head": "3cfd62e9a3e5105596d792609839ab648028f159",
+      "status": "merged",
+      "commit": "8e67ceabc02e5916ca9e6dd49eaad0dc8b8ea23f"
     },
     {
       "number": 68168,
