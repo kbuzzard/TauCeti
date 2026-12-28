@@ -1,6 +1,6 @@
 Algebraic reciprocity for number fields · Buzzard–Gee Conjecture 3.2.1
 LanglandsConjectures.LAlgebraicReciprocity
-Snapshot 2026-12-28T22:55:00Z
+Snapshot 2026-12-28T22:59:49Z
 https://kbuzzard.github.io/TauCeti/
 
 All the code for the statement is written. We need reviewers for existing PRs.
@@ -14,15 +14,13 @@ For members of the Tau Ceti GitHub review team only
 CI has passed on the candidates below.
 The following single-round dry run restricts work to listed PRs and to review.
 It does not post a review. Run with your own authorised reviewer account.
-tauceti work --github --no-forgejo --only review --pr 72215,69575,71966 --dry-run
+tauceti work --github --no-forgejo --only review --pr 71966 --dry-run
 For an actual review, inspect the choice, then remove only --dry-run. This can
 post a review. A worker may skip any PR, including one claimed by a peer.
 Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
 Do not replace them with --roadmap-only or run a general worker.
 
 PRs in scope at the snapshot time
-#72215  https://github.com/TauCetiProject/TauCeti/pull/72215  4a0cd4b00043b203a828eb7b6165744586d6107b  construct models of the full real group for the relative discrete series test
-#69575  https://github.com/TauCetiProject/TauCeti/pull/69575  3110a56223cf9f0ba367d33ad53cf913dcd30f33  tensor a Harish-Chandra module with a trivial factor
 #71966  https://github.com/TauCetiProject/TauCeti/pull/71966  a613d8d127a6d78946f2bd05a7881eb1ba816695  tensor modules for a finite product of Harish-Chandra pairs
 
 Progress from Tau Ceti main
