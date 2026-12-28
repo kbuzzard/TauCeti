@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-28T22:49:27Z",
+  "generatedAt": "2026-12-28T22:50:38Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -31,15 +31,17 @@
     "workerForReviewTeamOnly": true,
     "reviewCandidates": [
       72215,
+      69575,
       71966,
       72412
     ],
     "workerScope": [
       72215,
+      69575,
       71966,
       72412
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 72215,71966,72412 --dry-run"
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 72215,69575,71966,72412 --dry-run"
   },
   "counts": {
     "merged": 52,
@@ -47,7 +49,7 @@
     "drafted": 44,
     "draftFiles": 59,
     "staging": 1,
-    "review": 3
+    "review": 4
   },
   "mostDependedOn": [
     {
@@ -78,6 +80,15 @@
       "waitingFor": []
     },
     {
+      "number": 69575,
+      "title": "tensor a Harish-Chandra module with a trivial factor",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/69575",
+      "head": "3110a56223cf9f0ba367d33ad53cf913dcd30f33",
+      "status": "review",
+      "dependentDrafts": 7,
+      "waitingFor": []
+    },
+    {
       "number": 71966,
       "title": "tensor modules for a finite product of Harish-Chandra pairs",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/71966",
@@ -102,15 +113,6 @@
       "head": "e0acc01592b8f6cc7356ba49357efc46b561cdf6",
       "status": "staging",
       "dependentDrafts": 3,
-      "waitingFor": []
-    },
-    {
-      "number": 69575,
-      "title": "tensor a Harish-Chandra module with a trivial factor",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/69575",
-      "head": "3110a56223cf9f0ba367d33ad53cf913dcd30f33",
-      "status": "building",
-      "dependentDrafts": 7,
       "waitingFor": []
     },
     {
