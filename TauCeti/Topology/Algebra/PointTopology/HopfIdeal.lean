@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Basic
+public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Naturality
 public import TauCeti.Topology.Algebra.PointTopology.Basic
+import TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 import TauCeti.Topology.Algebra.PointTopology.Group
 
 /-!
@@ -22,7 +23,9 @@ zero sets of the continuous evaluations at the elements of `I`.
 
 * `TauCeti.PointTopology.isEmbedding_quotientPointsHom`: the point topology on a quotient
   coordinate algebra agrees with the subspace topology on its image.
-* `TauCeti.PointTopology.isClosed_quotientPointsSubgroup`.
+* `TauCeti.PointTopology.quotientPointsSubgroupContinuousMulEquiv` identifies the topological
+  group of points of the quotient with the subgroup of ambient points vanishing on the ideal.
+* `TauCeti.PointTopology.isClosed_quotientPointsSubgroup` gives closedness over a T1 space.
 -/
 
 public section
@@ -43,6 +46,64 @@ theorem isEmbedding_quotientPointsHom (H : _root_.CommHopfAlgCat.{u} R) (I : Hop
   rw [coe_quotientPointsHom]
   exact (CommHopfAlgCat.mkQuotient H I).hom.isEmbedding_mapDomain_of_surjective
     (CommHopfAlgCat.mkQuotient_surjective H I)
+
+section
+
+variable (H : _root_.CommHopfAlgCat.{u} R) (I : HopfIdeal R H)
+
+/-- The points of the quotient Hopf algebra identify as a topological group with the subgroup
+of ambient points vanishing on `I`. No separation axiom on `A` is needed. -/
+noncomputable def quotientPointsSubgroupContinuousMulEquiv :
+    WithConv (CommHopfAlgCat.quotient H I →ₐ[R] A) ≃ₜ*
+      quotientPointsSubgroup H I (CommAlgCat.of R A) :=
+  ContinuousMonoidHom.equivRangeOfIsEmbedding
+    ⟨(quotientPointsHom H I (CommAlgCat.of R A)).hom,
+      (isEmbedding_quotientPointsHom A H I).continuous⟩
+    (isEmbedding_quotientPointsHom A H I)
+
+-- Index by the equivalence itself. Indexing its source type unfolds the quotient
+-- carrier when building the key and misses applications to a variable Hopf algebra.
+/-- The forward map includes the quotient point in the ambient group. -/
+@[simp]
+theorem coe_quotientPointsSubgroupContinuousMulEquiv_apply
+    (x : WithConv (CommHopfAlgCat.quotient H I →ₐ[R] A)) :
+    (DFunLike.coe (F := no_index _) (α := no_index _)
+      (quotientPointsSubgroupContinuousMulEquiv A H I) x : WithConv (H →ₐ[R] A)) =
+      quotientPointsHom H I (CommAlgCat.of R A) x :=
+  congrArg Subtype.val (ContinuousMonoidHom.equivRangeOfIsEmbedding_apply _ _ x)
+
+/-- Forgetting the topology recovers the component of the algebraic isomorphism. -/
+theorem quotientPointsSubgroupContinuousMulEquiv_toMulEquiv :
+    (quotientPointsSubgroupContinuousMulEquiv A H I).toMulEquiv =
+      (quotientPointsSubgroupIso H I (CommAlgCat.of R A)).groupIsoToMulEquiv := by
+  refine MulEquiv.ext fun x ↦ ?_
+  change quotientPointsSubgroupContinuousMulEquiv A H I x =
+    (quotientPointsSubgroupIso H I (CommAlgCat.of R A)).hom x
+  rw [quotientPointsSubgroupIso_hom_apply]
+  exact Subtype.ext (coe_quotientPointsSubgroupContinuousMulEquiv_apply A H I x)
+
+/-- The inverse factors the ambient point through the quotient by `I`. -/
+theorem quotientPointsSubgroupContinuousMulEquiv_symm_apply
+    (g : quotientPointsSubgroup H I (CommAlgCat.of R A)) :
+    (quotientPointsSubgroupContinuousMulEquiv A H I).symm g =
+      liftQuotientPoint H I (CommAlgCat.of R A) g
+        ((mem_quotientPointsSubgroup_iff H I (CommAlgCat.of R A) g).mp g.property) := by
+  change (quotientPointsSubgroupContinuousMulEquiv A H I).toMulEquiv.symm g = _
+  rw [quotientPointsSubgroupContinuousMulEquiv_toMulEquiv]
+  exact quotientPointsSubgroupIso_inv_apply H I (CommAlgCat.of R A) g
+
+-- Again index by the equivalence, for both bundled and unbundled Hopf algebras.
+/-- To evaluate the inverse on a residue class, evaluate the ambient point on a representative. -/
+@[simp]
+theorem quotientPointsSubgroupContinuousMulEquiv_symm_apply_mk
+    (g : quotientPointsSubgroup H I (CommAlgCat.of R A)) (h : H) :
+    DFunLike.coe (F := no_index _) (α := no_index _)
+      ((quotientPointsSubgroupContinuousMulEquiv A H I).symm
+        (M := no_index _) (N := no_index _) g).ofConv
+      (no_index (Ideal.Quotient.mk I.toIdeal h)) = g.val.ofConv h := by
+  rw [quotientPointsSubgroupContinuousMulEquiv_symm_apply, liftQuotientPoint_mk]
+
+end
 
 variable [T1Space A]
 

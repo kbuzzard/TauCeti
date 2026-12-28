@@ -7,6 +7,7 @@ module
 
 public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Isomorphism
 public import TauCeti.Algebra.Lie.UniversalEnveloping.Product.Center
+import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.ChangeBase
 
 /-!
 # The Harish-Chandra isomorphism for a product with an abelian factor
@@ -87,6 +88,34 @@ theorem productCentralCharacter_productCenterEquiv_symm_tmul (ζ : Module.Dual K
     productCentralCharacter b ζ lam ((productCenterEquiv K Z S).symm (a ⊗ₜ[K] c)) =
       _root_.SymmetricAlgebra.lift ζ a * vermaCentralCharacter b lam c := by
   simp [productCentralCharacter]
+
+variable {Z b} in
+/-- For two choices of positive roots, two product central characters agree exactly when
+their weights on the abelian factor agree and the Verma central characters for the two
+bases agree on the Killing factor. -/
+theorem productCentralCharacter_eq_iff_eq_and_vermaCentralCharacter_eq
+    {b' : (IsKilling.rootSystem H).Base} {ζ ζ' : Module.Dual K Z} {lam mu : Module.Dual K H} :
+    productCentralCharacter b ζ lam = productCentralCharacter b' ζ' mu ↔
+      ζ = ζ' ∧ vermaCentralCharacter b lam = vermaCentralCharacter b' mu := by
+  refine ⟨fun h ↦ ⟨LinearMap.ext fun x ↦ ?_, ?_⟩, ?_⟩
+  · have := congr($h ((productCenterEquiv K Z S).symm (_root_.SymmetricAlgebra.ι K Z x ⊗ₜ 1)))
+    simpa using this
+  · refine AlgHom.ext fun c ↦ ?_
+    have := congr($h ((productCenterEquiv K Z S).symm (1 ⊗ₜ c)))
+    simpa using this
+  · rintro ⟨rfl, h⟩
+    simp only [productCentralCharacter, h]
+
+variable {Z} in
+/-- For a product of an abelian Lie algebra and a Killing Lie algebra, the central character
+with weights `ζ` on the abelian factor and `mu` on the Cartan of the Killing factor is independent
+of the positive system when the Verma weight is shifted by the negative Weyl vector. -/
+theorem productCentralCharacter_sub_weylVector_eq (b' : (IsKilling.rootSystem H).Base)
+    (ζ : Module.Dual K Z) (mu : Module.Dual K H) :
+    productCentralCharacter b ζ (mu - weylVector (IsKilling.rootSystem H) b) =
+      productCentralCharacter b' ζ (mu - weylVector (IsKilling.rootSystem H) b') :=
+  productCentralCharacter_eq_iff_eq_and_vermaCentralCharacter_eq.mpr
+    ⟨rfl, vermaCentralCharacter_sub_weylVector_eq b b' mu⟩
 
 variable {Z} in
 /-- The dot action on the semisimple weight preserves the product central character. -/
@@ -240,13 +269,6 @@ weights `(ζ, λ)` and `(ζ', μ)` agree exactly when `ζ = ζ'` and `μ` lies i
 theorem productCentralCharacter_eq_iff {ζ ζ' : Module.Dual K Z} {lam mu : Module.Dual K H} :
     productCentralCharacter b ζ lam = productCentralCharacter b ζ' mu ↔
       ζ = ζ' ∧ ∃ w, dotAction (IsKilling.rootSystem H) b w lam = mu := by
-  refine ⟨fun h ↦ ⟨LinearMap.ext fun x ↦ ?_, (vermaCentralCharacter_eq_iff b).mp ?_⟩, ?_⟩
-  · have := congr($h ((productCenterEquiv K Z S).symm (_root_.SymmetricAlgebra.ι K Z x ⊗ₜ 1)))
-    simpa using this
-  · refine AlgHom.ext fun c ↦ ?_
-    have := congr($h ((productCenterEquiv K Z S).symm (1 ⊗ₜ c)))
-    simpa using this
-  · rintro ⟨rfl, w, rfl⟩
-    exact (productCentralCharacter_dotAction b ζ w lam).symm
+  rw [productCentralCharacter_eq_iff_eq_and_vermaCentralCharacter_eq, vermaCentralCharacter_eq_iff]
 
 end TauCeti

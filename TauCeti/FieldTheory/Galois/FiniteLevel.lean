@@ -11,6 +11,7 @@ public import TauCeti.FieldTheory.Galois.Restriction
 public import TauCeti.Topology.Algebra.Group.Profinite.ProP.Basic
 import TauCeti.Algebra.Group.Hom.Lift
 import TauCeti.Algebra.Group.Subgroup.Map
+import TauCeti.FieldTheory.KrullTopology
 import TauCeti.Topology.Algebra.Group.Profinite.ProP.Subgroup
 import TauCeti.Topology.Algebra.Group.DirectedIntersection
 
@@ -37,8 +38,8 @@ have inseparable elements, so compactness is taken from restriction to the separ
   conditions is closed.
 * `TauCeti.exists_ker_restrictNormalHom_subset`: every identity neighbourhood contains the
   restriction kernel of a finite Galois level.
-* `TauCeti.exists_isGalois_comp_restrictNormalHom_eq`: a homomorphism with open kernel factors
-  through the restriction to a finite Galois level.
+* `MonoidHom.isOpen_ker_iff_exists_finiteGaloisIntermediateField`: open kernel is equivalent to
+  unique factorization at some finite Galois level.
 * `TauCeti.mem_topologicalClosure_iff_forall_restrictNormalHom`: the closure of a subgroup consists
   of the automorphisms whose restriction to every finite Galois level is that of a member.
 * `TauCeti.eq_one_of_forall_restrictNormalHom_eq_one`: an automorphism of a normal extension that
@@ -130,17 +131,22 @@ theorem exists_ker_restrictNormalHom_subset [Normal K L] {U : Set Gal(L/K)} (hU 
   refine ⟨⟨M⟩, fun σ hσ ↦ hEU ?_⟩
   rwa [← fixingSubgroup_inf_separableClosure, ← M.restrictNormalHom_ker]
 
-omit H in
-/-- A homomorphism with open kernel from the Galois group of a normal extension `L/K` factors
-through the restriction to one finite Galois subextension. The base field may be imperfect. -/
-theorem exists_isGalois_comp_restrictNormalHom_eq [Normal K L] {M : Type*} [Monoid M]
-    (f : Gal(L/K) →* M) (hf : IsOpen (f.ker : Set Gal(L/K))) :
-    ∃ (E : IntermediateField K L) (_ : FiniteDimensional K E) (_ : IsGalois K E)
-      (g : Gal(E/K) →* M), g.comp (AlgEquiv.restrictNormalHom E) = f := by
-  obtain ⟨F, hF⟩ := exists_ker_restrictNormalHom_subset (hf.mem_nhds (one_mem f.ker))
-  obtain ⟨g, hg⟩ := ((MonoidHom.existsUnique_comp_eq_iff_ker_le f (AlgEquiv.restrictNormalHom F)
-    (AlgEquiv.restrictNormalHom_surjective L)).mpr hF).exists
-  exact ⟨F.toIntermediateField, inferInstance, inferInstance, g, hg⟩
+/-- A homomorphism on the Galois group of a normal extension has open kernel exactly
+when it factors through a finite Galois level. The factor is unique for that level.
+For an action on a based root datum this detects the existence of a finite Galois form
+without putting a topology on the automorphism group. -/
+theorem _root_.MonoidHom.isOpen_ker_iff_exists_finiteGaloisIntermediateField [Normal K L]
+    {A : Type*} [Monoid A] (χ : Gal(L/K) →* A) :
+    IsOpen (χ.ker : Set Gal(L/K)) ↔
+      ∃ M : FiniteGaloisIntermediateField K L,
+        ∃! ψ : Gal(M/K) →* A, ψ.comp (AlgEquiv.restrictNormalHom M) = χ := by
+  constructor
+  · intro h
+    obtain ⟨M, hM⟩ := TauCeti.exists_ker_restrictNormalHom_subset (h.mem_nhds χ.ker.one_mem)
+    refine ⟨M, (χ.existsUnique_comp_eq_iff_ker_le _ ?_).mpr hM⟩
+    exact AlgEquiv.restrictNormalHom_surjective L
+  · rintro ⟨M, ψ, rfl, _⟩
+    exact M.toIntermediateField.isOpen_ker_comp_restrictNormalHom ψ.toAdditive
 
 omit H in
 /-- **The closure of a subgroup is detected at the finite Galois levels.** In a normal extension

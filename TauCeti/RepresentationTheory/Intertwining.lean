@@ -622,6 +622,26 @@ theorem ofEq_trans {ρ σ τ : Representation A G V} (h : ρ = σ) (h' : σ = τ
 
 end Refl
 
+section
+
+variable {A H X Y Z : Type*} [Semiring A] [Monoid H]
+  [AddCommMonoid X] [Module A X] [AddCommMonoid Y] [Module A Y] [AddCommMonoid Z] [Module A Z]
+  {π : Representation A H X} {π' : Representation A H Y} {π'' : Representation A H Z}
+
+/-- The underlying linear equivalence of an inverse is the inverse linear equivalence. -/
+@[simp]
+theorem toLinearEquiv_symm (e : π.Equiv π') :
+    e.symm.toLinearEquiv = e.toLinearEquiv.symm :=
+  (rfl)
+
+/-- Passing to the underlying linear equivalence preserves composition. -/
+@[simp]
+theorem toLinearEquiv_trans (e : π.Equiv π') (f : π'.Equiv π'') :
+    (e.trans f).toLinearEquiv = e.toLinearEquiv.trans f.toLinearEquiv :=
+  (rfl)
+
+end
+
 section Subsingleton
 
 variable {A G V W : Type*} [Semiring A] [Monoid G] [AddCommMonoid V] [Module A V]

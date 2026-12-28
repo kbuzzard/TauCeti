@@ -8,6 +8,7 @@ module
 public import Mathlib.Algebra.Group.Center
 public import TauCeti.Algebra.AlgebraicGroup.Torus.Maximal.Basic
 public import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Conjugation
+import TauCeti.Algebra.AlgebraicGroup.Hopf.KernelPoints
 import TauCeti.Algebra.Group.Center
 
 /-!
@@ -93,34 +94,64 @@ theorem IsMaximalTorus.isMaximalTorusIn (h : IsMaximalTorus k H.obj I)
     IsMaximalTorusIn H S I :=
   (isMaximalTorusIn_univ_iff.mpr h).mono (Set.subset_univ _) hS
 
-/-- Conjugation transports maximality together with the condition on points. -/
+open CategoryTheory in
+/-- Inverse image along the coordinate Hopf algebra isomorphism `e : H ≃ₐc[k] K`
+preserves and reflects maximality among tori subject to a condition on rational points.
+The condition on the source is the preimage under the induced point map.
+This is the relative analogue of `IsMaximalTorus.comapOfIso_iff`, using quotient
+isomorphisms as in `FiniteTypeCommHopfAlgCat.minimal_quotientProperty_comapOfIso`. -/
+@[simp]
+theorem _root_.BialgEquiv.isMaximalTorusIn_comapOfSurjective_iff
+    {K : FiniteTypeCommHopfAlgCat.{u, u} k} {I : HopfIdeal k K} (e : H ≃ₐc[k] K) :
+    IsMaximalTorusIn H T (I.comapOfSurjective e.toBialgHom e.surjective) ↔
+      IsMaximalTorusIn K (e.toBialgHom.mapDomain ⁻¹' T) I := by
+  let c := OrderEmbedding.ofMapLEIff
+    (fun J : HopfIdeal k K ↦ J.comapOfSurjective e.toBialgHom e.surjective)
+    (fun _ _ ↦ comapOfSurjective_le_comapOfSurjective_iff e.toBialgHom e.surjective)
+  let P : Set (HopfIdeal k H) := {J | torusCommHopfAlgProperty k
+    (FiniteTypeCommHopfAlgCat.quotient H J) ∧
+      ↑(quotientPointsSubgroup H.obj J (CommAlgCat.of k k)) ⊆ T}
+  have hsurj : P ⊆ Set.range c := fun J _ ↦
+    ⟨_, comapOfSurjective_bialgEquiv_symm_apply J e⟩
+  change Minimal (· ∈ P) (c I) ↔ _
+  rw [c.minimal_apply_mem_iff hsurj, IsMaximalTorusIn]
+  refine iff_of_eq (congrArg (fun p ↦ Minimal p I) (funext fun J ↦ propext ?_))
+  change torusCommHopfAlgProperty k (FiniteTypeCommHopfAlgCat.quotient H
+    (J.comapOfSurjective e.toBialgHom e.surjective)) ∧
+    ↑(quotientPointsSubgroup H.obj (J.comapOfSurjective e.toBialgHom e.surjective)
+      (CommAlgCat.of k k)) ⊆ T ↔ _
+  refine and_congr ?_ ?_
+  · let φ : H ≅ K := ObjectProperty.isoMk _ (_root_.CommHopfAlgCat.isoMk e)
+    have hφ : FiniteTypeCommHopfAlgCat.toBialgHom φ.hom = e.toBialgHom := by
+      simp only [φ, FiniteTypeCommHopfAlgCat.toBialgHom, ObjectProperty.isoMk_hom,
+        ObjectProperty.homMk_hom, _root_.CommHopfAlgCat.isoMk_hom, _root_.CommHopfAlgCat.hom_ofHom]
+    have ψ := FiniteTypeCommHopfAlgCat.quotientIsoOfIso φ J
+    simp only [hφ] at ψ
+    exact (torusCommHopfAlgProperty k).prop_iff_of_iso ψ
+  · have himage : quotientPointsSubgroup H.obj
+        (J.comapOfSurjective e.toBialgHom e.surjective) (CommAlgCat.of k k) =
+        (quotientPointsSubgroup K.obj J (CommAlgCat.of k k)).map e.toBialgHom.mapDomain :=
+      BialgHom.quotientPointsSubgroup_comapOfSurjective_eq_map e.toBialgHom e.surjective J _
+    rw [himage, Subgroup.coe_map, Set.image_subset_iff]
+
+/-- Conjugating a torus pulls the test on its points back by the same conjugation. -/
+@[simp]
+theorem isMaximalTorusIn_conjugate_iff (g : WithConv (H →ₐ[k] k)) :
+    IsMaximalTorusIn H T (I.conjugate g) ↔ IsMaximalTorusIn H (MulAut.conj g ⁻¹' T) I := by
+  rw [conjugate_eq_comapOfSurjective, BialgEquiv.isMaximalTorusIn_comapOfSurjective_iff]
+  refine iff_of_eq (congrArg (fun U ↦ IsMaximalTorusIn H U I) ?_)
+  ext x
+  rw [Set.mem_preimage, Set.mem_preimage, HopfAlgebra.mapDomain_pointConjugationBialgEquiv_self,
+    MulAut.conj_apply]
+
+/-- Transport relative maximality when the point condition after conjugation is given
+by a membership test. In particular, this applies to conjugation by a member of a subgroup
+when the condition is membership in that subgroup. -/
 theorem IsMaximalTorusIn.conjugate (h : IsMaximalTorusIn H S I) (g : WithConv (H →ₐ[k] k))
     (hST : ∀ x : WithConv (H →ₐ[k] k), g * x * g⁻¹ ∈ T ↔ x ∈ S) :
     IsMaximalTorusIn H T (I.conjugate g) := by
-  refine ⟨⟨(torusCommHopfAlgProperty k).prop_of_iso
-    (I.quotientConjugationIso (I.conjugate g) g rfl).symm h.torus,
-    (quotientPointsSubgroup_conjugate_subset_iff g hST).mpr h.points_subset⟩, ?_⟩
-  intro J hJ hJI
-  rw [conjugate_le_iff_le_conjugate_inv]
-  apply h.2
-  · refine ⟨(torusCommHopfAlgProperty k).prop_of_iso
-      (J.quotientConjugationIso (J.conjugate g⁻¹) g⁻¹ rfl).symm hJ.1, ?_⟩
-    apply (quotientPointsSubgroup_conjugate_subset_iff g hST).mp
-    rw [conjugate_conjugate_inv]
-    exact hJ.2
-  · simpa only [conjugate_inv_conjugate] using conjugate_mono g⁻¹ hJI
-
-/-- Conjugation by `g` identifies maximal tori under a point condition with maximal tori under
-the transported condition. -/
-theorem isMaximalTorusIn_conjugate_iff (g : WithConv (H →ₐ[k] k))
-    (hST : ∀ x : WithConv (H →ₐ[k] k), g * x * g⁻¹ ∈ T ↔ x ∈ S) :
-    IsMaximalTorusIn H T (I.conjugate g) ↔ IsMaximalTorusIn H S I := by
-  refine ⟨fun h ↦ ?_, fun h ↦ h.conjugate g hST⟩
-  rw [← conjugate_inv_conjugate I g]
-  apply h.conjugate g⁻¹
-  intro x
-  simpa only [inv_inv, mul_assoc, mul_inv_cancel_left, mul_inv_cancel, mul_one] using
-    (hST (g⁻¹ * x * g)).symm
+  have he : MulAut.conj g ⁻¹' T = S := Set.ext fun x ↦ Set.mem_preimage.trans (hST x)
+  rwa [isMaximalTorusIn_conjugate_iff, he]
 
 section Centralizer
 
@@ -150,9 +181,11 @@ if and only if `I` is maximal for the centralizer of `s`. -/
 theorem isMaximalTorusIn_conjugate_centralizer_iff (g : WithConv (H →ₐ[k] k)) :
     IsMaximalTorusIn H (ι ⁻¹' (MulAut.conj (ι g) '' s).centralizer) (I.conjugate g) ↔
       IsMaximalTorusIn H (ι ⁻¹' s.centralizer) I := by
-  apply isMaximalTorusIn_conjugate_iff
-  intro x
-  rw [Set.mem_preimage, Set.mem_preimage, Set.centralizer_image, map_mul, map_mul, map_inv,
+  rw [isMaximalTorusIn_conjugate_iff]
+  refine iff_of_eq (congrArg (fun U ↦ IsMaximalTorusIn H U I) ?_)
+  ext x
+  rw [Set.mem_preimage, MulAut.conj_apply, Set.mem_preimage, Set.mem_preimage,
+    Set.centralizer_image, map_mul, map_mul, map_inv,
     ← MulAut.conj_apply]
   exact (MulAut.conj (ι g)).injective.mem_set_image
 

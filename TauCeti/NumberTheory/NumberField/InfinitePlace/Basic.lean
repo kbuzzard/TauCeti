@@ -16,6 +16,7 @@ import Mathlib.Algebra.Ring.Semireal.Basic
 import Mathlib.Analysis.Complex.Order
 import Mathlib.NumberTheory.NumberField.Discriminant.Basic
 import TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
+import TauCeti.Algebra.BigOperators.Finprod
 import TauCeti.Algebra.Ring.Semireal
 import TauCeti.Analysis.AbsoluteValue.Nonarchimedean
 import TauCeti.Analysis.Complex.NormSq
@@ -132,6 +133,8 @@ conjugate one, so the norms of their values at `x` multiply to `w x ^ w.mult`.
   its embedding and the conjugate one.
 * `NumberField.InfinitePlace.EmbeddingAt` is the type of embeddings inducing a given place.
   `EmbeddingAt.continuousAlgEquiv` takes the chosen embedding to the given one.
+* `NumberField.InfinitePlace.IsComplex.finsum_embeddingAt` evaluates a sum over the two
+  embeddings at a complex place, starting from either one.
 * `NumberField.InfinitePlace.re_apply_eq_re_embedding`: a complex embedding at `w` has the real
   part of `w.embedding`.
 * `NumberField.InfinitePlace.finprod_mem_setOf_mk_eq_norm_apply`: the norms of `τ x` over these
@@ -617,6 +620,18 @@ theorem natCard_embeddingAt : Nat.card w.EmbeddingAt = w.mult := by
   · rw [Set.ncard_pair fun h ↦ isComplex_iff.mp hw (ComplexEmbedding.isReal_iff.mpr h.symm),
       hw.mult_eq_two]
 
+instance instFiniteEmbeddingAt : Finite w.EmbeddingAt :=
+  Nat.finite_of_card_ne_zero (by rw [natCard_embeddingAt]; exact mult_ne_zero)
+
+/-- A copy of a free module at each complex embedding above an infinite place
+contributes its rank once at a real place and twice at a complex place. -/
+theorem finrank_embeddingAt_fun (R M : Type*) [Semiring R] [StrongRankCondition R]
+    [AddCommMonoid M] [Module R M] [Module.Free R M] :
+    Module.finrank R (w.EmbeddingAt → M) = w.mult * Module.finrank R M := by
+  let := Fintype.ofFinite w.EmbeddingAt
+  rw [Module.finrank, rank_fun_eq_lift_mul, ← Nat.card_eq_fintype_card, w.natCard_embeddingAt]
+  simp [Module.finrank]
+
 namespace EmbeddingAt
 
 variable {w} (σ : w.EmbeddingAt)
@@ -695,18 +710,37 @@ theorem continuousAlgEquiv_conjugate (hw : w.IsComplex) :
 
 end EmbeddingAt
 
+variable {w} {M : Type*} [CommMonoid M]
+
+/-- A product over the embeddings at a real place has only one factor. -/
+@[to_additive /-- A sum over the embeddings at a real place has only one term. -/]
+theorem IsReal.finprod_embeddingAt (hw : w.IsReal) (σ : w.EmbeddingAt) (f : w.EmbeddingAt → M) :
+    ∏ᶠ τ, f τ = f σ := by
+  let : Unique w.EmbeddingAt := @uniqueOfSubsingleton _ (subsingleton_of_isReal hw) σ
+  exact finprod_unique f
+
+/-- A product over the embeddings at a complex place uses both members of the conjugate pair. -/
+@[to_additive /-- A sum over the embeddings at a complex place uses both conjugate labels. -/]
+theorem IsComplex.finprod_embeddingAt (hw : w.IsComplex) (σ : w.EmbeddingAt)
+    (f : w.EmbeddingAt → M) : ∏ᶠ τ, f τ = f σ * f σ.conjugate := by
+  have hne : σ ≠ σ.conjugate :=
+    fun h ↦ not_isReal_iff_isComplex.mpr hw (σ.conjugate_eq_self_iff.mp h.symm)
+  have h : ({σ, σ.conjugate} : Set w.EmbeddingAt) = Set.univ := by
+    rw [Set.eq_univ_iff_ncard, Set.ncard_pair hne, natCard_embeddingAt, hw.mult_eq_two]
+  rw [← finprod_mem_univ, ← h, finprod_mem_pair hne]
+
 end InfinitePlace
 
 /-- The product of `‖τ x‖` over the complex embeddings `τ` inducing an infinite place `w` is
 `w x ^ w.mult`. -/
 theorem InfinitePlace.finprod_mem_setOf_mk_eq_norm_apply (w : InfinitePlace K) (x : K) :
     ∏ᶠ τ ∈ {τ : K →+* ℂ | mk τ = w}, ‖τ x‖ = w x ^ w.mult := by
-  rw [setOf_mk_eq]
-  rcases w.isReal_or_isComplex with hw | hw
-  · rw [conjugate_embedding_eq_of_isReal hw, Set.pair_eq_singleton, finprod_mem_singleton,
-      norm_embedding_eq, hw.mult_eq_one, pow_one]
-  · rw [finprod_mem_pair fun h ↦ isComplex_iff.1 hw (ComplexEmbedding.isReal_iff.2 h.symm),
-      ComplexEmbedding.conjugate_coe_eq, Complex.norm_conj, norm_embedding_eq, hw.mult_eq_two, sq]
+  calc
+    _ = ∏ᶠ _τ ∈ {τ : K →+* ℂ | mk τ = w}, w x :=
+      finprod_mem_congr rfl fun τ hτ ↦ by rw [← InfinitePlace.apply, show mk τ = w from hτ]
+    _ = _ := by
+      rw [Set.finprod_mem_const, ← Nat.card_coe_set_eq]
+      exact congrArg (w x ^ ·) w.natCard_embeddingAt
 
 /-- Every infinite place takes the value `n` at the numeral `n`. -/
 @[simp]

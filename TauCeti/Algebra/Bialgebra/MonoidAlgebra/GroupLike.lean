@@ -12,6 +12,7 @@ public import TauCeti.Algebra.Bialgebra.GroupLike.Map
 public import TauCeti.Algebra.Coalgebra.Subcoalgebra.GroupLike
 public import TauCeti.RingTheory.Idempotents.Connected.Spectrum
 
+import TauCeti.Algebra.Bialgebra.MonoidAlgebra.Equiv
 import TauCeti.Algebra.Bialgebra.MonoidAlgebra.GroupLike.Coefficient
 
 /-!
@@ -39,6 +40,8 @@ inverse to `MonoidAlgebra.mapDomainBialgHom` on the corresponding hom-sets.
   to the index monoid.
 * `TauCeti.MonoidAlgebra.mapDomainBialgHomPreimage`: recover the monoid homomorphism inducing a
   bialgebra morphism between monoid algebras over a connected base.
+* `TauCeti.MonoidAlgebra.mapDomainBialgEquivPreimage`: recover the exponent isomorphism from
+  an equivalence of monoid bialgebras.
 * `TauCeti.MonoidAlgebra.mapDomainBialgHom_surjective`: every bialgebra morphism between monoid
   algebras over a connected base is induced by a monoid homomorphism.
 * `TauCeti.MonoidAlgebra.toConv_mapDomainBialgHom_mul` and
@@ -266,6 +269,73 @@ theorem mapDomainBialgHom_mapDomainBialgHomPreimage [CommRing R]
     (F : MonoidAlgebra R G →ₐc[R] MonoidAlgebra R H) :
     mapDomainBialgHom R (mapDomainBialgHomPreimage R F) = F := by
   ext; simp
+
+/-- Over a ring with connected prime spectrum, an equivalence of monoid bialgebras
+induces an isomorphism of the exponent monoids by its action on group-like elements. -/
+noncomputable def mapDomainBialgEquivPreimage [CommRing R]
+    [ConnectedSpace (PrimeSpectrum R)] {G : Type v} {H : Type w} [Monoid G] [Monoid H]
+    (e : MonoidAlgebra R G ≃ₐc[R] MonoidAlgebra R H) : G ≃* H :=
+  ((groupLikeEquiv R (H := G)).symm.trans e.mapGroupLike).trans (groupLikeEquiv R (H := H))
+
+/-- Forgetting the inverse commutes with recovery of the exponent map. -/
+@[simp]
+theorem coe_mapDomainBialgEquivPreimage [CommRing R]
+    [ConnectedSpace (PrimeSpectrum R)] {G : Type v} {H : Type w} [Monoid G] [Monoid H]
+    (e : MonoidAlgebra R G ≃ₐc[R] MonoidAlgebra R H) :
+    (mapDomainBialgEquivPreimage R e : G →* H) = mapDomainBialgHomPreimage R e.toBialgHom := by
+  rw [← MulEquiv.toMonoidHom_eq_coe]
+  ext g
+  symm
+  apply (mapDomainBialgHomPreimage_apply_eq_iff R _ _ _).mpr
+  rw [mapDomainBialgEquivPreimage, BialgEquiv.coe_toBialgHom, MulEquiv.coe_toMonoidHom,
+    MulEquiv.trans_apply, MulEquiv.trans_apply, single_groupLikeEquiv, one_smul,
+    BialgEquiv.val_mapGroupLike, val_groupLikeEquiv_symm]
+
+section
+
+variable [CommRing R] [ConnectedSpace (PrimeSpectrum R)] {G : Type v} {H : Type w}
+  [Monoid G] [Monoid H] (e : MonoidAlgebra R G ≃ₐc[R] MonoidAlgebra R H)
+
+/-- The recovered isomorphism sends `g` to `h` exactly when the bialgebra equivalence
+sends the basis element at `g` to the basis element at `h`. -/
+theorem mapDomainBialgEquivPreimage_apply_eq_iff (g : G) (h : H) :
+    mapDomainBialgEquivPreimage R e g = h ↔ e (single g 1) = single h 1 := by
+  rw [← MulEquiv.coe_toMonoidHom, MulEquiv.toMonoidHom_eq_coe,
+    coe_mapDomainBialgEquivPreimage, mapDomainBialgHomPreimage_apply_eq_iff,
+    BialgEquiv.coe_toBialgHom]
+
+/-- The recovered isomorphism reindexes every scalar multiple of a basis element. -/
+@[simp]
+theorem single_mapDomainBialgEquivPreimage (g : G) (r : R) :
+    single (mapDomainBialgEquivPreimage R e g) r = e (single g r) := by
+  rw [← MulEquiv.coe_toMonoidHom, MulEquiv.toMonoidHom_eq_coe,
+    coe_mapDomainBialgEquivPreimage, single_mapDomainBialgHomPreimage, BialgEquiv.coe_toBialgHom]
+
+/-- Recovering the exponent map commutes with inverting a bialgebra equivalence. -/
+@[simp]
+theorem mapDomainBialgEquivPreimage_symm :
+    (mapDomainBialgEquivPreimage R e).symm = mapDomainBialgEquivPreimage R e.symm := by
+  ext h
+  rw [MulEquiv.symm_apply_eq, eq_comm, mapDomainBialgEquivPreimage_apply_eq_iff,
+    single_mapDomainBialgEquivPreimage, BialgEquiv.apply_symm_apply]
+
+/-- The recovered exponent isomorphism induces the original bialgebra equivalence. -/
+@[simp]
+theorem domCongrBialgEquiv_mapDomainBialgEquivPreimage :
+    domCongrBialgEquiv R R (mapDomainBialgEquivPreimage R e) = e := by
+  apply BialgEquiv.toBialgHom_injective
+  ext g
+  simp
+
+/-- Recovering exponents from a reindexing of the monoid algebra gives the original
+isomorphism of monoids. -/
+@[simp]
+theorem mapDomainBialgEquivPreimage_domCongrBialgEquiv (w : G ≃* H) :
+    mapDomainBialgEquivPreimage R (domCongrBialgEquiv R R w) = w := by
+  ext g
+  rw [mapDomainBialgEquivPreimage_apply_eq_iff, domCongrBialgEquiv_single]
+
+end
 
 /-- Over a nontrivial base, distinct monoid homomorphisms induce distinct bialgebra
 morphisms between monoid algebras. -/
