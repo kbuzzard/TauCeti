@@ -128,11 +128,12 @@ theorem prod_placesOver_pow_mult_eq_apply_norm [FiniteDimensional K L] (v : Infi
     ← finprod_mem_congr rfl fun w _ ↦ finprod_mem_setOf_mk_eq_norm_apply w y,
     ← finprod_mem_biUnion (t := fun w ↦ {τ : L →+* ℂ | mk τ = w})
       (Set.pairwiseDisjoint_fiber mk _) (finite_placesOver v) fun w _ ↦
-        setOf_mk_eq w ▸ Set.toFinite _,
+        Set.finite_coe_iff.mp (instFiniteEmbeddingAt w),
     ← setOf_mk_comp_algebraMap_eq, ← finprod_mem_setOf_mk_eq_norm_apply v,
     ← finprod_mem_congr rfl fun σ _ ↦ hnorm σ,
     ← finprod_mem_biUnion (t := fun σ ↦ {τ : L →+* ℂ | τ.comp (algebraMap K L) = σ})
-      (Set.pairwiseDisjoint_fiber _ _) (setOf_mk_eq v ▸ Set.toFinite _) fun σ _ ↦ hfin σ]
+      (Set.pairwiseDisjoint_fiber _ _)
+        (Set.finite_coe_iff.mp (instFiniteEmbeddingAt v)) fun σ _ ↦ hfin σ]
   congr 1
   ext τ
   simp
