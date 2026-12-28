@@ -1,6 +1,6 @@
 Algebraic reciprocity for number fields · Buzzard–Gee Conjecture 3.2.1
 LanglandsConjectures.LAlgebraicReciprocity
-Snapshot 2026-12-28T20:15:11Z
+Snapshot 2026-12-28T20:37:50Z
 https://kbuzzard.github.io/TauCeti/
 
 All the code for the statement is written. We need reviewers for existing PRs.
@@ -11,21 +11,24 @@ https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd
 https://arxiv.org/pdf/1009.0785#page=18
 
 For members of the Tau Ceti GitHub review team only
-CI has passed on the candidates below.
+No PR is flagged as ready for review. These targets are still waiting for CI.
 The following single-round dry run restricts work to listed PRs and to review.
 It does not post a review. Run with your own authorised reviewer account.
-tauceti work --github --no-forgejo --only review --pr 73843 --dry-run
+tauceti work --github --no-forgejo --only review --pr 67896,67933,69650,67893 --dry-run
 For an actual review, inspect the choice, then remove only --dry-run. This can
 post a review. A worker may skip any PR, including one claimed by a peer.
 Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
 Do not replace them with --roadmap-only or run a general worker.
 
 PRs in scope at the snapshot time
-#73843  https://github.com/TauCetiProject/TauCeti/pull/73843  f9e0248cd645cfdf9338d51b41f890a7ede2bf66  the valuation cocharacter of an unramified torus
+#67896  https://github.com/TauCetiProject/TauCeti/pull/67896  135a3c7545bbcf13a9d5a5df220afcfa511e99b9  transport scalar actions to points of a model after base change
+#67933  https://github.com/TauCetiProject/TauCeti/pull/67933  2455ab748ce7ad84c4b93d816bb69edb1920bf00  realize a based root datum in a pinned group
+#69650  https://github.com/TauCetiProject/TauCeti/pull/69650  acfa28308439d01d7f5e197c46fde191ff33bece  characterize actions factoring through a finite Galois level
+#67893  https://github.com/TauCetiProject/TauCeti/pull/67893  bf0e9fb64f27d143335826837ee795451f576fc9  continuous sections of semidirect products up to conjugacy
 
 Progress from Tau Ceti main
 14737300615988e4a23e528695ecfb9b40c5c189
-52 merged, 44 open, 45 draft changes.
+52 merged, 45 open, 44 draft changes.
 The arrays open, merged and drafts in status.json describe existing work.
 A draft is a planned submission. It is not an invitation to reimplement it.
 https://kbuzzard.github.io/TauCeti/status.json
