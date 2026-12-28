@@ -1,0 +1,10 @@
+Global Langlands functoriality · 2026-12-28
+
+Scoping only. No implementation assigned. Do not start a roadmap worker or open a PR on the basis of this page.
+
+For a global field K, let H and G be connected reductive groups over K with G quasi-split. Use the complex dual groups and the global Weil group of K. Given an L-homomorphism ρ from the L-group of H to that of G, algebraic on the dual group of H and carrying Frobenius elements to semisimple elements, and an automorphic representation π of H, seek an automorphic representation Π of G whose Satake parameter is the image under ρ of the parameter of π outside a finite set of places.
+
+At a good place choose compatible geometric Frobenius lifts with common image w in W_K. For Satake representatives s_H and s_G, require rho(s_H,w) to be conjugate to (s_G,w) by the complex dual of G.
+
+For the evidence and open questions, read https://kbuzzard.github.io/TauCeti/functoriality/status.json
+The review-only worker instructions on the other page apply to L-algebraic reciprocity alone.
