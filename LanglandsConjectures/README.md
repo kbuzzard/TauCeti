@@ -1,6 +1,6 @@
 # Buzzard–Gee 3.2.1 in Lean
 
-[Read the statement](Conjecture321.lean#L25-L29) · [See the three conditions](../TauCeti/RepresentationTheory/Langlands/Association.lean#L109) · [Paper, p. 18](https://arxiv.org/pdf/1009.0785#page=18) · [Accepted roadmap](https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md)
+[Read the statement](LAlgebraicReciprocity.lean#L25-L29) · [See the three conditions](../TauCeti/RepresentationTheory/Langlands/Association.lean#L109) · [Paper, p. 18](https://arxiv.org/pdf/1009.0785#page=18) · [Accepted roadmap](https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md)
 
 **Review snapshot, 28 December 2026.** This branch defines a proposition. It gives no proof of the conjecture and introduces no axiom asserting it. It includes unmerged work. The goal is to state this in [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) using definitions from an audited release of Tau Ceti `main`.
 
@@ -11,18 +11,18 @@ Given an L-algebraic automorphic representation π of a connected reductive grou
 With Git and [elan](https://github.com/leanprover/elan) installed, run the following in a fresh directory. The repository pins Lean 4.38.0-rc2. The first build requires network access and considerable disk space and can take some time.
 
 ```bash
-git clone --branch bg321 --single-branch --depth 1 https://github.com/kbuzzard/TauCeti.git TauCeti-BG321
-cd TauCeti-BG321
+git clone --branch bg321 --single-branch --depth 1 https://github.com/kbuzzard/TauCeti.git TauCeti-Langlands
+cd TauCeti-Langlands
 git rev-parse HEAD
 lake exe cache get
 lake build TauCeti.RepresentationTheory.Langlands.Association
-lake env lean BG321/Conjecture321.lean
+lake env lean LanglandsConjectures/LAlgebraicReciprocity.lean
 ```
 
 The build target is just the import of the statement. Open the checkout in VS Code with the Lean extension and follow `IsAssociated`. The final command checks the proposition, imports the proof bodies and prints its axioms.
 
 ```text
-'BuzzardGee.statement_3_2_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LanglandsConjectures.LAlgebraicReciprocity' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
 This checks the formal dependency chain. Whether it expresses the intended mathematics is the question for review.
@@ -53,4 +53,4 @@ Please record the commit from `git rev-parse HEAD`, the declaration and line, th
 
 ## Provenance
 
-The [base revision](https://github.com/TauCetiProject/TauCeti/commit/5b28ce2a597986ba2964ae5659d68f0337669ba4) is from Tau Ceti `main`. The first [integration commit](https://github.com/kbuzzard/TauCeti/commit/fca83ffa59163b13b6bbb85ba808761193980a5a) changes 194 library files in the import closure of the statement. The [next commit](https://github.com/kbuzzard/TauCeti/commit/16aa5399b32e2fa0fd05019b12fb447bf02ec408) carries 25 related library changes from the same build, including updates to other users of the changed APIs. The proposition is a separate consumer in `BG321/`. This branch is for review only. Individual changes go upstream separately after their prerequisites land.
+The [base revision](https://github.com/TauCetiProject/TauCeti/commit/5b28ce2a597986ba2964ae5659d68f0337669ba4) is from Tau Ceti `main`. The first [integration commit](https://github.com/kbuzzard/TauCeti/commit/fca83ffa59163b13b6bbb85ba808761193980a5a) changes 194 library files in the import closure of the statement. The [next commit](https://github.com/kbuzzard/TauCeti/commit/16aa5399b32e2fa0fd05019b12fb447bf02ec408) carries 25 related library changes from the same build, including updates to other users of the changed APIs. The proposition `LanglandsConjectures.LAlgebraicReciprocity` is a separate consumer in `LanglandsConjectures/`. This branch is for review only. Individual changes go upstream separately after their prerequisites land.
