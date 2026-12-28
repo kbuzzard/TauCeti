@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-28T22:40:14Z",
+  "generatedAt": "2026-12-28T22:49:27Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -30,12 +30,16 @@
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
     "reviewCandidates": [
+      72215,
+      71966,
       72412
     ],
     "workerScope": [
+      72215,
+      71966,
       72412
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 72412 --dry-run"
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 72215,71966,72412 --dry-run"
   },
   "counts": {
     "merged": 52,
@@ -43,7 +47,7 @@
     "drafted": 44,
     "draftFiles": 59,
     "staging": 1,
-    "review": 1
+    "review": 3
   },
   "mostDependedOn": [
     {
@@ -65,6 +69,24 @@
   ],
   "open": [
     {
+      "number": 72215,
+      "title": "construct models of the full real group for the relative discrete series test",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/72215",
+      "head": "4a0cd4b00043b203a828eb7b6165744586d6107b",
+      "status": "review",
+      "dependentDrafts": 9,
+      "waitingFor": []
+    },
+    {
+      "number": 71966,
+      "title": "tensor modules for a finite product of Harish-Chandra pairs",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/71966",
+      "head": "a613d8d127a6d78946f2bd05a7881eb1ba816695",
+      "status": "review",
+      "dependentDrafts": 7,
+      "waitingFor": []
+    },
+    {
       "number": 72412,
       "title": "Hecke triples for the integral points of smooth models",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/72412",
@@ -83,15 +105,6 @@
       "waitingFor": []
     },
     {
-      "number": 72215,
-      "title": "construct models of the full real group for the relative discrete series test",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/72215",
-      "head": "4a0cd4b00043b203a828eb7b6165744586d6107b",
-      "status": "building",
-      "dependentDrafts": 9,
-      "waitingFor": []
-    },
-    {
       "number": 69575,
       "title": "tensor a Harish-Chandra module with a trivial factor",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/69575",
@@ -101,12 +114,12 @@
       "waitingFor": []
     },
     {
-      "number": 71966,
-      "title": "tensor modules for a finite product of Harish-Chandra pairs",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/71966",
-      "head": "a613d8d127a6d78946f2bd05a7881eb1ba816695",
+      "number": 69465,
+      "title": "parameterize embeddings of a normal extension over varying base embeddings",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/69465",
+      "head": "8099fbf64d7f291aaddc61dafed94934cda6171b",
       "status": "building",
-      "dependentDrafts": 7,
+      "dependentDrafts": 5,
       "waitingFor": []
     },
     {
@@ -285,15 +298,6 @@
       "title": "the de Rham condition with the canonical Galois action",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/69109",
       "head": "d9d574db8b6acbd69032ff8c6a57199e881f15d1",
-      "status": "queued",
-      "dependentDrafts": 5,
-      "waitingFor": []
-    },
-    {
-      "number": 69465,
-      "title": "parameterize embeddings of a normal extension over varying base embeddings",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/69465",
-      "head": "8099fbf64d7f291aaddc61dafed94934cda6171b",
       "status": "queued",
       "dependentDrafts": 5,
       "waitingFor": []
