@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-28T21:18:15Z",
+  "generatedAt": "2026-12-28T21:43:36Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -31,12 +31,12 @@
     "workerForReviewTeamOnly": true,
     "reviewCandidates": [],
     "workerScope": [
-      67896,
       67933,
       69650,
-      67893
+      67893,
+      70250
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 67896,67933,69650,67893 --dry-run"
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 67933,69650,67893,70250 --dry-run"
   },
   "counts": {
     "merged": 52,
@@ -72,15 +72,6 @@
       "head": "e0acc01592b8f6cc7356ba49357efc46b561cdf6",
       "status": "staging",
       "dependentDrafts": 3,
-      "waitingFor": []
-    },
-    {
-      "number": 67896,
-      "title": "transport scalar actions to points of a model after base change",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/67896",
-      "head": "135a3c7545bbcf13a9d5a5df220afcfa511e99b9",
-      "status": "building",
-      "dependentDrafts": 21,
       "waitingFor": []
     },
     {
@@ -264,6 +255,15 @@
       "waitingFor": []
     },
     {
+      "number": 71742,
+      "title": "evaluate a faithful matrix test on a finite semidirect product",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/71742",
+      "head": "40abd0bce32dabcd6e96b2f375200853c1105236",
+      "status": "queued",
+      "dependentDrafts": 6,
+      "waitingFor": []
+    },
+    {
       "number": 68924,
       "title": "construct the algebraic determinant character of a finite free comodule",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/68924",
@@ -358,6 +358,15 @@
       "title": "transport maximal tori subject to a condition on points",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/73180",
       "head": "676222285633d5c39f9531b1647372bfc338e121",
+      "status": "queued",
+      "dependentDrafts": 4,
+      "waitingFor": []
+    },
+    {
+      "number": 73843,
+      "title": "the valuation cocharacter of an unramified torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
+      "head": "b8599ef29ab216c7837e6bb1614b636bd079c563",
       "status": "queued",
       "dependentDrafts": 4,
       "waitingFor": []
@@ -458,26 +467,17 @@
       ]
     },
     {
-      "number": 73843,
-      "title": "the valuation cocharacter of an unramified torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
-      "head": "f9e0248cd645cfdf9338d51b41f890a7ede2bf66",
-      "status": "revision",
-      "dependentDrafts": 4,
-      "waitingFor": []
-    },
-    {
-      "number": 71742,
-      "title": "evaluate a faithful matrix test on a finite semidirect product",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/71742",
-      "head": "40abd0bce32dabcd6e96b2f375200853c1105236",
+      "number": 67896,
+      "title": "transport scalar actions to points of a model after base change",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/67896",
+      "head": "135a3c7545bbcf13a9d5a5df220afcfa511e99b9",
       "ciDetails": {
-        "url": "https://github.com/TauCetiProject/TauCeti/actions/runs/52220335402/job/161484658211",
+        "url": "https://github.com/TauCetiProject/TauCeti/actions/runs/52249692622/job/161577969034",
         "summary": "GitHub lost contact with the build runner.",
-        "completedAt": "2026-12-28T19:18:42Z"
+        "completedAt": "2026-12-28T21:40:30Z"
       },
       "status": "ci_attention",
-      "dependentDrafts": 6,
+      "dependentDrafts": 21,
       "waitingFor": []
     }
   ],
