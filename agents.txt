@@ -1,6 +1,6 @@
 Algebraic reciprocity for number fields · Buzzard–Gee Conjecture 3.2.1
 LanglandsConjectures.LAlgebraicReciprocity
-Snapshot 2026-12-28T22:14:42Z
+Snapshot 2026-12-28T22:25:21Z
 https://kbuzzard.github.io/TauCeti/
 
 All the code for the statement is written. We need reviewers for existing PRs.
@@ -14,14 +14,13 @@ For members of the Tau Ceti GitHub review team only
 CI has passed on the candidates below.
 The following single-round dry run restricts work to listed PRs and to review.
 It does not post a review. Run with your own authorised reviewer account.
-tauceti work --github --no-forgejo --only review --pr 72374,72412 --dry-run
+tauceti work --github --no-forgejo --only review --pr 72412 --dry-run
 For an actual review, inspect the choice, then remove only --dry-run. This can
 post a review. A worker may skip any PR, including one claimed by a peer.
 Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
 Do not replace them with --roadmap-only or run a general worker.
 
 PRs in scope at the snapshot time
-#72374  https://github.com/TauCetiProject/TauCeti/pull/72374  4e6d5d1460e133b5c1a9abfb0f4b4733419760d3  evaluate sums and products over the embeddings at an infinite place
 #72412  https://github.com/TauCetiProject/TauCeti/pull/72412  0508f9a3dc00f4e7c28b688c82f5d95b7da1462a  Hecke triples for the integral points of smooth models
 
 Progress from Tau Ceti main
