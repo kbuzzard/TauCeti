@@ -1,6 +1,6 @@
 Check Buzzard–Gee Conjecture 3.2.1 in Lean
 LanglandsConjectures.LAlgebraicReciprocity
-Snapshot 2026-12-28T18:37:23Z
+Snapshot 2026-12-28T19:37:21Z
 https://kbuzzard.github.io/TauCeti/
 
 This brief covers L-algebraic reciprocity only. See functoriality/status.json for global functoriality.

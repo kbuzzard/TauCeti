@@ -3,7 +3,7 @@
   "project": "Buzzard–Gee 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
   "relatedProject": "https://kbuzzard.github.io/TauCeti/functoriality/status.json",
-  "generatedAt": "2026-12-28T18:37:23Z",
+  "generatedAt": "2026-12-28T19:37:21Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -43,7 +43,7 @@
     "open": 47,
     "drafted": 45,
     "draftFiles": 61,
-    "staging": 3,
+    "staging": 4,
     "review": 0
   },
   "mostDependedOn": [
@@ -93,12 +93,21 @@
       "waitingFor": []
     },
     {
-      "number": 72221,
-      "title": "identify points of a Hopf quotient with the topological subgroup",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/72221",
-      "head": "13509155787799ec59167eb9c097329686b739c6",
+      "number": 72262,
+      "title": "View a subgroup defined after base change on points of the original group",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/72262",
+      "head": "e0acc01592b8f6cc7356ba49357efc46b561cdf6",
+      "status": "staging",
+      "dependentDrafts": 3,
+      "waitingFor": []
+    },
+    {
+      "number": 70250,
+      "title": "specialize a conjugator to a rational point over an algebraically closed field",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/70250",
+      "head": "dfa4a72776febd7f973cd49584699636887bca1c",
       "status": "building",
-      "dependentDrafts": 5,
+      "dependentDrafts": 12,
       "waitingFor": []
     },
     {
@@ -135,15 +144,6 @@
       "head": "bf0e9fb64f27d143335826837ee795451f576fc9",
       "status": "queued",
       "dependentDrafts": 16,
-      "waitingFor": []
-    },
-    {
-      "number": 70250,
-      "title": "specialize a conjugator to a rational point over an algebraically closed field",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/70250",
-      "head": "dfa4a72776febd7f973cd49584699636887bca1c",
-      "status": "queued",
-      "dependentDrafts": 12,
       "waitingFor": []
     },
     {
@@ -282,15 +282,6 @@
       "waitingFor": []
     },
     {
-      "number": 71742,
-      "title": "evaluate a faithful matrix test on a finite semidirect product",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/71742",
-      "head": "40abd0bce32dabcd6e96b2f375200853c1105236",
-      "status": "queued",
-      "dependentDrafts": 6,
-      "waitingFor": []
-    },
-    {
       "number": 68924,
       "title": "construct the algebraic determinant character of a finite free comodule",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/68924",
@@ -322,6 +313,15 @@
       "title": "transport characters of conjugate diagonalizable subgroups",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/70280",
       "head": "98c1ebb05c9abe605467086299b98f20db0233ea",
+      "status": "queued",
+      "dependentDrafts": 5,
+      "waitingFor": []
+    },
+    {
+      "number": 72250,
+      "title": "Compare cyclotomic eigenspaces of the period action with Hodge–Tate vectors",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/72250",
+      "head": "9ea651ef61d508fa512472e541796c4d100e39d5",
       "status": "queued",
       "dependentDrafts": 5,
       "waitingFor": []
@@ -444,6 +444,15 @@
       "waitingFor": []
     },
     {
+      "number": 72221,
+      "title": "identify points of a Hopf quotient with the topological subgroup",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/72221",
+      "head": "a26976a325b0f1583ddaaf506f0a3701f51b05a5",
+      "status": "pending",
+      "dependentDrafts": 5,
+      "waitingFor": []
+    },
+    {
       "number": 72155,
       "title": "choose maximal tori at infinity and count both embedding labels",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/72155",
@@ -467,30 +476,31 @@
       ]
     },
     {
-      "number": 72250,
-      "title": "Compare cyclotomic eigenspaces of the period action with Hodge–Tate vectors",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/72250",
-      "head": "2b9c43812f1213301628d77f404f3c3af798e6fe",
-      "status": "revision",
-      "dependentDrafts": 5,
-      "waitingFor": []
-    },
-    {
-      "number": 72262,
-      "title": "View a subgroup defined after base change on points of the original group",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/72262",
-      "head": "e0acc01592b8f6cc7356ba49357efc46b561cdf6",
-      "status": "revision",
-      "dependentDrafts": 3,
-      "waitingFor": []
-    },
-    {
       "number": 66963,
       "title": "intertwiners and changes of reference for restricted tensor products",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/66963",
       "head": "a45eee952b34c554c965a55cf9bb07a29e947682",
+      "ciDetails": {
+        "url": "https://github.com/TauCetiProject/TauCeti/actions/runs/52214206660/job/161465013730",
+        "summary": "The retry stopped during runner setup.",
+        "completedAt": "2026-12-28T18:33:11Z"
+      },
       "status": "ci_attention",
       "dependentDrafts": 7,
+      "waitingFor": []
+    },
+    {
+      "number": 71742,
+      "title": "evaluate a faithful matrix test on a finite semidirect product",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/71742",
+      "head": "40abd0bce32dabcd6e96b2f375200853c1105236",
+      "ciDetails": {
+        "url": "https://github.com/TauCetiProject/TauCeti/actions/runs/52220335402/job/161484658211",
+        "summary": "GitHub lost contact with the build runner.",
+        "completedAt": "2026-12-28T19:18:42Z"
+      },
+      "status": "ci_attention",
+      "dependentDrafts": 6,
       "waitingFor": []
     }
   ],
