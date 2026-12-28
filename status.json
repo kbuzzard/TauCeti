@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-28T22:50:38Z",
+  "generatedAt": "2026-12-28T22:55:00Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -32,16 +32,14 @@
     "reviewCandidates": [
       72215,
       69575,
-      71966,
-      72412
+      71966
     ],
     "workerScope": [
       72215,
       69575,
-      71966,
-      72412
+      71966
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 72215,69575,71966,72412 --dry-run"
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 72215,69575,71966 --dry-run"
   },
   "counts": {
     "merged": 52,
@@ -49,7 +47,7 @@
     "drafted": 44,
     "draftFiles": 59,
     "staging": 1,
-    "review": 4
+    "review": 3
   },
   "mostDependedOn": [
     {
@@ -95,15 +93,6 @@
       "head": "a613d8d127a6d78946f2bd05a7881eb1ba816695",
       "status": "review",
       "dependentDrafts": 7,
-      "waitingFor": []
-    },
-    {
-      "number": 72412,
-      "title": "Hecke triples for the integral points of smooth models",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/72412",
-      "head": "0508f9a3dc00f4e7c28b688c82f5d95b7da1462a",
-      "status": "review",
-      "dependentDrafts": 5,
       "waitingFor": []
     },
     {
@@ -470,6 +459,15 @@
       "waitingFor": [
         70146
       ]
+    },
+    {
+      "number": 72412,
+      "title": "Hecke triples for the integral points of smooth models",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/72412",
+      "head": "0508f9a3dc00f4e7c28b688c82f5d95b7da1462a",
+      "status": "revision",
+      "dependentDrafts": 5,
+      "waitingFor": []
     },
     {
       "number": 67896,
