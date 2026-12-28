@@ -286,15 +286,11 @@ h1#name{font:normal clamp(2.3rem,4.1vw,3.4rem)/1.09 var(--serif);letter-spacing:
 .lead p a{color:var(--blue)}
 .intro{padding:2.6rem 0 2rem}
 .actions{margin-top:1.22rem}
-.help-now{border-block:1px solid var(--line);padding:1.6rem 0 1.35rem;scroll-margin-top:1rem}
-.help-head{display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
-.help-head h2{font-size:2rem}
-.help-pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.8rem,5vw,4rem);margin-top:1.2rem}
-.help-pair h3{font-size:1.09rem;letter-spacing:-.014em}
-.help-pair p{margin-top:.36rem;line-height:1.55}
-.help-pair p+p{margin-top:.68rem;font-size:.94rem}
-.help-note{background:#edf3fc;padding:.82rem 1rem;border-left:3px solid var(--blue);margin-top:1.4rem;font-size:.96rem}
+.review-now{border-block:1px solid var(--line);padding:1.22rem 0;display:flex;gap:1.65rem;align-items:center;scroll-margin-top:1rem}
+.review-now h2{font-size:1.78rem;white-space:nowrap}
+.review-now p{font-size:.97rem;flex:1}
+.review-now>a{font-size:.95rem;font-weight:600}
 .measure code,.code-head a{overflow-wrap:anywhere}
-@media(max-width:855px){.topbar{flex-wrap:wrap;gap:.52rem}.brand{font-size:1.32rem}.intro{gap:1.6rem}}
-@media(max-width:710px){.topbar{display:block;padding:.9rem 0 .36rem}nav{justify-content:space-between;gap:.32rem .6rem}.intro{padding:1.7rem 0 1.4rem}.help-pair{grid-template-columns:1fr;gap:1.15rem}.help-now{padding:1.28rem 0}h1#name{font-size:clamp(1.92rem,8.35vw,2.6rem)}.lead p{font-size:1rem}}
-@media(max-width:425px){.button{font-size:.9rem}.actions{gap:.5rem}.help-head h2{font-size:1.71rem}.help-head .inline-link{font-size:.87rem}}
+@media(max-width:855px){.topbar{flex-wrap:wrap;gap:.4rem}.brand{font-size:1.32rem}.intro{gap:1.6rem}.review-now{align-items:start;flex-direction:column;gap:.6rem}}
+@media(max-width:710px){.topbar{display:block;padding:.9rem 0 .36rem}nav{justify-content:space-between;gap:.32rem .6rem}.intro{padding:1.7rem 0 1.4rem}h1#name{font-size:clamp(1.92rem,8.35vw,2.6rem)}.lead p{font-size:1rem}}
+@media(max-width:425px){.button{font-size:.88rem}.actions{gap:.5rem}}

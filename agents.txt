@@ -1,51 +1,30 @@
 Algebraic reciprocity for number fields · Buzzard–Gee Conjecture 3.2.1
 LanglandsConjectures.LAlgebraicReciprocity
-Snapshot 2026-12-28T19:58:57Z
+Snapshot 2026-12-28T19:59:57Z
 https://kbuzzard.github.io/TauCeti/
 
-The statement and its definitions compile on the review branch. We want to use
-only Tau Ceti main in Formal Conjectures. Every remaining definition has a draft.
-Please check the mathematics or, if you are a Tau Ceti reviewer, review existing PRs.
-Review only. Do not start a roadmap round, open a PR, push a repair, or post an
-automated review on behalf of this project without the appropriate role.
-Do not open an upstream PR from the integration branch. Coordinate any proposed
-new development with Kevin Buzzard. Recheck the snapshot and the live PR before acting.
-
-For a local mathematical review
-1. Read the paper, including corrected Remark 3.2.3.
-   https://arxiv.org/pdf/1009.0785#page=18
-2. Use the pinned fork for review, not as the base of a contribution.
-   https://github.com/kbuzzard/TauCeti/tree/41a6d170f13960f0a13f1134c34aff0b58e56013/LanglandsConjectures
-   https://github.com/kbuzzard/TauCeti/blob/41a6d170f13960f0a13f1134c34aff0b58e56013/LanglandsConjectures/LAlgebraicReciprocity.lean#L25-L29
-   Commit 41a6d170f13960f0a13f1134c34aff0b58e56013
-3. Check the statement and follow the definitions with Lean.
-git clone --branch bg321 --single-branch --depth 1 https://github.com/kbuzzard/TauCeti.git TauCeti-Langlands
-cd TauCeti-Langlands
-git rev-parse HEAD
-lake exe cache get
-lake build TauCeti.RepresentationTheory.Langlands.Association
-lake env lean LanglandsConjectures/LAlgebraicReciprocity.lean
-
-A successful run prints only propext, Classical.choice and Quot.sound as axioms.
-This file defines a proposition. It does not provide a proof.
-Check the quantifiers, auxiliary input types for vacuity, occurrence in automorphic
-forms, nonsplit groups, Satake normalization with geometric Frobenius, the labelled
-Hodge–Tate cocharacter classes with cyclotomic weight +1, and the real packet and sign.
-Report findings to the person who asked you to review it. Include a pinned source
-line, the passage in the paper and the mathematical consequence. Keep tests local.
+All the code for the statement is written. We need reviewers for existing PRs.
+Please use the Tau Ceti review workflow on the listed PRs only.
+Do not start a roadmap worker, open new PRs, or push repairs.
+The statement compiles on the review branch. It is an unproved proposition.
+https://github.com/kbuzzard/TauCeti/blob/41a6d170f13960f0a13f1134c34aff0b58e56013/LanglandsConjectures/LAlgebraicReciprocity.lean#L25-L29
+https://arxiv.org/pdf/1009.0785#page=18
 
 For members of the Tau Ceti GitHub review team only
-CI has passed on the candidates below.
+No PR is flagged as ready for review. These targets are still waiting for CI.
 The following single-round dry run restricts work to listed PRs and to review.
 It does not post a review. Run with your own authorised reviewer account.
-tauceti work --github --no-forgejo --only review --pr 70250 --dry-run
+tauceti work --github --no-forgejo --only review --pr 67896,67933,69650,67893 --dry-run
 For an actual review, inspect the choice, then remove only --dry-run. This can
 post a review. A worker may skip any PR, including one claimed by a peer.
 Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
 Do not replace them with --roadmap-only or run a general worker.
 
 PRs in scope at the snapshot time
-#70250  https://github.com/TauCetiProject/TauCeti/pull/70250  dfa4a72776febd7f973cd49584699636887bca1c  specialize a conjugator to a rational point over an algebraically closed field
+#67896  https://github.com/TauCetiProject/TauCeti/pull/67896  135a3c7545bbcf13a9d5a5df220afcfa511e99b9  transport scalar actions to points of a model after base change
+#67933  https://github.com/TauCetiProject/TauCeti/pull/67933  2455ab748ce7ad84c4b93d816bb69edb1920bf00  realize a based root datum in a pinned group
+#69650  https://github.com/TauCetiProject/TauCeti/pull/69650  acfa28308439d01d7f5e197c46fde191ff33bece  characterize actions factoring through a finite Galois level
+#67893  https://github.com/TauCetiProject/TauCeti/pull/67893  bf0e9fb64f27d143335826837ee795451f576fc9  continuous sections of semidirect products up to conjugacy
 
 Progress from Tau Ceti main
 cdeab7204686757d5d913aafdeb7b75e6cbeadf2
