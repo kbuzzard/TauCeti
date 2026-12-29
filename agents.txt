@@ -1,6 +1,6 @@
 Algebraic reciprocity for number fields · Buzzard–Gee Conjecture 3.2.1
 LanglandsConjectures.LAlgebraicReciprocity
-Snapshot 2026-12-28T22:59:49Z
+Snapshot 2026-12-29T07:34:56Z
 https://kbuzzard.github.io/TauCeti/
 
 All the code for the statement is written. We need reviewers for existing PRs.
@@ -11,21 +11,24 @@ https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd
 https://arxiv.org/pdf/1009.0785#page=18
 
 For members of the Tau Ceti GitHub review team only
-CI has passed on the candidates below.
+No PR is flagged as ready for review. These targets are still waiting for CI.
 The following single-round dry run restricts work to listed PRs and to review.
 It does not post a review. Run with your own authorised reviewer account.
-tauceti work --github --no-forgejo --only review --pr 71966 --dry-run
+tauceti work --github --no-forgejo --only review --pr 70250,72374,66963,69575 --dry-run
 For an actual review, inspect the choice, then remove only --dry-run. This can
 post a review. A worker may skip any PR, including one claimed by a peer.
 Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
 Do not replace them with --roadmap-only or run a general worker.
 
 PRs in scope at the snapshot time
-#71966  https://github.com/TauCetiProject/TauCeti/pull/71966  a613d8d127a6d78946f2bd05a7881eb1ba816695  tensor modules for a finite product of Harish-Chandra pairs
+#70250  https://github.com/TauCetiProject/TauCeti/pull/70250  41fb8e53b3cac01bee30e3432fd70ef3c9b15083  specialize a conjugator to a rational point over an algebraically closed field
+#72374  https://github.com/TauCetiProject/TauCeti/pull/72374  f433b19779be734c21a712e4c7a8e73a826c2803  evaluate sums and products over the embeddings at an infinite place
+#66963  https://github.com/TauCetiProject/TauCeti/pull/66963  b75ef73119feacba05e194e1c445356a20374957  intertwiners and changes of reference for restricted tensor products
+#69575  https://github.com/TauCetiProject/TauCeti/pull/69575  cb48b0d754a715b58654f722d08d46f5f7b04964  tensor a Harish-Chandra module with a trivial factor
 
 Progress from Tau Ceti main
-14737300615988e4a23e528695ecfb9b40c5c189
-52 merged, 45 open, 44 draft changes.
+2d55339fe6eab663d6e989e60e37a92d30ad26cc
+57 merged, 40 open, 46 draft changes.
 The arrays open, merged and drafts in status.json describe existing work.
 A draft is a planned submission. It is not an invitation to reimplement it.
 https://kbuzzard.github.io/TauCeti/status.json
