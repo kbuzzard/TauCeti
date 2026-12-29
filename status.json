@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-29T09:27:49Z",
+  "generatedAt": "2026-12-29T09:56:40Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -31,12 +31,12 @@
     "workerForReviewTeamOnly": true,
     "reviewCandidates": [],
     "workerScope": [
-      67893,
       70250,
-      72215,
-      72374
+      66963,
+      69650,
+      67893
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 67893,70250,72215,72374 --dry-run"
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 70250,66963,69650,67893 --dry-run"
   },
   "counts": {
     "merged": 57,
@@ -129,6 +129,33 @@
       "waitingFor": []
     },
     {
+      "number": 70250,
+      "title": "specialize a conjugator to a rational point over an algebraically closed field",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/70250",
+      "head": "41fb8e53b3cac01bee30e3432fd70ef3c9b15083",
+      "status": "building",
+      "dependentDrafts": 12,
+      "waitingFor": []
+    },
+    {
+      "number": 66963,
+      "title": "intertwiners and changes of reference for restricted tensor products",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/66963",
+      "head": "b75ef73119feacba05e194e1c445356a20374957",
+      "status": "building",
+      "dependentDrafts": 7,
+      "waitingFor": []
+    },
+    {
+      "number": 69650,
+      "title": "characterize actions factoring through a finite Galois level",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/69650",
+      "head": "8ebee403fcb213a95fc53b4105e17fc0842ac61d",
+      "status": "queued",
+      "dependentDrafts": 19,
+      "waitingFor": []
+    },
+    {
       "number": 67893,
       "title": "continuous sections of semidirect products up to conjugacy",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/67893",
@@ -138,12 +165,12 @@
       "waitingFor": []
     },
     {
-      "number": 70250,
-      "title": "specialize a conjugator to a rational point over an algebraically closed field",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/70250",
-      "head": "41fb8e53b3cac01bee30e3432fd70ef3c9b15083",
+      "number": 67937,
+      "title": "differentiate the character lattice of a split torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/67937",
+      "head": "3647a833b8730671225dfec5b13f22f5e9cd0c27",
       "status": "queued",
-      "dependentDrafts": 12,
+      "dependentDrafts": 9,
       "waitingFor": []
     },
     {
@@ -162,15 +189,6 @@
       "head": "f433b19779be734c21a712e4c7a8e73a826c2803",
       "status": "queued",
       "dependentDrafts": 9,
-      "waitingFor": []
-    },
-    {
-      "number": 66963,
-      "title": "intertwiners and changes of reference for restricted tensor products",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/66963",
-      "head": "b75ef73119feacba05e194e1c445356a20374957",
-      "status": "queued",
-      "dependentDrafts": 7,
       "waitingFor": []
     },
     {
@@ -207,6 +225,15 @@
       "head": "40abd0bce32dabcd6e96b2f375200853c1105236",
       "status": "queued",
       "dependentDrafts": 6,
+      "waitingFor": []
+    },
+    {
+      "number": 68924,
+      "title": "construct the algebraic determinant character of a finite free comodule",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/68924",
+      "head": "ce385208f8e6ca218db3e140d42c50949f812049",
+      "status": "queued",
+      "dependentDrafts": 5,
       "waitingFor": []
     },
     {
@@ -278,15 +305,6 @@
       ]
     },
     {
-      "number": 69650,
-      "title": "characterize actions factoring through a finite Galois level",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/69650",
-      "head": "acfa28308439d01d7f5e197c46fde191ff33bece",
-      "status": "revision",
-      "dependentDrafts": 19,
-      "waitingFor": []
-    },
-    {
       "number": 72185,
       "title": "choose automorphic data and compare adelic growth for different embeddings",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/72185",
@@ -302,15 +320,6 @@
       "head": "dc8bba6f6bcf189620f3d9ee3be54b19a4b2278a",
       "status": "revision",
       "dependentDrafts": 10,
-      "waitingFor": []
-    },
-    {
-      "number": 67937,
-      "title": "differentiate the character lattice of a split torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/67937",
-      "head": "3a6e198d38070245aca37d294995b0242838f30c",
-      "status": "revision",
-      "dependentDrafts": 9,
       "waitingFor": []
     },
     {
@@ -338,15 +347,6 @@
       "head": "6cd1e25914d008e453329e94ec4bea955afca02d",
       "status": "revision",
       "dependentDrafts": 7,
-      "waitingFor": []
-    },
-    {
-      "number": 68924,
-      "title": "construct the algebraic determinant character of a finite free comodule",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/68924",
-      "head": "28da4ecd30f4bae16f822dde0c8f0e4874b5edc6",
-      "status": "revision",
-      "dependentDrafts": 5,
       "waitingFor": []
     },
     {
