@@ -3,12 +3,12 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-29T14:35:03Z",
+  "generatedAt": "2026-12-29T14:49:17Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
   "goal": "State Conjecture 3.2.1 in Formal Conjectures with one import and every definition on Tau Ceti main.",
-  "main": "6eb5ff9da9da0e6c1b2f2798046e081b773cecc8",
+  "main": "cbc82c39a3769b1e927ea5aa21a847019f72402d",
   "mainOnlyVerified": false,
   "review": {
     "branch": "bg321",
@@ -128,6 +128,15 @@
       "title": "differentiate the character lattice of a split torus",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/67937",
       "head": "3647a833b8730671225dfec5b13f22f5e9cd0c27",
+      "status": "queued",
+      "dependentDrafts": 9,
+      "waitingFor": []
+    },
+    {
+      "number": 72374,
+      "title": "evaluate sums and products over the embeddings at an infinite place",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/72374",
+      "head": "b91ede95da9c6527ecb8b27bcf8e820c53e1c628",
       "status": "queued",
       "dependentDrafts": 9,
       "waitingFor": []
@@ -313,6 +322,32 @@
       "waitingFor": []
     },
     {
+      "number": 74804,
+      "title": "realize a pinned action on the torus of a root model",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/74804",
+      "head": "ba3353afcd4a0e1b3c8307fde4e9aa4e2e352933",
+      "localCI": {
+        "base": "6eb5ff9da9da0e6c1b2f2798046e081b773cecc8",
+        "head": "ba3353afcd4a0e1b3c8307fde4e9aa4e2e352933"
+      },
+      "status": "pending",
+      "dependentDrafts": 21,
+      "waitingFor": []
+    },
+    {
+      "number": 67896,
+      "title": "transport scalar actions to points of a model after base change",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/67896",
+      "head": "5252df3bb213479b16bb5b019b1f218210b1d837",
+      "localCI": {
+        "base": "400c973755de58fa2b4774520d5ba0c5e58c7359",
+        "head": "5252df3bb213479b16bb5b019b1f218210b1d837"
+      },
+      "status": "pending",
+      "dependentDrafts": 19,
+      "waitingFor": []
+    },
+    {
       "number": 72155,
       "title": "choose maximal tori at infinity and count both embedding labels",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/72155",
@@ -325,37 +360,14 @@
       ]
     },
     {
-      "number": 74804,
-      "title": "realize a pinned action on the torus of a root model",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/74804",
-      "head": "d7c85c29d9dead0d313500c5591364bf28659191",
-      "status": "revision",
-      "dependentDrafts": 21,
-      "waitingFor": []
-    },
-    {
-      "number": 67896,
-      "title": "transport scalar actions to points of a model after base change",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/67896",
-      "head": "ce9d6f03440ee0a7127a03e808ef2d0c5e743373",
-      "status": "revision",
-      "dependentDrafts": 19,
-      "waitingFor": []
-    },
-    {
       "number": 72215,
       "title": "construct models of the full real group for the relative discrete series test",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/72215",
       "head": "f36d665680ab6672b280f8b73440bc485fea4ed0",
-      "status": "revision",
-      "dependentDrafts": 9,
-      "waitingFor": []
-    },
-    {
-      "number": 72374,
-      "title": "evaluate sums and products over the embeddings at an infinite place",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/72374",
-      "head": "f433b19779be734c21a712e4c7a8e73a826c2803",
+      "localCI": {
+        "base": "2d55339fe6eab663d6e989e60e37a92d30ad26cc",
+        "head": "f36d665680ab6672b280f8b73440bc485fea4ed0"
+      },
       "status": "revision",
       "dependentDrafts": 9,
       "waitingFor": []
