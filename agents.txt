@@ -1,6 +1,6 @@
 Algebraic reciprocity for number fields · Buzzard–Gee Conjecture 3.2.1
 LanglandsConjectures.LAlgebraicReciprocity
-Snapshot 2026-12-29T20:40:56Z
+Snapshot 2026-12-29T20:50:59Z
 https://kbuzzard.github.io/TauCeti/
 
 All the code for the statement is written. We need reviewers for existing PRs.
@@ -11,21 +11,24 @@ https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd
 https://arxiv.org/pdf/1009.0785#page=18
 
 For members of the Tau Ceti GitHub review team only
-These PRs are ready for review. Each passed hosted CI or the full checks locally.
+No PR is flagged as ready for review. These targets are still waiting for CI.
 The following single-round dry run restricts work to listed PRs and to review.
 It does not post a review. Run with your own authorised reviewer account.
-tauceti work --github --no-forgejo --only review --pr 72185 --dry-run
+tauceti work --github --no-forgejo --only review --pr 67893,70250,72374,70315 --dry-run
 For an actual review, inspect the choice, then remove only --dry-run. This can
 post a review. A worker may skip any PR, including one claimed by a peer.
 Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
 Do not replace them with --roadmap-only or run a general worker.
 
 PRs in scope at the snapshot time
-#72185  https://github.com/TauCetiProject/TauCeti/pull/72185  82a2ce826046cf363047b19437d2bdedeb774138  choose automorphic data and compare adelic growth for different embeddings
+#67893  https://github.com/TauCetiProject/TauCeti/pull/67893  2e9bd012ecd0548b6522999905dda343d4265637  continuous sections of semidirect products up to conjugacy
+#70250  https://github.com/TauCetiProject/TauCeti/pull/70250  cb8fc46263d8ebb791c5490ea316300e5d5dadc5  specialize a conjugator to a rational point over an algebraically closed field
+#72374  https://github.com/TauCetiProject/TauCeti/pull/72374  b91ede95da9c6527ecb8b27bcf8e820c53e1c628  evaluate sums and products over the embeddings at an infinite place
+#70315  https://github.com/TauCetiProject/TauCeti/pull/70315  f07924858a15c51456a37d5a607b611d7ea3a8a8  independence of the infinitesimal character from the positive system
 
 Progress from Tau Ceti main
-77364cc14b4dadae4ce0b9c46015a354b04f7233
-64 merged, 35 open, 44 draft changes.
+3b8e3a1a5e2eba91c26ce3194549ead045dc29af
+65 merged, 34 open, 44 draft changes.
 The arrays open, merged and drafts in status.json describe existing work.
 A draft is a planned submission. It is not an invitation to reimplement it.
 https://kbuzzard.github.io/TauCeti/status.json

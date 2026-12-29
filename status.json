@@ -3,12 +3,12 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-29T20:40:56Z",
+  "generatedAt": "2026-12-29T20:50:59Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
   "goal": "State Conjecture 3.2.1 in Formal Conjectures with one import and every definition on Tau Ceti main.",
-  "main": "77364cc14b4dadae4ce0b9c46015a354b04f7233",
+  "main": "3b8e3a1a5e2eba91c26ce3194549ead045dc29af",
   "mainOnlyVerified": false,
   "review": {
     "branch": "bg321",
@@ -29,21 +29,22 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [
-      72185
-    ],
+    "reviewCandidates": [],
     "workerScope": [
-      72185
+      67893,
+      70250,
+      72374,
+      70315
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 72185 --dry-run"
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 67893,70250,72374,70315 --dry-run"
   },
   "counts": {
-    "merged": 64,
-    "open": 35,
+    "merged": 65,
+    "open": 34,
     "drafted": 44,
     "draftFiles": 56,
-    "staging": 6,
-    "review": 1
+    "staging": 5,
+    "review": 0
   },
   "mostDependedOn": [
     {
@@ -64,19 +65,6 @@
     }
   ],
   "open": [
-    {
-      "number": 72185,
-      "title": "choose automorphic data and compare adelic growth for different embeddings",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/72185",
-      "head": "82a2ce826046cf363047b19437d2bdedeb774138",
-      "localCI": {
-        "base": "77364cc14b4dadae4ce0b9c46015a354b04f7233",
-        "head": "82a2ce826046cf363047b19437d2bdedeb774138"
-      },
-      "status": "review",
-      "dependentDrafts": 10,
-      "waitingFor": []
-    },
     {
       "number": 74804,
       "title": "realize a pinned action on the torus of a root model",
@@ -126,25 +114,25 @@
       "waitingFor": []
     },
     {
-      "number": 70311,
-      "title": "K-finite vectors and pointwise derivatives in smooth coinduction",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/70311",
-      "head": "0e9f329ed981fc66b236a77963dce838021a1b32",
-      "localCI": {
-        "base": "2d55339fe6eab663d6e989e60e37a92d30ad26cc",
-        "head": "0e9f329ed981fc66b236a77963dce838021a1b32"
-      },
-      "status": "staging",
-      "dependentDrafts": 4,
-      "waitingFor": []
-    },
-    {
       "number": 69003,
       "title": "extend an inducing exponent from the split centre",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/69003",
       "head": "59f93530496e1e8b469c4b78f0201374d9afad79",
       "status": "staging",
       "dependentDrafts": 3,
+      "waitingFor": []
+    },
+    {
+      "number": 72185,
+      "title": "choose automorphic data and compare adelic growth for different embeddings",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/72185",
+      "head": "82a2ce826046cf363047b19437d2bdedeb774138",
+      "localCI": {
+        "base": "77364cc14b4dadae4ce0b9c46015a354b04f7233",
+        "head": "82a2ce826046cf363047b19437d2bdedeb774138"
+      },
+      "status": "approved",
+      "dependentDrafts": 10,
       "waitingFor": []
     },
     {
@@ -163,15 +151,6 @@
       "head": "cb8fc46263d8ebb791c5490ea316300e5d5dadc5",
       "status": "queued",
       "dependentDrafts": 12,
-      "waitingFor": []
-    },
-    {
-      "number": 67937,
-      "title": "differentiate the character lattice of a split torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/67937",
-      "head": "3647a833b8730671225dfec5b13f22f5e9cd0c27",
-      "status": "queued",
-      "dependentDrafts": 9,
       "waitingFor": []
     },
     {
@@ -355,6 +334,15 @@
       "waitingFor": []
     },
     {
+      "number": 67937,
+      "title": "differentiate the character lattice of a split torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/67937",
+      "head": "3647a833b8730671225dfec5b13f22f5e9cd0c27",
+      "status": "conflict",
+      "dependentDrafts": 9,
+      "waitingFor": []
+    },
+    {
       "number": 72155,
       "title": "choose maximal tori at infinity and count both embedding labels",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/72155",
@@ -433,10 +421,8 @@
           "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/GKModule/Coinduced.lean"
         }
       ],
-      "waitingFor": [
-        70311
-      ],
-      "outstandingDependencies": 1
+      "waitingFor": [],
+      "outstandingDependencies": 0
     },
     {
       "name": "ExternalTensor",
@@ -569,6 +555,22 @@
       "outstandingDependencies": 1
     },
     {
+      "name": "RealInduction",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "RealInduction",
+          "section": "4.2",
+          "description": "Normalize real parabolic induction by the adjoint determinant on the unipotent radical",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/RealInduction.lean"
+        }
+      ],
+      "waitingFor": [
+        73173
+      ],
+      "outstandingDependencies": 1
+    },
+    {
       "name": "RealRestrictionConjugation",
       "status": "draft",
       "modules": [
@@ -642,23 +644,6 @@
       "waitingFor": [
         72185,
         73169
-      ],
-      "outstandingDependencies": 2
-    },
-    {
-      "name": "RealInduction",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "RealInduction",
-          "section": "4.2",
-          "description": "Normalize real parabolic induction by the adjoint determinant on the unipotent radical",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/RealInduction.lean"
-        }
-      ],
-      "waitingFor": [
-        73173,
-        70311
       ],
       "outstandingDependencies": 2
     },
@@ -1238,7 +1223,7 @@
         "RealInduction",
         "RelativeDiscreteSeries"
       ],
-      "outstandingDependencies": 55
+      "outstandingDependencies": 54
     },
     {
       "name": "Association",
@@ -1257,7 +1242,7 @@
         "UnramifiedComparison",
         "LocalAtPrime"
       ],
-      "outstandingDependencies": 78
+      "outstandingDependencies": 77
     }
   ],
   "merged": [
@@ -1372,6 +1357,14 @@
       "head": "a95acd9241f1d5e1c54baf48f4401046887da017",
       "status": "merged",
       "commit": "32b4cf19205be2b0415317151dfaafd9d39a7424"
+    },
+    {
+      "number": 70311,
+      "title": "K-finite vectors and pointwise derivatives in smooth coinduction",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/70311",
+      "head": "0e9f329ed981fc66b236a77963dce838021a1b32",
+      "status": "merged",
+      "commit": "24630913af0817457d7f362cb569705bd0a2fa93"
     },
     {
       "number": 70146,
