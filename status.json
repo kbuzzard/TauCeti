@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-29T14:49:17Z",
+  "generatedAt": "2026-12-29T15:10:42Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -31,12 +31,12 @@
     "workerForReviewTeamOnly": true,
     "reviewCandidates": [],
     "workerScope": [
+      69575,
       69650,
       67893,
-      70250,
-      72185
+      70250
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 69650,67893,70250,72185 --dry-run"
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 69575,69650,67893,70250 --dry-run"
   },
   "counts": {
     "merged": 64,
@@ -76,6 +76,15 @@
       },
       "status": "staging",
       "dependentDrafts": 4,
+      "waitingFor": []
+    },
+    {
+      "number": 69575,
+      "title": "tensor a Harish-Chandra module with a trivial factor",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/69575",
+      "head": "cb48b0d754a715b58654f722d08d46f5f7b04964",
+      "status": "building",
+      "dependentDrafts": 7,
       "waitingFor": []
     },
     {
@@ -164,15 +173,6 @@
       "title": "Zariski density of the real points of the Deligne torus",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/69029",
       "head": "96c41c09b9e0400abd2fcbe3a3ea87852ce00b08",
-      "status": "queued",
-      "dependentDrafts": 7,
-      "waitingFor": []
-    },
-    {
-      "number": 69575,
-      "title": "tensor a Harish-Chandra module with a trivial factor",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/69575",
-      "head": "cb48b0d754a715b58654f722d08d46f5f7b04964",
       "status": "queued",
       "dependentDrafts": 7,
       "waitingFor": []
@@ -322,6 +322,18 @@
       "waitingFor": []
     },
     {
+      "number": 72155,
+      "title": "choose maximal tori at infinity and count both embedding labels",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/72155",
+      "head": "f8b373ee7ba2ef41230875f5f3b01bebe4f37a8e",
+      "status": "prerequisite",
+      "dependentDrafts": 9,
+      "waitingFor": [
+        72374,
+        67937
+      ]
+    },
+    {
       "number": 74804,
       "title": "realize a pinned action on the torus of a root model",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/74804",
@@ -330,7 +342,7 @@
         "base": "6eb5ff9da9da0e6c1b2f2798046e081b773cecc8",
         "head": "ba3353afcd4a0e1b3c8307fde4e9aa4e2e352933"
       },
-      "status": "pending",
+      "status": "revision",
       "dependentDrafts": 21,
       "waitingFor": []
     },
@@ -343,21 +355,9 @@
         "base": "400c973755de58fa2b4774520d5ba0c5e58c7359",
         "head": "5252df3bb213479b16bb5b019b1f218210b1d837"
       },
-      "status": "pending",
+      "status": "revision",
       "dependentDrafts": 19,
       "waitingFor": []
-    },
-    {
-      "number": 72155,
-      "title": "choose maximal tori at infinity and count both embedding labels",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/72155",
-      "head": "f8b373ee7ba2ef41230875f5f3b01bebe4f37a8e",
-      "status": "prerequisite",
-      "dependentDrafts": 9,
-      "waitingFor": [
-        72374,
-        67937
-      ]
     },
     {
       "number": 72215,
