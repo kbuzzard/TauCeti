@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-29T11:19:05Z",
+  "generatedAt": "2026-12-29T11:45:56Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -29,14 +29,13 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [],
-    "workerScope": [
-      69650,
-      67893,
-      70250,
-      72185
+    "reviewCandidates": [
+      74804
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 69650,67893,70250,72185 --dry-run"
+    "workerScope": [
+      74804
+    ],
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 74804 --dry-run"
   },
   "counts": {
     "merged": 59,
@@ -44,7 +43,7 @@
     "drafted": 44,
     "draftFiles": 57,
     "staging": 5,
-    "review": 0
+    "review": 1
   },
   "mostDependedOn": [
     {
@@ -65,6 +64,19 @@
     }
   ],
   "open": [
+    {
+      "number": 74804,
+      "title": "realize a pinned action on the torus of a root model",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/74804",
+      "head": "d7c85c29d9dead0d313500c5591364bf28659191",
+      "localCI": {
+        "base": "2d55339fe6eab663d6e989e60e37a92d30ad26cc",
+        "head": "d7c85c29d9dead0d313500c5591364bf28659191"
+      },
+      "status": "review",
+      "dependentDrafts": 21,
+      "waitingFor": []
+    },
     {
       "number": 69070,
       "title": "detect algebraic cocharacters by weight spaces on points",
@@ -111,6 +123,15 @@
       "waitingFor": []
     },
     {
+      "number": 71742,
+      "title": "evaluate a faithful matrix test on a finite semidirect product",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/71742",
+      "head": "40abd0bce32dabcd6e96b2f375200853c1105236",
+      "status": "building",
+      "dependentDrafts": 6,
+      "waitingFor": []
+    },
+    {
       "number": 69650,
       "title": "characterize actions factoring through a finite Galois level",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/69650",
@@ -142,6 +163,15 @@
       "title": "choose automorphic data and compare adelic growth for different embeddings",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/72185",
       "head": "82a2ce826046cf363047b19437d2bdedeb774138",
+      "status": "queued",
+      "dependentDrafts": 10,
+      "waitingFor": []
+    },
+    {
+      "number": 73169,
+      "title": "construct Lie group charts for the points at an infinite place",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/73169",
+      "head": "8ecfb3af4210c9b5fb8244c4bd15261567ec1852",
       "status": "queued",
       "dependentDrafts": 10,
       "waitingFor": []
@@ -228,15 +258,6 @@
       "waitingFor": []
     },
     {
-      "number": 71742,
-      "title": "evaluate a faithful matrix test on a finite semidirect product",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/71742",
-      "head": "40abd0bce32dabcd6e96b2f375200853c1105236",
-      "status": "queued",
-      "dependentDrafts": 6,
-      "waitingFor": []
-    },
-    {
       "number": 68924,
       "title": "construct the algebraic determinant character of a finite free comodule",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/68924",
@@ -300,12 +321,12 @@
       "waitingFor": []
     },
     {
-      "number": 74804,
-      "title": "realize a pinned action on the torus of a root model",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/74804",
-      "head": "d7c85c29d9dead0d313500c5591364bf28659191",
-      "status": "pending",
-      "dependentDrafts": 21,
+      "number": 74331,
+      "title": "essentially square-integrable globalizations of compact-finite modules",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/74331",
+      "head": "085616b8e0a002c0ca71a7481029b46db00f50de",
+      "status": "queued",
+      "dependentDrafts": 3,
       "waitingFor": []
     },
     {
@@ -341,15 +362,6 @@
       "waitingFor": []
     },
     {
-      "number": 73169,
-      "title": "construct Lie group charts for the points at an infinite place",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/73169",
-      "head": "dc8bba6f6bcf189620f3d9ee3be54b19a4b2278a",
-      "status": "revision",
-      "dependentDrafts": 10,
-      "waitingFor": []
-    },
-    {
       "number": 72601,
       "title": "the space of automorphic forms and its right translations",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/72601",
@@ -372,15 +384,6 @@
       "title": "the half modulus of a real parabolic from its adjoint action",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/73173",
       "head": "a23da5e1087d6c9a63284866ae77d7587a0b6abd",
-      "status": "revision",
-      "dependentDrafts": 3,
-      "waitingFor": []
-    },
-    {
-      "number": 74331,
-      "title": "essentially square-integrable globalizations of compact-finite modules",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/74331",
-      "head": "6c8483b94b07b8bc0676221ad967d79482c97f23",
       "status": "revision",
       "dependentDrafts": 3,
       "waitingFor": []
