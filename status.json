@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-29T16:46:27Z",
+  "generatedAt": "2026-12-29T17:07:04Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -85,6 +85,19 @@
       },
       "status": "staging",
       "dependentDrafts": 4,
+      "waitingFor": []
+    },
+    {
+      "number": 74804,
+      "title": "realize a pinned action on the torus of a root model",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/74804",
+      "head": "d0c2c9de1585a061650943e3697ff6aefc3fb8bb",
+      "localCI": {
+        "base": "cbc82c39a3769b1e927ea5aa21a847019f72402d",
+        "head": "d0c2c9de1585a061650943e3697ff6aefc3fb8bb"
+      },
+      "status": "approved",
+      "dependentDrafts": 21,
       "waitingFor": []
     },
     {
@@ -314,19 +327,6 @@
         72374,
         67937
       ]
-    },
-    {
-      "number": 74804,
-      "title": "realize a pinned action on the torus of a root model",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/74804",
-      "head": "ba3353afcd4a0e1b3c8307fde4e9aa4e2e352933",
-      "localCI": {
-        "base": "6eb5ff9da9da0e6c1b2f2798046e081b773cecc8",
-        "head": "ba3353afcd4a0e1b3c8307fde4e9aa4e2e352933"
-      },
-      "status": "revision",
-      "dependentDrafts": 21,
-      "waitingFor": []
     },
     {
       "number": 67896,
