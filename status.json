@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-29T11:58:54Z",
+  "generatedAt": "2026-12-29T12:07:34Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -29,14 +29,13 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [],
-    "workerScope": [
-      71742,
-      69650,
-      67893,
-      70250
+    "reviewCandidates": [
+      71742
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 71742,69650,67893,70250 --dry-run"
+    "workerScope": [
+      71742
+    ],
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 71742 --dry-run"
   },
   "counts": {
     "merged": 59,
@@ -44,7 +43,7 @@
     "drafted": 44,
     "draftFiles": 57,
     "staging": 5,
-    "review": 0
+    "review": 1
   },
   "mostDependedOn": [
     {
@@ -65,6 +64,15 @@
     }
   ],
   "open": [
+    {
+      "number": 71742,
+      "title": "evaluate a faithful matrix test on a finite semidirect product",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/71742",
+      "head": "40abd0bce32dabcd6e96b2f375200853c1105236",
+      "status": "review",
+      "dependentDrafts": 6,
+      "waitingFor": []
+    },
     {
       "number": 69070,
       "title": "detect algebraic cocharacters by weight spaces on points",
@@ -111,12 +119,12 @@
       "waitingFor": []
     },
     {
-      "number": 71742,
-      "title": "evaluate a faithful matrix test on a finite semidirect product",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/71742",
-      "head": "40abd0bce32dabcd6e96b2f375200853c1105236",
+      "number": 69054,
+      "title": "unramified parameters and matching on the full Weil group",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/69054",
+      "head": "434f423d1ee5f52a8c01fe44297318b8e3fdb148",
       "status": "building",
-      "dependentDrafts": 6,
+      "dependentDrafts": 3,
       "waitingFor": []
     },
     {
@@ -300,10 +308,10 @@
       "waitingFor": []
     },
     {
-      "number": 69054,
-      "title": "unramified parameters and matching on the full Weil group",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/69054",
-      "head": "434f423d1ee5f52a8c01fe44297318b8e3fdb148",
+      "number": 73173,
+      "title": "the half modulus of a real parabolic from its adjoint action",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/73173",
+      "head": "f2345a3abdd27faf3e73825d8680c5dd19d6a921",
       "status": "queued",
       "dependentDrafts": 3,
       "waitingFor": []
@@ -345,10 +353,6 @@
       "title": "realize a pinned action on the torus of a root model",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/74804",
       "head": "d7c85c29d9dead0d313500c5591364bf28659191",
-      "localCI": {
-        "base": "2d55339fe6eab663d6e989e60e37a92d30ad26cc",
-        "head": "d7c85c29d9dead0d313500c5591364bf28659191"
-      },
       "status": "revision",
       "dependentDrafts": 21,
       "waitingFor": []
@@ -378,15 +382,6 @@
       "head": "a26976a325b0f1583ddaaf506f0a3701f51b05a5",
       "status": "revision",
       "dependentDrafts": 5,
-      "waitingFor": []
-    },
-    {
-      "number": 73173,
-      "title": "the half modulus of a real parabolic from its adjoint action",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/73173",
-      "head": "a23da5e1087d6c9a63284866ae77d7587a0b6abd",
-      "status": "revision",
-      "dependentDrafts": 3,
       "waitingFor": []
     },
     {
