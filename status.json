@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-29T09:16:46Z",
+  "generatedAt": "2026-12-29T09:27:49Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -29,23 +29,28 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [
-      72221
-    ],
+    "reviewCandidates": [],
     "workerScope": [
-      72221
+      67893,
+      70250,
+      72215,
+      72374
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 72221 --dry-run"
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 67893,70250,72215,72374 --dry-run"
   },
   "counts": {
     "merged": 57,
-    "open": 40,
-    "drafted": 45,
-    "draftFiles": 59,
+    "open": 41,
+    "drafted": 44,
+    "draftFiles": 57,
     "staging": 7,
-    "review": 1
+    "review": 0
   },
   "mostDependedOn": [
+    {
+      "number": 74804,
+      "dependentDrafts": 21
+    },
     {
       "number": 67896,
       "dependentDrafts": 19
@@ -57,22 +62,9 @@
     {
       "number": 67893,
       "dependentDrafts": 16
-    },
-    {
-      "number": 70250,
-      "dependentDrafts": 12
     }
   ],
   "open": [
-    {
-      "number": 72221,
-      "title": "identify points of a Hopf quotient with the topological subgroup",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/72221",
-      "head": "a26976a325b0f1583ddaaf506f0a3701f51b05a5",
-      "status": "review",
-      "dependentDrafts": 5,
-      "waitingFor": []
-    },
     {
       "number": 69070,
       "title": "detect algebraic cocharacters by weight spaces on points",
@@ -254,6 +246,15 @@
       "waitingFor": []
     },
     {
+      "number": 74804,
+      "title": "realize a pinned action on the torus of a root model",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/74804",
+      "head": "d7c85c29d9dead0d313500c5591364bf28659191",
+      "status": "pending",
+      "dependentDrafts": 21,
+      "waitingFor": []
+    },
+    {
       "number": 72155,
       "title": "choose maximal tori at infinity and count both embedding labels",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/72155",
@@ -344,6 +345,15 @@
       "title": "construct the algebraic determinant character of a finite free comodule",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/68924",
       "head": "28da4ecd30f4bae16f822dde0c8f0e4874b5edc6",
+      "status": "revision",
+      "dependentDrafts": 5,
+      "waitingFor": []
+    },
+    {
+      "number": 72221,
+      "title": "identify points of a Hopf quotient with the topological subgroup",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/72221",
+      "head": "a26976a325b0f1583ddaaf506f0a3701f51b05a5",
       "status": "revision",
       "dependentDrafts": 5,
       "waitingFor": []
@@ -461,26 +471,6 @@
     }
   ],
   "drafts": [
-    {
-      "name": "TorusEmbedding",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "TorusEmbedding",
-          "section": "1.1",
-          "description": "The pinned torus on points",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/Pinning/RootModel/TorusEmbedding.lean"
-        },
-        {
-          "name": "PinnedAction",
-          "section": "1.1",
-          "description": "Lifting a based action to the pinned group",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/Pinning/RootModel/PinnedAction.lean"
-        }
-      ],
-      "waitingFor": [],
-      "outstandingDependencies": 0
-    },
     {
       "name": "DeRhamOfGL",
       "status": "draft",
@@ -674,7 +664,7 @@
       ],
       "waitingFor": [
         69070,
-        "TorusEmbedding"
+        74804
       ],
       "outstandingDependencies": 2
     },
@@ -809,7 +799,7 @@
         }
       ],
       "waitingFor": [
-        "TorusEmbedding",
+        74804,
         70250
       ],
       "outstandingDependencies": 2
@@ -826,7 +816,7 @@
         }
       ],
       "waitingFor": [
-        "TorusEmbedding",
+        74804,
         67896,
         69650
       ],
@@ -907,7 +897,7 @@
       ],
       "waitingFor": [
         "AbsoluteRootData",
-        "TorusEmbedding",
+        74804,
         67893
       ],
       "outstandingDependencies": 5

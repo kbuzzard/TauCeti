@@ -1,6 +1,6 @@
 Algebraic reciprocity for number fields · Buzzard–Gee Conjecture 3.2.1
 LanglandsConjectures.LAlgebraicReciprocity
-Snapshot 2026-12-29T09:16:46Z
+Snapshot 2026-12-29T09:27:49Z
 https://kbuzzard.github.io/TauCeti/
 
 All the code for the statement is written. We need reviewers for existing PRs.
@@ -11,21 +11,24 @@ https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd
 https://arxiv.org/pdf/1009.0785#page=18
 
 For members of the Tau Ceti GitHub review team only
-CI has passed on the candidates below.
+No PR is flagged as ready for review. These targets are still waiting for CI.
 The following single-round dry run restricts work to listed PRs and to review.
 It does not post a review. Run with your own authorised reviewer account.
-tauceti work --github --no-forgejo --only review --pr 72221 --dry-run
+tauceti work --github --no-forgejo --only review --pr 67893,70250,72215,72374 --dry-run
 For an actual review, inspect the choice, then remove only --dry-run. This can
 post a review. A worker may skip any PR, including one claimed by a peer.
 Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
 Do not replace them with --roadmap-only or run a general worker.
 
 PRs in scope at the snapshot time
-#72221  https://github.com/TauCetiProject/TauCeti/pull/72221  a26976a325b0f1583ddaaf506f0a3701f51b05a5  identify points of a Hopf quotient with the topological subgroup
+#67893  https://github.com/TauCetiProject/TauCeti/pull/67893  2e9bd012ecd0548b6522999905dda343d4265637  continuous sections of semidirect products up to conjugacy
+#70250  https://github.com/TauCetiProject/TauCeti/pull/70250  41fb8e53b3cac01bee30e3432fd70ef3c9b15083  specialize a conjugator to a rational point over an algebraically closed field
+#72215  https://github.com/TauCetiProject/TauCeti/pull/72215  f36d665680ab6672b280f8b73440bc485fea4ed0  construct models of the full real group for the relative discrete series test
+#72374  https://github.com/TauCetiProject/TauCeti/pull/72374  f433b19779be734c21a712e4c7a8e73a826c2803  evaluate sums and products over the embeddings at an infinite place
 
 Progress from Tau Ceti main
 2d55339fe6eab663d6e989e60e37a92d30ad26cc
-57 merged, 40 open, 45 draft changes.
+57 merged, 41 open, 44 draft changes.
 The arrays open, merged and drafts in status.json describe existing work.
 A draft is a planned submission. It is not an invitation to reimplement it.
 https://kbuzzard.github.io/TauCeti/status.json
