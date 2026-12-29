@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-29T19:44:08Z",
+  "generatedAt": "2026-12-29T19:56:48Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -43,7 +43,7 @@
     "open": 35,
     "drafted": 44,
     "draftFiles": 56,
-    "staging": 5,
+    "staging": 6,
     "review": 0
   },
   "mostDependedOn": [
@@ -89,6 +89,19 @@
       },
       "status": "staging",
       "dependentDrafts": 10,
+      "waitingFor": []
+    },
+    {
+      "number": 72215,
+      "title": "construct models of the full real group for the relative discrete series test",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/72215",
+      "head": "706097cad9627a8d00ff8e324cade97bbd6e000f",
+      "localCI": {
+        "base": "cbc82c39a3769b1e927ea5aa21a847019f72402d",
+        "head": "706097cad9627a8d00ff8e324cade97bbd6e000f"
+      },
+      "status": "staging",
+      "dependentDrafts": 9,
       "waitingFor": []
     },
     {
@@ -377,19 +390,6 @@
       "waitingFor": []
     },
     {
-      "number": 72215,
-      "title": "construct models of the full real group for the relative discrete series test",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/72215",
-      "head": "68af37274610e08c9d0c18508cd10e833eaf41ef",
-      "localCI": {
-        "base": "cbc82c39a3769b1e927ea5aa21a847019f72402d",
-        "head": "68af37274610e08c9d0c18508cd10e833eaf41ef"
-      },
-      "status": "revision",
-      "dependentDrafts": 9,
-      "waitingFor": []
-    },
-    {
       "number": 70280,
       "title": "transport characters of conjugate diagonalizable subgroups",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/70280",
@@ -470,6 +470,22 @@
       ],
       "waitingFor": [
         74804
+      ],
+      "outstandingDependencies": 1
+    },
+    {
+      "name": "RegularFunction",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "RegularFunction",
+          "section": "2.2",
+          "description": "Evaluate regular functions smoothly in either embedding at infinity",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/NumberTheory/NumberField/Global/AdelicPoints/RegularFunction.lean"
+        }
+      ],
+      "waitingFor": [
+        72215
       ],
       "outstandingDependencies": 1
     },
@@ -568,22 +584,6 @@
       ],
       "waitingFor": [
         69029
-      ],
-      "outstandingDependencies": 1
-    },
-    {
-      "name": "RegularFunction",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "RegularFunction",
-          "section": "2.2",
-          "description": "Evaluate regular functions smoothly in either embedding at infinity",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/NumberTheory/NumberField/Global/AdelicPoints/RegularFunction.lean"
-        }
-      ],
-      "waitingFor": [
-        72215
       ],
       "outstandingDependencies": 1
     },
