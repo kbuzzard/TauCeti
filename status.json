@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-29T11:04:04Z",
+  "generatedAt": "2026-12-29T11:10:34Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -29,14 +29,13 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [],
-    "workerScope": [
-      67896,
-      69650,
-      67893,
-      72185
+    "reviewCandidates": [
+      67896
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 67896,69650,67893,72185 --dry-run"
+    "workerScope": [
+      67896
+    ],
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 67896 --dry-run"
   },
   "counts": {
     "merged": 59,
@@ -44,7 +43,7 @@
     "drafted": 44,
     "draftFiles": 57,
     "staging": 5,
-    "review": 0
+    "review": 1
   },
   "mostDependedOn": [
     {
@@ -65,6 +64,19 @@
     }
   ],
   "open": [
+    {
+      "number": 67896,
+      "title": "transport scalar actions to points of a model after base change",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/67896",
+      "head": "ce9d6f03440ee0a7127a03e808ef2d0c5e743373",
+      "localCI": {
+        "base": "2d55339fe6eab663d6e989e60e37a92d30ad26cc",
+        "head": "ce9d6f03440ee0a7127a03e808ef2d0c5e743373"
+      },
+      "status": "review",
+      "dependentDrafts": 19,
+      "waitingFor": []
+    },
     {
       "number": 69070,
       "title": "detect algebraic cocharacters by weight spaces on points",
@@ -111,15 +123,6 @@
       "waitingFor": []
     },
     {
-      "number": 67896,
-      "title": "transport scalar actions to points of a model after base change",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/67896",
-      "head": "ce9d6f03440ee0a7127a03e808ef2d0c5e743373",
-      "status": "queued",
-      "dependentDrafts": 19,
-      "waitingFor": []
-    },
-    {
       "number": 69650,
       "title": "characterize actions factoring through a finite Galois level",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/69650",
@@ -135,6 +138,15 @@
       "head": "2e9bd012ecd0548b6522999905dda343d4265637",
       "status": "queued",
       "dependentDrafts": 16,
+      "waitingFor": []
+    },
+    {
+      "number": 70250,
+      "title": "specialize a conjugator to a rational point over an algebraically closed field",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/70250",
+      "head": "cb8fc46263d8ebb791c5490ea316300e5d5dadc5",
+      "status": "queued",
+      "dependentDrafts": 12,
       "waitingFor": []
     },
     {
@@ -264,6 +276,15 @@
       "waitingFor": []
     },
     {
+      "number": 73457,
+      "title": "transport labelled period spaces along a coefficient extension",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/73457",
+      "head": "ce9468f0d833e80e50c65e9dbd5551e09c1e7dee",
+      "status": "queued",
+      "dependentDrafts": 5,
+      "waitingFor": []
+    },
+    {
       "number": 73843,
       "title": "the valuation cocharacter of an unramified torus",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
@@ -314,15 +335,6 @@
       ]
     },
     {
-      "number": 70250,
-      "title": "specialize a conjugator to a rational point over an algebraically closed field",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/70250",
-      "head": "41fb8e53b3cac01bee30e3432fd70ef3c9b15083",
-      "status": "revision",
-      "dependentDrafts": 12,
-      "waitingFor": []
-    },
-    {
       "number": 73169,
       "title": "construct Lie group charts for the points at an infinite place",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/73169",
@@ -345,15 +357,6 @@
       "title": "identify points of a Hopf quotient with the topological subgroup",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/72221",
       "head": "a26976a325b0f1583ddaaf506f0a3701f51b05a5",
-      "status": "revision",
-      "dependentDrafts": 5,
-      "waitingFor": []
-    },
-    {
-      "number": 73457,
-      "title": "transport labelled period spaces along a coefficient extension",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/73457",
-      "head": "811fff3ae5e5abf96d17d19f65b3622d3867bb54",
       "status": "revision",
       "dependentDrafts": 5,
       "waitingFor": []
