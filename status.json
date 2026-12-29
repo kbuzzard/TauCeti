@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-29T11:10:34Z",
+  "generatedAt": "2026-12-29T11:19:05Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -29,13 +29,14 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [
-      67896
-    ],
+    "reviewCandidates": [],
     "workerScope": [
-      67896
+      69650,
+      67893,
+      70250,
+      72185
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 67896 --dry-run"
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 69650,67893,70250,72185 --dry-run"
   },
   "counts": {
     "merged": 59,
@@ -43,7 +44,7 @@
     "drafted": 44,
     "draftFiles": 57,
     "staging": 5,
-    "review": 1
+    "review": 0
   },
   "mostDependedOn": [
     {
@@ -64,19 +65,6 @@
     }
   ],
   "open": [
-    {
-      "number": 67896,
-      "title": "transport scalar actions to points of a model after base change",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/67896",
-      "head": "ce9d6f03440ee0a7127a03e808ef2d0c5e743373",
-      "localCI": {
-        "base": "2d55339fe6eab663d6e989e60e37a92d30ad26cc",
-        "head": "ce9d6f03440ee0a7127a03e808ef2d0c5e743373"
-      },
-      "status": "review",
-      "dependentDrafts": 19,
-      "waitingFor": []
-    },
     {
       "number": 69070,
       "title": "detect algebraic cocharacters by weight spaces on points",
@@ -294,6 +282,15 @@
       "waitingFor": []
     },
     {
+      "number": 69016,
+      "title": "positive values and signs of central cocharacters",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/69016",
+      "head": "a40a2ccf83b2a1133b1d7b3be0cfeac0434dafab",
+      "status": "queued",
+      "dependentDrafts": 3,
+      "waitingFor": []
+    },
+    {
       "number": 69054,
       "title": "unramified parameters and matching on the full Weil group",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/69054",
@@ -335,6 +332,15 @@
       ]
     },
     {
+      "number": 67896,
+      "title": "transport scalar actions to points of a model after base change",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/67896",
+      "head": "ce9d6f03440ee0a7127a03e808ef2d0c5e743373",
+      "status": "revision",
+      "dependentDrafts": 19,
+      "waitingFor": []
+    },
+    {
       "number": 73169,
       "title": "construct Lie group charts for the points at an infinite place",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/73169",
@@ -359,15 +365,6 @@
       "head": "a26976a325b0f1583ddaaf506f0a3701f51b05a5",
       "status": "revision",
       "dependentDrafts": 5,
-      "waitingFor": []
-    },
-    {
-      "number": 69016,
-      "title": "positive values and signs of central cocharacters",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/69016",
-      "head": "a52f87344683241bd0521976a0eb50ae4c478800",
-      "status": "revision",
-      "dependentDrafts": 3,
       "waitingFor": []
     },
     {
