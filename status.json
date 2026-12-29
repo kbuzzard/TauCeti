@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-29T22:15:00Z",
+  "generatedAt": "2026-12-29T22:28:02Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -29,13 +29,14 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [
-      70315
-    ],
+    "reviewCandidates": [],
     "workerScope": [
-      70315
+      67893,
+      70250,
+      67937,
+      72374
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 70315 --dry-run"
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 67893,70250,67937,72374 --dry-run"
   },
   "counts": {
     "merged": 65,
@@ -43,7 +44,7 @@
     "drafted": 43,
     "draftFiles": 55,
     "staging": 6,
-    "review": 1
+    "review": 0
   },
   "mostDependedOn": [
     {
@@ -64,19 +65,6 @@
     }
   ],
   "open": [
-    {
-      "number": 70315,
-      "title": "independence of the infinitesimal character from the positive system",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/70315",
-      "head": "f07924858a15c51456a37d5a607b611d7ea3a8a8",
-      "localCI": {
-        "base": "3b8e3a1a5e2eba91c26ce3194549ead045dc29af",
-        "head": "f07924858a15c51456a37d5a607b611d7ea3a8a8"
-      },
-      "status": "review",
-      "dependentDrafts": 8,
-      "waitingFor": []
-    },
     {
       "number": 74804,
       "title": "realize a pinned action on the torus of a root model",
@@ -399,6 +387,19 @@
       },
       "status": "revision",
       "dependentDrafts": 19,
+      "waitingFor": []
+    },
+    {
+      "number": 70315,
+      "title": "independence of the infinitesimal character from the positive system",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/70315",
+      "head": "f07924858a15c51456a37d5a607b611d7ea3a8a8",
+      "localCI": {
+        "base": "3b8e3a1a5e2eba91c26ce3194549ead045dc29af",
+        "head": "f07924858a15c51456a37d5a607b611d7ea3a8a8"
+      },
+      "status": "revision",
+      "dependentDrafts": 8,
       "waitingFor": []
     },
     {
