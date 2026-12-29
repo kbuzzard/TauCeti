@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-29T21:36:48Z",
+  "generatedAt": "2026-12-29T21:53:54Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -394,12 +394,7 @@
       "title": "transport characters of conjugate diagonalizable subgroups",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/70280",
       "head": "98c1ebb05c9abe605467086299b98f20db0233ea",
-      "ciDetails": {
-        "url": "https://github.com/TauCetiProject/TauCeti/actions/runs/52300784911/job/162195578693",
-        "summary": "The CI runner ran out of disk space.",
-        "completedAt": "2026-12-29T03:05:47Z"
-      },
-      "status": "ci_attention",
+      "status": "revision",
       "dependentDrafts": 5,
       "waitingFor": []
     },
@@ -408,12 +403,7 @@
       "title": "transport maximal tori subject to a condition on points",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/73180",
       "head": "676222285633d5c39f9531b1647372bfc338e121",
-      "ciDetails": {
-        "url": "https://github.com/TauCetiProject/TauCeti/actions/runs/52302396180/job/162195598561",
-        "summary": "The CI runner ran out of disk space.",
-        "completedAt": "2026-12-29T02:56:47Z"
-      },
-      "status": "ci_attention",
+      "status": "revision",
       "dependentDrafts": 4,
       "waitingFor": []
     }
