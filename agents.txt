@@ -1,6 +1,6 @@
 Algebraic reciprocity for number fields · Buzzard–Gee Conjecture 3.2.1
 LanglandsConjectures.LAlgebraicReciprocity
-Snapshot 2026-12-29T10:56:11Z
+Snapshot 2026-12-29T11:04:04Z
 https://kbuzzard.github.io/TauCeti/
 
 All the code for the statement is written. We need reviewers for existing PRs.
@@ -11,17 +11,20 @@ https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd
 https://arxiv.org/pdf/1009.0785#page=18
 
 For members of the Tau Ceti GitHub review team only
-CI has passed on the candidates below.
+No PR is flagged as ready for review. These targets are still waiting for CI.
 The following single-round dry run restricts work to listed PRs and to review.
 It does not post a review. Run with your own authorised reviewer account.
-tauceti work --github --no-forgejo --only review --pr 74331 --dry-run
+tauceti work --github --no-forgejo --only review --pr 67896,69650,67893,72185 --dry-run
 For an actual review, inspect the choice, then remove only --dry-run. This can
 post a review. A worker may skip any PR, including one claimed by a peer.
 Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
 Do not replace them with --roadmap-only or run a general worker.
 
 PRs in scope at the snapshot time
-#74331  https://github.com/TauCetiProject/TauCeti/pull/74331  6c8483b94b07b8bc0676221ad967d79482c97f23  essentially square-integrable globalizations of compact-finite modules
+#67896  https://github.com/TauCetiProject/TauCeti/pull/67896  ce9d6f03440ee0a7127a03e808ef2d0c5e743373  transport scalar actions to points of a model after base change
+#69650  https://github.com/TauCetiProject/TauCeti/pull/69650  8ebee403fcb213a95fc53b4105e17fc0842ac61d  characterize actions factoring through a finite Galois level
+#67893  https://github.com/TauCetiProject/TauCeti/pull/67893  2e9bd012ecd0548b6522999905dda343d4265637  continuous sections of semidirect products up to conjugacy
+#72185  https://github.com/TauCetiProject/TauCeti/pull/72185  82a2ce826046cf363047b19437d2bdedeb774138  choose automorphic data and compare adelic growth for different embeddings
 
 Progress from Tau Ceti main
 400c973755de58fa2b4774520d5ba0c5e58c7359
