@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-29T23:00:44Z",
+  "generatedAt": "2026-12-29T23:08:27Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -30,12 +30,14 @@
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
     "reviewCandidates": [
+      69650,
       71966
     ],
     "workerScope": [
+      69650,
       71966
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 71966 --dry-run"
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 69650,71966 --dry-run"
   },
   "counts": {
     "merged": 65,
@@ -43,7 +45,7 @@
     "drafted": 43,
     "draftFiles": 55,
     "staging": 6,
-    "review": 1
+    "review": 2
   },
   "mostDependedOn": [
     {
@@ -64,6 +66,19 @@
     }
   ],
   "open": [
+    {
+      "number": 69650,
+      "title": "characterize actions factoring through a finite Galois level",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/69650",
+      "head": "2e1bbabd44de2a4e3c61c6ec118b60904af08660",
+      "localCI": {
+        "base": "3b8e3a1a5e2eba91c26ce3194549ead045dc29af",
+        "head": "2e1bbabd44de2a4e3c61c6ec118b60904af08660"
+      },
+      "status": "review",
+      "dependentDrafts": 19,
+      "waitingFor": []
+    },
     {
       "number": 71966,
       "title": "tensor modules for a finite product of Harish-Chandra pairs",
@@ -364,32 +379,6 @@
       "waitingFor": []
     },
     {
-      "number": 69650,
-      "title": "characterize actions factoring through a finite Galois level",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/69650",
-      "head": "2e1bbabd44de2a4e3c61c6ec118b60904af08660",
-      "localCI": {
-        "base": "3b8e3a1a5e2eba91c26ce3194549ead045dc29af",
-        "head": "2e1bbabd44de2a4e3c61c6ec118b60904af08660"
-      },
-      "status": "pending",
-      "dependentDrafts": 19,
-      "waitingFor": []
-    },
-    {
-      "number": 70315,
-      "title": "independence of the infinitesimal character from the positive system",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/70315",
-      "head": "f07924858a15c51456a37d5a607b611d7ea3a8a8",
-      "localCI": {
-        "base": "3b8e3a1a5e2eba91c26ce3194549ead045dc29af",
-        "head": "f07924858a15c51456a37d5a607b611d7ea3a8a8"
-      },
-      "status": "pending",
-      "dependentDrafts": 8,
-      "waitingFor": []
-    },
-    {
       "number": 72155,
       "title": "choose maximal tori at infinity and count both embedding labels",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/72155",
@@ -412,6 +401,19 @@
       },
       "status": "revision",
       "dependentDrafts": 19,
+      "waitingFor": []
+    },
+    {
+      "number": 70315,
+      "title": "independence of the infinitesimal character from the positive system",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/70315",
+      "head": "f07924858a15c51456a37d5a607b611d7ea3a8a8",
+      "localCI": {
+        "base": "3b8e3a1a5e2eba91c26ce3194549ead045dc29af",
+        "head": "f07924858a15c51456a37d5a607b611d7ea3a8a8"
+      },
+      "status": "revision",
+      "dependentDrafts": 8,
       "waitingFor": []
     }
   ],
