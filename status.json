@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-29T22:01:52Z",
+  "generatedAt": "2026-12-29T22:15:00Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -29,14 +29,13 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [],
-    "workerScope": [
-      67893,
-      70250,
-      67937,
-      72374
+    "reviewCandidates": [
+      70315
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 67893,70250,67937,72374 --dry-run"
+    "workerScope": [
+      70315
+    ],
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 70315 --dry-run"
   },
   "counts": {
     "merged": 65,
@@ -44,7 +43,7 @@
     "drafted": 43,
     "draftFiles": 55,
     "staging": 6,
-    "review": 0
+    "review": 1
   },
   "mostDependedOn": [
     {
@@ -65,6 +64,19 @@
     }
   ],
   "open": [
+    {
+      "number": 70315,
+      "title": "independence of the infinitesimal character from the positive system",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/70315",
+      "head": "f07924858a15c51456a37d5a607b611d7ea3a8a8",
+      "localCI": {
+        "base": "3b8e3a1a5e2eba91c26ce3194549ead045dc29af",
+        "head": "f07924858a15c51456a37d5a607b611d7ea3a8a8"
+      },
+      "status": "review",
+      "dependentDrafts": 8,
+      "waitingFor": []
+    },
     {
       "number": 74804,
       "title": "realize a pinned action on the torus of a root model",
@@ -172,15 +184,6 @@
       "waitingFor": []
     },
     {
-      "number": 70315,
-      "title": "independence of the infinitesimal character from the positive system",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/70315",
-      "head": "f07924858a15c51456a37d5a607b611d7ea3a8a8",
-      "status": "queued",
-      "dependentDrafts": 8,
-      "waitingFor": []
-    },
-    {
       "number": 66963,
       "title": "intertwiners and changes of reference for restricted tensor products",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/66963",
@@ -277,6 +280,15 @@
       "head": "ce9468f0d833e80e50c65e9dbd5551e09c1e7dee",
       "status": "queued",
       "dependentDrafts": 5,
+      "waitingFor": []
+    },
+    {
+      "number": 73180,
+      "title": "transport maximal tori subject to a condition on points",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/73180",
+      "head": "f461316c37875d877e471bc54bcaea025eda22a7",
+      "status": "queued",
+      "dependentDrafts": 4,
       "waitingFor": []
     },
     {
@@ -396,15 +408,6 @@
       "head": "98c1ebb05c9abe605467086299b98f20db0233ea",
       "status": "revision",
       "dependentDrafts": 5,
-      "waitingFor": []
-    },
-    {
-      "number": 73180,
-      "title": "transport maximal tori subject to a condition on points",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/73180",
-      "head": "676222285633d5c39f9531b1647372bfc338e121",
-      "status": "revision",
-      "dependentDrafts": 4,
       "waitingFor": []
     }
   ],
