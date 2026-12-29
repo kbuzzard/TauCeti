@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-29T13:14:49Z",
+  "generatedAt": "2026-12-29T13:37:49Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -40,9 +40,9 @@
   },
   "counts": {
     "merged": 64,
-    "open": 34,
-    "drafted": 44,
-    "draftFiles": 57,
+    "open": 35,
+    "drafted": 43,
+    "draftFiles": 56,
     "staging": 1,
     "review": 0
   },
@@ -259,6 +259,15 @@
       "waitingFor": []
     },
     {
+      "number": 74988,
+      "title": "compare de Rham conditions for intertwined matrix actions",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/74988",
+      "head": "dd42b4a8d1ab15df3254bdebc7bdf118b5cb7e9a",
+      "status": "queued",
+      "dependentDrafts": 4,
+      "waitingFor": []
+    },
+    {
       "number": 69016,
       "title": "positive values and signs of central cocharacters",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/69016",
@@ -395,20 +404,6 @@
     }
   ],
   "drafts": [
-    {
-      "name": "DeRhamOfGL",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "DeRhamOfGL",
-          "section": "5.1",
-          "description": "Transfer the de Rham condition across a change of basis and coefficients",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/NumberTheory/GaloisRepresentation/DeRham/OfGL.lean"
-        }
-      ],
-      "waitingFor": [],
-      "outstandingDependencies": 0
-    },
     {
       "name": "CoinducedQuotient",
       "status": "draft",
@@ -1091,7 +1086,7 @@
         "ParameterTest",
         "FramedLabelledWeight",
         "DualCocharacter",
-        "DeRhamOfGL"
+        74988
       ],
       "outstandingDependencies": 17
     },
