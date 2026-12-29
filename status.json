@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-29T22:44:57Z",
+  "generatedAt": "2026-12-29T23:00:44Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -29,14 +29,13 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [],
-    "workerScope": [
-      67893,
-      70250,
-      67937,
-      72374
+    "reviewCandidates": [
+      71966
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 67893,70250,67937,72374 --dry-run"
+    "workerScope": [
+      71966
+    ],
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 71966 --dry-run"
   },
   "counts": {
     "merged": 65,
@@ -44,7 +43,7 @@
     "drafted": 43,
     "draftFiles": 55,
     "staging": 6,
-    "review": 0
+    "review": 1
   },
   "mostDependedOn": [
     {
@@ -65,6 +64,19 @@
     }
   ],
   "open": [
+    {
+      "number": 71966,
+      "title": "tensor modules for a finite product of Harish-Chandra pairs",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/71966",
+      "head": "d607313a589bdc99cb2112e4c11237c6c68a1a5f",
+      "localCI": {
+        "base": "3b8e3a1a5e2eba91c26ce3194549ead045dc29af",
+        "head": "d607313a589bdc99cb2112e4c11237c6c68a1a5f"
+      },
+      "status": "review",
+      "dependentDrafts": 7,
+      "waitingFor": []
+    },
     {
       "number": 74804,
       "title": "realize a pinned action on the torus of a root model",
@@ -194,15 +206,6 @@
       "title": "extend cocharacter conjugacy classes along a scalar algebra",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/70140",
       "head": "c23dabcc5d515b4103c5f1815913722ea399631c",
-      "status": "queued",
-      "dependentDrafts": 7,
-      "waitingFor": []
-    },
-    {
-      "number": 71966,
-      "title": "tensor modules for a finite product of Harish-Chandra pairs",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/71966",
-      "head": "d607313a589bdc99cb2112e4c11237c6c68a1a5f",
       "status": "queued",
       "dependentDrafts": 7,
       "waitingFor": []
@@ -361,6 +364,32 @@
       "waitingFor": []
     },
     {
+      "number": 69650,
+      "title": "characterize actions factoring through a finite Galois level",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/69650",
+      "head": "2e1bbabd44de2a4e3c61c6ec118b60904af08660",
+      "localCI": {
+        "base": "3b8e3a1a5e2eba91c26ce3194549ead045dc29af",
+        "head": "2e1bbabd44de2a4e3c61c6ec118b60904af08660"
+      },
+      "status": "pending",
+      "dependentDrafts": 19,
+      "waitingFor": []
+    },
+    {
+      "number": 70315,
+      "title": "independence of the infinitesimal character from the positive system",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/70315",
+      "head": "f07924858a15c51456a37d5a607b611d7ea3a8a8",
+      "localCI": {
+        "base": "3b8e3a1a5e2eba91c26ce3194549ead045dc29af",
+        "head": "f07924858a15c51456a37d5a607b611d7ea3a8a8"
+      },
+      "status": "pending",
+      "dependentDrafts": 8,
+      "waitingFor": []
+    },
+    {
       "number": 72155,
       "title": "choose maximal tori at infinity and count both embedding labels",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/72155",
@@ -383,32 +412,6 @@
       },
       "status": "revision",
       "dependentDrafts": 19,
-      "waitingFor": []
-    },
-    {
-      "number": 69650,
-      "title": "characterize actions factoring through a finite Galois level",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/69650",
-      "head": "9b26ef866838b48d1a703ee772b5a743347fc98b",
-      "localCI": {
-        "base": "cbc82c39a3769b1e927ea5aa21a847019f72402d",
-        "head": "9b26ef866838b48d1a703ee772b5a743347fc98b"
-      },
-      "status": "revision",
-      "dependentDrafts": 19,
-      "waitingFor": []
-    },
-    {
-      "number": 70315,
-      "title": "independence of the infinitesimal character from the positive system",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/70315",
-      "head": "f07924858a15c51456a37d5a607b611d7ea3a8a8",
-      "localCI": {
-        "base": "3b8e3a1a5e2eba91c26ce3194549ead045dc29af",
-        "head": "f07924858a15c51456a37d5a607b611d7ea3a8a8"
-      },
-      "status": "revision",
-      "dependentDrafts": 8,
       "waitingFor": []
     }
   ],
