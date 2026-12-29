@@ -1,6 +1,6 @@
 Algebraic reciprocity for number fields · Buzzard–Gee Conjecture 3.2.1
 LanglandsConjectures.LAlgebraicReciprocity
-Snapshot 2026-12-29T18:15:58Z
+Snapshot 2026-12-29T18:33:07Z
 https://kbuzzard.github.io/TauCeti/
 
 All the code for the statement is written. We need reviewers for existing PRs.
@@ -27,7 +27,7 @@ PRs in scope at the snapshot time
 #67937  https://github.com/TauCetiProject/TauCeti/pull/67937  3647a833b8730671225dfec5b13f22f5e9cd0c27  differentiate the character lattice of a split torus
 
 Progress from Tau Ceti main
-cbc82c39a3769b1e927ea5aa21a847019f72402d
+77364cc14b4dadae4ce0b9c46015a354b04f7233
 64 merged, 35 open, 44 draft changes.
 The arrays open, merged and drafts in status.json describe existing work.
 A draft is a planned submission. It is not an invitation to reimplement it.
