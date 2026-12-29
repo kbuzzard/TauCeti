@@ -3,12 +3,12 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-29T13:11:25Z",
+  "generatedAt": "2026-12-29T13:14:49Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
   "goal": "State Conjecture 3.2.1 in Formal Conjectures with one import and every definition on Tau Ceti main.",
-  "main": "400c973755de58fa2b4774520d5ba0c5e58c7359",
+  "main": "6eb5ff9da9da0e6c1b2f2798046e081b773cecc8",
   "mainOnlyVerified": false,
   "review": {
     "branch": "bg321",
@@ -39,11 +39,11 @@
     "dryRun": "tauceti work --github --no-forgejo --only review --pr 69650,67893,70250,72185 --dry-run"
   },
   "counts": {
-    "merged": 59,
-    "open": 39,
+    "merged": 64,
+    "open": 34,
     "drafted": 44,
     "draftFiles": 57,
-    "staging": 5,
+    "staging": 1,
     "review": 0
   },
   "mostDependedOn": [
@@ -66,51 +66,6 @@
   ],
   "open": [
     {
-      "number": 69070,
-      "title": "detect algebraic cocharacters by weight spaces on points",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/69070",
-      "head": "74b1921fcae4488126f7f0392de62a3a952154f2",
-      "status": "staging",
-      "dependentDrafts": 11,
-      "waitingFor": []
-    },
-    {
-      "number": 69109,
-      "title": "the de Rham condition with the canonical Galois action",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/69109",
-      "head": "d9d574db8b6acbd69032ff8c6a57199e881f15d1",
-      "status": "staging",
-      "dependentDrafts": 5,
-      "waitingFor": []
-    },
-    {
-      "number": 69143,
-      "title": "identify algebraic closures compatibly with the Galois embedding",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/69143",
-      "head": "cd26c4182f8238ea847168997361c2f177c38a40",
-      "status": "staging",
-      "dependentDrafts": 3,
-      "waitingFor": []
-    },
-    {
-      "number": 70119,
-      "title": "identify a real completion with prescribed complex conjugation",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/70119",
-      "head": "2b88eb32ecab757e4be582e7dcb09d866f333902",
-      "status": "staging",
-      "dependentDrafts": 3,
-      "waitingFor": []
-    },
-    {
-      "number": 70146,
-      "title": "extend invariant homomorphisms across semidirect products",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/70146",
-      "head": "ce4877d8962460ffdf998d3b267dadf0f6518298",
-      "status": "staging",
-      "dependentDrafts": 3,
-      "waitingFor": []
-    },
-    {
       "number": 70311,
       "title": "K-finite vectors and pointwise derivatives in smooth coinduction",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/70311",
@@ -119,7 +74,7 @@
         "base": "2d55339fe6eab663d6e989e60e37a92d30ad26cc",
         "head": "0e9f329ed981fc66b236a77963dce838021a1b32"
       },
-      "status": "approved",
+      "status": "staging",
       "dependentDrafts": 4,
       "waitingFor": []
     },
@@ -352,17 +307,6 @@
       ]
     },
     {
-      "number": 68195,
-      "title": "real radical characters and the action of central signs",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/68195",
-      "head": "97903d6c372f81b3d3a679db10f9aafb9a87ab60",
-      "status": "prerequisite",
-      "dependentDrafts": 3,
-      "waitingFor": [
-        70146
-      ]
-    },
-    {
       "number": 74804,
       "title": "realize a pinned action on the torus of a root model",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/74804",
@@ -396,6 +340,15 @@
       "head": "b8599ef29ab216c7837e6bb1614b636bd079c563",
       "status": "revision",
       "dependentDrafts": 4,
+      "waitingFor": []
+    },
+    {
+      "number": 68195,
+      "title": "real radical characters and the action of central signs",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/68195",
+      "head": "97903d6c372f81b3d3a679db10f9aafb9a87ab60",
+      "status": "revision",
+      "dependentDrafts": 3,
       "waitingFor": []
     },
     {
@@ -453,8 +406,22 @@
           "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/NumberTheory/GaloisRepresentation/DeRham/OfGL.lean"
         }
       ],
+      "waitingFor": [],
+      "outstandingDependencies": 0
+    },
+    {
+      "name": "CoinducedQuotient",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "CoinducedQuotient",
+          "section": "4.2",
+          "description": "The quotient test for the compact and Lie actions",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/GKModule/Coinduced.lean"
+        }
+      ],
       "waitingFor": [
-        69109
+        70311
       ],
       "outstandingDependencies": 1
     },
@@ -477,22 +444,6 @@
       ],
       "waitingFor": [
         68924
-      ],
-      "outstandingDependencies": 1
-    },
-    {
-      "name": "CoinducedQuotient",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "CoinducedQuotient",
-          "section": "4.2",
-          "description": "The quotient test for the compact and Lie actions",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/GKModule/Coinduced.lean"
-        }
-      ],
-      "waitingFor": [
-        70311
       ],
       "outstandingDependencies": 1
     },
@@ -521,6 +472,28 @@
       ],
       "waitingFor": [
         69575
+      ],
+      "outstandingDependencies": 1
+    },
+    {
+      "name": "LatticePoints",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "LatticePoints",
+          "section": "1.2",
+          "description": "Evaluate a group algebra on all points of a split torus",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/MonoidAlgebra/CharEval/Lattice.lean"
+        },
+        {
+          "name": "SemilinearTorus",
+          "section": "1.2",
+          "description": "Extend torus identities to a second field embedding",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/Pinning/RootModel/Semilinear.lean"
+        }
+      ],
+      "waitingFor": [
+        74804
       ],
       "outstandingDependencies": 1
     },
@@ -633,25 +606,19 @@
       "outstandingDependencies": 1
     },
     {
-      "name": "LatticePoints",
+      "name": "RealInduction",
       "status": "draft",
       "modules": [
         {
-          "name": "LatticePoints",
-          "section": "1.2",
-          "description": "Evaluate a group algebra on all points of a split torus",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/MonoidAlgebra/CharEval/Lattice.lean"
-        },
-        {
-          "name": "SemilinearTorus",
-          "section": "1.2",
-          "description": "Extend torus identities to a second field embedding",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/Pinning/RootModel/Semilinear.lean"
+          "name": "RealInduction",
+          "section": "4.2",
+          "description": "Normalize real parabolic induction by the adjoint determinant on the unipotent radical",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/RealInduction.lean"
         }
       ],
       "waitingFor": [
-        69070,
-        74804
+        73173,
+        70311
       ],
       "outstandingDependencies": 2
     },
@@ -703,23 +670,6 @@
       "waitingFor": [
         71742,
         67893
-      ],
-      "outstandingDependencies": 2
-    },
-    {
-      "name": "RealInduction",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "RealInduction",
-          "section": "4.2",
-          "description": "Normalize real parabolic induction by the adjoint determinant on the unipotent radical",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/RealInduction.lean"
-        }
-      ],
-      "waitingFor": [
-        73173,
-        70311
       ],
       "outstandingDependencies": 2
     },
@@ -907,6 +857,24 @@
       "outstandingDependencies": 7
     },
     {
+      "name": "GeometricTorus",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "GeometricTorus",
+          "section": "4.2",
+          "description": "Conjugate the geometric Borel and torus by one element",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/LanglandsDual/AbsoluteRootData/Torus.lean"
+        }
+      ],
+      "waitingFor": [
+        "GeometricBorel",
+        "LatticePoints",
+        "WeylConjugacy"
+      ],
+      "outstandingDependencies": 8
+    },
+    {
       "name": "ParameterTest",
       "status": "draft",
       "modules": [
@@ -941,24 +909,6 @@
       "outstandingDependencies": 8
     },
     {
-      "name": "GeometricTorus",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "GeometricTorus",
-          "section": "4.2",
-          "description": "Conjugate the geometric Borel and torus by one element",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/LanglandsDual/AbsoluteRootData/Torus.lean"
-        }
-      ],
-      "waitingFor": [
-        "GeometricBorel",
-        "LatticePoints",
-        "WeylConjugacy"
-      ],
-      "outstandingDependencies": 9
-    },
-    {
       "name": "DualCocharacter",
       "status": "draft",
       "modules": [
@@ -988,10 +938,9 @@
         }
       ],
       "waitingFor": [
-        70119,
         "RealParameter"
       ],
-      "outstandingDependencies": 10
+      "outstandingDependencies": 9
     },
     {
       "name": "RealLevi",
@@ -1102,7 +1051,7 @@
         "TorusCoordinates",
         70280
       ],
-      "outstandingDependencies": 15
+      "outstandingDependencies": 14
     },
     {
       "name": "AbsoluteSatake",
@@ -1119,7 +1068,7 @@
         "GeometricTorus",
         "SatakeParameter"
       ],
-      "outstandingDependencies": 17
+      "outstandingDependencies": 16
     },
     {
       "name": "ParameterComparison",
@@ -1140,13 +1089,11 @@
       ],
       "waitingFor": [
         "ParameterTest",
-        69109,
         "FramedLabelledWeight",
         "DualCocharacter",
-        69070,
         "DeRhamOfGL"
       ],
-      "outstandingDependencies": 19
+      "outstandingDependencies": 17
     },
     {
       "name": "LocalAtPrime",
@@ -1166,10 +1113,9 @@
         }
       ],
       "waitingFor": [
-        "ParameterComparison",
-        69143
+        "ParameterComparison"
       ],
-      "outstandingDependencies": 21
+      "outstandingDependencies": 18
     },
     {
       "name": "LAlgebraic",
@@ -1210,7 +1156,7 @@
         74331,
         67937
       ],
-      "outstandingDependencies": 32
+      "outstandingDependencies": 30
     },
     {
       "name": "UnramifiedComparison",
@@ -1229,7 +1175,7 @@
         "AbsoluteSatake",
         "UnramifiedAtPoint"
       ],
-      "outstandingDependencies": 34
+      "outstandingDependencies": 33
     },
     {
       "name": "AbovePrime",
@@ -1248,7 +1194,7 @@
         "LocalAtPrime",
         "InfinitesimalTransport"
       ],
-      "outstandingDependencies": 51
+      "outstandingDependencies": 48
     },
     {
       "name": "RealPacket",
@@ -1266,11 +1212,10 @@
         "CoinducedQuotient",
         "LAlgebraic",
         "RealComparison",
-        70119,
         "RealInduction",
         "RelativeDiscreteSeries"
       ],
-      "outstandingDependencies": 57
+      "outstandingDependencies": 54
     },
     {
       "name": "Association",
@@ -1289,7 +1234,7 @@
         "UnramifiedComparison",
         "LocalAtPrime"
       ],
-      "outstandingDependencies": 82
+      "outstandingDependencies": 77
     }
   ],
   "merged": [
@@ -1406,6 +1351,14 @@
       "commit": "32b4cf19205be2b0415317151dfaafd9d39a7424"
     },
     {
+      "number": 70146,
+      "title": "extend invariant homomorphisms across semidirect products",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/70146",
+      "head": "ce4877d8962460ffdf998d3b267dadf0f6518298",
+      "status": "merged",
+      "commit": "c06a96f2ff9de32e548040965cdaaebb3b5029c4"
+    },
+    {
       "number": 70130,
       "title": "identify the image of a closed subgroup on points",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/70130",
@@ -1428,6 +1381,14 @@
       "head": "1f43516e71ffd8d9d384243e14f2a92a2d1bd844",
       "status": "merged",
       "commit": "7bee057b05a23ffd652da7728c2c76b300c8fc29"
+    },
+    {
+      "number": 70119,
+      "title": "identify a real completion with prescribed complex conjugation",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/70119",
+      "head": "2b88eb32ecab757e4be582e7dcb09d866f333902",
+      "status": "merged",
+      "commit": "2754bd987570e135321ad00a3d178108df0112fb"
     },
     {
       "number": 70045,
@@ -1510,12 +1471,28 @@
       "commit": "8b06dfd34ed51d3961e2592ef491eeae904693d9"
     },
     {
+      "number": 69143,
+      "title": "identify algebraic closures compatibly with the Galois embedding",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/69143",
+      "head": "cd26c4182f8238ea847168997361c2f177c38a40",
+      "status": "merged",
+      "commit": "270455349fdfe54c90c9e2b5b018aa4c56176e53"
+    },
+    {
       "number": 69135,
       "title": "transport cocharacters on points under the dual Galois action",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/69135",
       "head": "85ea8ea3817cde37a85ac5bc8b8e5012a848f2bb",
       "status": "merged",
       "commit": "f2cf8b875629bd42f11527cb0536fdce17524ab6"
+    },
+    {
+      "number": 69109,
+      "title": "the de Rham condition with the canonical Galois action",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/69109",
+      "head": "d9d574db8b6acbd69032ff8c6a57199e881f15d1",
+      "status": "merged",
+      "commit": "6992ffb1beff62c974446244560bdb0c98327750"
     },
     {
       "number": 69096,
@@ -1532,6 +1509,14 @@
       "head": "927b3ae6ec2dcd60ff42fd85fd79aaf491c81fb9",
       "status": "merged",
       "commit": "75c12e0de8eadf9763c61017453f84d85e726797"
+    },
+    {
+      "number": 69070,
+      "title": "detect algebraic cocharacters by weight spaces on points",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/69070",
+      "head": "74b1921fcae4488126f7f0392de62a3a952154f2",
+      "status": "merged",
+      "commit": "8a046b5f7e4b59f2cca441b73f8dd90d321aed1b"
     },
     {
       "number": 69066,
