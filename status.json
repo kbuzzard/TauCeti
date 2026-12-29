@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-29T11:45:56Z",
+  "generatedAt": "2026-12-29T11:58:54Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -29,13 +29,14 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [
-      74804
-    ],
+    "reviewCandidates": [],
     "workerScope": [
-      74804
+      71742,
+      69650,
+      67893,
+      70250
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 74804 --dry-run"
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 71742,69650,67893,70250 --dry-run"
   },
   "counts": {
     "merged": 59,
@@ -43,7 +44,7 @@
     "drafted": 44,
     "draftFiles": 57,
     "staging": 5,
-    "review": 1
+    "review": 0
   },
   "mostDependedOn": [
     {
@@ -64,19 +65,6 @@
     }
   ],
   "open": [
-    {
-      "number": 74804,
-      "title": "realize a pinned action on the torus of a root model",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/74804",
-      "head": "d7c85c29d9dead0d313500c5591364bf28659191",
-      "localCI": {
-        "base": "2d55339fe6eab663d6e989e60e37a92d30ad26cc",
-        "head": "d7c85c29d9dead0d313500c5591364bf28659191"
-      },
-      "status": "review",
-      "dependentDrafts": 21,
-      "waitingFor": []
-    },
     {
       "number": 69070,
       "title": "detect algebraic cocharacters by weight spaces on points",
@@ -351,6 +339,19 @@
       "waitingFor": [
         70146
       ]
+    },
+    {
+      "number": 74804,
+      "title": "realize a pinned action on the torus of a root model",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/74804",
+      "head": "d7c85c29d9dead0d313500c5591364bf28659191",
+      "localCI": {
+        "base": "2d55339fe6eab663d6e989e60e37a92d30ad26cc",
+        "head": "d7c85c29d9dead0d313500c5591364bf28659191"
+      },
+      "status": "revision",
+      "dependentDrafts": 21,
+      "waitingFor": []
     },
     {
       "number": 67896,
