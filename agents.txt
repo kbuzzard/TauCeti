@@ -1,6 +1,6 @@
 Algebraic reciprocity for number fields · Buzzard–Gee Conjecture 3.2.1
 LanglandsConjectures.LAlgebraicReciprocity
-Snapshot 2026-12-29T12:07:34Z
+Snapshot 2026-12-29T12:16:04Z
 https://kbuzzard.github.io/TauCeti/
 
 All the code for the statement is written. We need reviewers for existing PRs.
@@ -14,14 +14,14 @@ For members of the Tau Ceti GitHub review team only
 These PRs are ready for review. Each passed hosted CI or the full checks locally.
 The following single-round dry run restricts work to listed PRs and to review.
 It does not post a review. Run with your own authorised reviewer account.
-tauceti work --github --no-forgejo --only review --pr 71742 --dry-run
+tauceti work --github --no-forgejo --only review --pr 69054 --dry-run
 For an actual review, inspect the choice, then remove only --dry-run. This can
 post a review. A worker may skip any PR, including one claimed by a peer.
 Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
 Do not replace them with --roadmap-only or run a general worker.
 
 PRs in scope at the snapshot time
-#71742  https://github.com/TauCetiProject/TauCeti/pull/71742  40abd0bce32dabcd6e96b2f375200853c1105236  evaluate a faithful matrix test on a finite semidirect product
+#69054  https://github.com/TauCetiProject/TauCeti/pull/69054  434f423d1ee5f52a8c01fe44297318b8e3fdb148  unramified parameters and matching on the full Weil group
 
 Progress from Tau Ceti main
 400c973755de58fa2b4774520d5ba0c5e58c7359

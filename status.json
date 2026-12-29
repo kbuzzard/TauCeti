@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-29T12:07:34Z",
+  "generatedAt": "2026-12-29T12:16:04Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -30,12 +30,12 @@
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
     "reviewCandidates": [
-      71742
+      69054
     ],
     "workerScope": [
-      71742
+      69054
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 71742 --dry-run"
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 69054 --dry-run"
   },
   "counts": {
     "merged": 59,
@@ -65,12 +65,12 @@
   ],
   "open": [
     {
-      "number": 71742,
-      "title": "evaluate a faithful matrix test on a finite semidirect product",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/71742",
-      "head": "40abd0bce32dabcd6e96b2f375200853c1105236",
+      "number": 69054,
+      "title": "unramified parameters and matching on the full Weil group",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/69054",
+      "head": "434f423d1ee5f52a8c01fe44297318b8e3fdb148",
       "status": "review",
-      "dependentDrafts": 6,
+      "dependentDrafts": 3,
       "waitingFor": []
     },
     {
@@ -115,15 +115,6 @@
       "url": "https://github.com/TauCetiProject/TauCeti/pull/70146",
       "head": "ce4877d8962460ffdf998d3b267dadf0f6518298",
       "status": "staging",
-      "dependentDrafts": 3,
-      "waitingFor": []
-    },
-    {
-      "number": 69054,
-      "title": "unramified parameters and matching on the full Weil group",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/69054",
-      "head": "434f423d1ee5f52a8c01fe44297318b8e3fdb148",
-      "status": "building",
       "dependentDrafts": 3,
       "waitingFor": []
     },
@@ -373,6 +364,15 @@
       "head": "6cd1e25914d008e453329e94ec4bea955afca02d",
       "status": "revision",
       "dependentDrafts": 7,
+      "waitingFor": []
+    },
+    {
+      "number": 71742,
+      "title": "evaluate a faithful matrix test on a finite semidirect product",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/71742",
+      "head": "40abd0bce32dabcd6e96b2f375200853c1105236",
+      "status": "revision",
+      "dependentDrafts": 6,
       "waitingFor": []
     },
     {
