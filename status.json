@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-29T08:16:23Z",
+  "generatedAt": "2026-12-29T09:16:46Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -29,14 +29,13 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [],
-    "workerScope": [
-      70250,
-      72215,
-      72374,
-      66963
+    "reviewCandidates": [
+      72221
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 70250,72215,72374,66963 --dry-run"
+    "workerScope": [
+      72221
+    ],
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 72221 --dry-run"
   },
   "counts": {
     "merged": 57,
@@ -44,7 +43,7 @@
     "drafted": 45,
     "draftFiles": 59,
     "staging": 7,
-    "review": 0
+    "review": 1
   },
   "mostDependedOn": [
     {
@@ -65,6 +64,15 @@
     }
   ],
   "open": [
+    {
+      "number": 72221,
+      "title": "identify points of a Hopf quotient with the topological subgroup",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/72221",
+      "head": "a26976a325b0f1583ddaaf506f0a3701f51b05a5",
+      "status": "review",
+      "dependentDrafts": 5,
+      "waitingFor": []
+    },
     {
       "number": 69070,
       "title": "detect algebraic cocharacters by weight spaces on points",
@@ -129,6 +137,15 @@
       "waitingFor": []
     },
     {
+      "number": 67893,
+      "title": "continuous sections of semidirect products up to conjugacy",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/67893",
+      "head": "2e9bd012ecd0548b6522999905dda343d4265637",
+      "status": "queued",
+      "dependentDrafts": 16,
+      "waitingFor": []
+    },
+    {
       "number": 70250,
       "title": "specialize a conjugator to a rational point over an algebraically closed field",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/70250",
@@ -165,6 +182,15 @@
       "waitingFor": []
     },
     {
+      "number": 69029,
+      "title": "Zariski density of the real points of the Deligne torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/69029",
+      "head": "96c41c09b9e0400abd2fcbe3a3ea87852ce00b08",
+      "status": "queued",
+      "dependentDrafts": 7,
+      "waitingFor": []
+    },
+    {
       "number": 69575,
       "title": "tensor a Harish-Chandra module with a trivial factor",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/69575",
@@ -189,15 +215,6 @@
       "head": "40abd0bce32dabcd6e96b2f375200853c1105236",
       "status": "queued",
       "dependentDrafts": 6,
-      "waitingFor": []
-    },
-    {
-      "number": 72221,
-      "title": "identify points of a Hopf quotient with the topological subgroup",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/72221",
-      "head": "a26976a325b0f1583ddaaf506f0a3701f51b05a5",
-      "status": "queued",
-      "dependentDrafts": 5,
       "waitingFor": []
     },
     {
@@ -237,15 +254,6 @@
       "waitingFor": []
     },
     {
-      "number": 69029,
-      "title": "Zariski density of the real points of the Deligne torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/69029",
-      "head": "ccc818de60b9fec8924571d7b169dd67c3e4ac48",
-      "status": "conflict",
-      "dependentDrafts": 7,
-      "waitingFor": []
-    },
-    {
       "number": 72155,
       "title": "choose maximal tori at infinity and count both embedding labels",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/72155",
@@ -275,15 +283,6 @@
       "head": "acfa28308439d01d7f5e197c46fde191ff33bece",
       "status": "revision",
       "dependentDrafts": 19,
-      "waitingFor": []
-    },
-    {
-      "number": 67893,
-      "title": "continuous sections of semidirect products up to conjugacy",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/67893",
-      "head": "bf0e9fb64f27d143335826837ee795451f576fc9",
-      "status": "revision",
-      "dependentDrafts": 16,
       "waitingFor": []
     },
     {
