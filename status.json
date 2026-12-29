@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-29T12:24:04Z",
+  "generatedAt": "2026-12-29T12:38:27Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -30,12 +30,12 @@
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
     "reviewCandidates": [
-      72215
+      73843
     ],
     "workerScope": [
-      72215
+      73843
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 72215 --dry-run"
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 73843 --dry-run"
   },
   "counts": {
     "merged": 59,
@@ -65,16 +65,12 @@
   ],
   "open": [
     {
-      "number": 72215,
-      "title": "construct models of the full real group for the relative discrete series test",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/72215",
-      "head": "f36d665680ab6672b280f8b73440bc485fea4ed0",
-      "localCI": {
-        "base": "2d55339fe6eab663d6e989e60e37a92d30ad26cc",
-        "head": "f36d665680ab6672b280f8b73440bc485fea4ed0"
-      },
+      "number": 73843,
+      "title": "the valuation cocharacter of an unramified torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
+      "head": "b8599ef29ab216c7837e6bb1614b636bd079c563",
       "status": "review",
-      "dependentDrafts": 9,
+      "dependentDrafts": 4,
       "waitingFor": []
     },
     {
@@ -120,15 +116,6 @@
       "head": "ce4877d8962460ffdf998d3b267dadf0f6518298",
       "status": "staging",
       "dependentDrafts": 3,
-      "waitingFor": []
-    },
-    {
-      "number": 73843,
-      "title": "the valuation cocharacter of an unramified torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
-      "head": "b8599ef29ab216c7837e6bb1614b636bd079c563",
-      "status": "building",
-      "dependentDrafts": 4,
       "waitingFor": []
     },
     {
@@ -249,10 +236,28 @@
       "waitingFor": []
     },
     {
+      "number": 72601,
+      "title": "the space of automorphic forms and its right translations",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/72601",
+      "head": "28e464753b853312c38ddc206312b31971d258b9",
+      "status": "queued",
+      "dependentDrafts": 7,
+      "waitingFor": []
+    },
+    {
       "number": 68924,
       "title": "construct the algebraic determinant character of a finite free comodule",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/68924",
       "head": "ce385208f8e6ca218db3e140d42c50949f812049",
+      "status": "queued",
+      "dependentDrafts": 5,
+      "waitingFor": []
+    },
+    {
+      "number": 72221,
+      "title": "identify points of a Hopf quotient with the topological subgroup",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/72221",
+      "head": "179cb3e5193fea03e05f5bcbcacbaf73c7f38ea4",
       "status": "queued",
       "dependentDrafts": 5,
       "waitingFor": []
@@ -353,12 +358,12 @@
       "waitingFor": []
     },
     {
-      "number": 72601,
-      "title": "the space of automorphic forms and its right translations",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/72601",
-      "head": "6cd1e25914d008e453329e94ec4bea955afca02d",
+      "number": 72215,
+      "title": "construct models of the full real group for the relative discrete series test",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/72215",
+      "head": "f36d665680ab6672b280f8b73440bc485fea4ed0",
       "status": "revision",
-      "dependentDrafts": 7,
+      "dependentDrafts": 9,
       "waitingFor": []
     },
     {
@@ -368,15 +373,6 @@
       "head": "40abd0bce32dabcd6e96b2f375200853c1105236",
       "status": "revision",
       "dependentDrafts": 6,
-      "waitingFor": []
-    },
-    {
-      "number": 72221,
-      "title": "identify points of a Hopf quotient with the topological subgroup",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/72221",
-      "head": "a26976a325b0f1583ddaaf506f0a3701f51b05a5",
-      "status": "revision",
-      "dependentDrafts": 5,
       "waitingFor": []
     },
     {
