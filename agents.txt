@@ -1,6 +1,6 @@
 Algebraic reciprocity for number fields · Buzzard–Gee Conjecture 3.2.1
 LanglandsConjectures.LAlgebraicReciprocity
-Snapshot 2026-12-29T23:08:27Z
+Snapshot 2026-12-29T23:10:59Z
 https://kbuzzard.github.io/TauCeti/
 
 All the code for the statement is written. We need reviewers for existing PRs.
@@ -14,7 +14,7 @@ For members of the Tau Ceti GitHub review team only
 These PRs are ready for review. Each passed hosted CI or the full checks locally.
 The following single-round dry run restricts work to listed PRs and to review.
 It does not post a review. Run with your own authorised reviewer account.
-tauceti work --github --no-forgejo --only review --pr 69650,71966 --dry-run
+tauceti work --github --no-forgejo --only review --pr 69650 --dry-run
 For an actual review, inspect the choice, then remove only --dry-run. This can
 post a review. A worker may skip any PR, including one claimed by a peer.
 Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
@@ -22,7 +22,6 @@ Do not replace them with --roadmap-only or run a general worker.
 
 PRs in scope at the snapshot time
 #69650  https://github.com/TauCetiProject/TauCeti/pull/69650  2e1bbabd44de2a4e3c61c6ec118b60904af08660  characterize actions factoring through a finite Galois level
-#71966  https://github.com/TauCetiProject/TauCeti/pull/71966  d607313a589bdc99cb2112e4c11237c6c68a1a5f  tensor modules for a finite product of Harish-Chandra pairs
 
 Progress from Tau Ceti main
 3b8e3a1a5e2eba91c26ce3194549ead045dc29af
