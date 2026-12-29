@@ -3,12 +3,12 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-29T10:24:41Z",
+  "generatedAt": "2026-12-29T10:46:55Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
   "goal": "State Conjecture 3.2.1 in Formal Conjectures with one import and every definition on Tau Ceti main.",
-  "main": "2d55339fe6eab663d6e989e60e37a92d30ad26cc",
+  "main": "400c973755de58fa2b4774520d5ba0c5e58c7359",
   "mainOnlyVerified": false,
   "review": {
     "branch": "bg321",
@@ -31,19 +31,19 @@
     "workerForReviewTeamOnly": true,
     "reviewCandidates": [],
     "workerScope": [
+      74331,
       67896,
       69650,
-      67893,
-      67937
+      67893
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 67896,69650,67893,67937 --dry-run"
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 74331,67896,69650,67893 --dry-run"
   },
   "counts": {
-    "merged": 57,
-    "open": 41,
+    "merged": 59,
+    "open": 39,
     "drafted": 44,
     "draftFiles": 57,
-    "staging": 7,
+    "staging": 5,
     "review": 0
   },
   "mostDependedOn": [
@@ -72,24 +72,6 @@
       "head": "74b1921fcae4488126f7f0392de62a3a952154f2",
       "status": "staging",
       "dependentDrafts": 11,
-      "waitingFor": []
-    },
-    {
-      "number": 68978,
-      "title": "identify the Lie algebra of a finite product of Lie groups",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/68978",
-      "head": "371092703b749abfff00cf01ee27fbaa11e351bb",
-      "status": "staging",
-      "dependentDrafts": 7,
-      "waitingFor": []
-    },
-    {
-      "number": 70420,
-      "title": "descend maps of monoid algebras to the exponent monoids",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/70420",
-      "head": "a95acd9241f1d5e1c54baf48f4401046887da017",
-      "status": "staging",
-      "dependentDrafts": 7,
       "waitingFor": []
     },
     {
@@ -125,6 +107,15 @@
       "url": "https://github.com/TauCetiProject/TauCeti/pull/70146",
       "head": "ce4877d8962460ffdf998d3b267dadf0f6518298",
       "status": "staging",
+      "dependentDrafts": 3,
+      "waitingFor": []
+    },
+    {
+      "number": 74331,
+      "title": "essentially square-integrable globalizations of compact-finite modules",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/74331",
+      "head": "6c8483b94b07b8bc0676221ad967d79482c97f23",
+      "status": "building",
       "dependentDrafts": 3,
       "waitingFor": []
     },
@@ -189,6 +180,15 @@
       "head": "f07924858a15c51456a37d5a607b611d7ea3a8a8",
       "status": "queued",
       "dependentDrafts": 8,
+      "waitingFor": []
+    },
+    {
+      "number": 66963,
+      "title": "intertwiners and changes of reference for restricted tensor products",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/66963",
+      "head": "cd2a4bd297fbbdab8c3c03bcce8b4a056e40bf35",
+      "status": "queued",
+      "dependentDrafts": 7,
       "waitingFor": []
     },
     {
@@ -268,15 +268,6 @@
       "title": "unramified parameters and matching on the full Weil group",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/69054",
       "head": "434f423d1ee5f52a8c01fe44297318b8e3fdb148",
-      "status": "queued",
-      "dependentDrafts": 3,
-      "waitingFor": []
-    },
-    {
-      "number": 74331,
-      "title": "essentially square-integrable globalizations of compact-finite modules",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/74331",
-      "head": "6c8483b94b07b8bc0676221ad967d79482c97f23",
       "status": "queued",
       "dependentDrafts": 3,
       "waitingFor": []
@@ -383,15 +374,6 @@
       "head": "a23da5e1087d6c9a63284866ae77d7587a0b6abd",
       "status": "revision",
       "dependentDrafts": 3,
-      "waitingFor": []
-    },
-    {
-      "number": 66963,
-      "title": "intertwiners and changes of reference for restricted tensor products",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/66963",
-      "head": "b75ef73119feacba05e194e1c445356a20374957",
-      "status": "ci_attention",
-      "dependentDrafts": 7,
       "waitingFor": []
     },
     {
@@ -587,6 +569,22 @@
       "outstandingDependencies": 1
     },
     {
+      "name": "ProductLieGroup",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "ProductLieGroup",
+          "section": "2.1",
+          "description": "The product of the pairs at infinity",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/GKModule/ProductLieGroup.lean"
+        }
+      ],
+      "waitingFor": [
+        71966
+      ],
+      "outstandingDependencies": 1
+    },
+    {
       "name": "RealRestrictionConjugation",
       "status": "draft",
       "modules": [
@@ -660,23 +658,6 @@
       "waitingFor": [
         69070,
         74804
-      ],
-      "outstandingDependencies": 2
-    },
-    {
-      "name": "ProductLieGroup",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "ProductLieGroup",
-          "section": "2.1",
-          "description": "The product of the pairs at infinity",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/GKModule/ProductLieGroup.lean"
-        }
-      ],
-      "waitingFor": [
-        68978,
-        71966
       ],
       "outstandingDependencies": 2
     },
@@ -829,10 +810,9 @@
         }
       ],
       "waitingFor": [
-        72155,
-        70420
+        72155
       ],
-      "outstandingDependencies": 4
+      "outstandingDependencies": 3
     },
     {
       "name": "GeometricBorel",
@@ -1037,24 +1017,6 @@
       "outstandingDependencies": 10
     },
     {
-      "name": "InfinitesimalWeight",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "InfinitesimalWeight",
-          "section": "2.2",
-          "description": "Infinitesimal characters and L-algebraicity for a local module",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Automorphic/InfinitesimalWeight.lean"
-        }
-      ],
-      "waitingFor": [
-        72155,
-        "ComplexTangent",
-        "PositiveSystem"
-      ],
-      "outstandingDependencies": 11
-    },
-    {
       "name": "Factors",
       "status": "draft",
       "modules": [
@@ -1087,7 +1049,25 @@
         "LieModels",
         "ProductLieGroup"
       ],
-      "outstandingDependencies": 12
+      "outstandingDependencies": 11
+    },
+    {
+      "name": "InfinitesimalWeight",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "InfinitesimalWeight",
+          "section": "2.2",
+          "description": "Infinitesimal characters and L-algebraicity for a local module",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Automorphic/InfinitesimalWeight.lean"
+        }
+      ],
+      "waitingFor": [
+        72155,
+        "ComplexTangent",
+        "PositiveSystem"
+      ],
+      "outstandingDependencies": 11
     },
     {
       "name": "CartanTorus",
@@ -1104,7 +1084,7 @@
         "TorusCoordinates",
         "InfinitesimalWeight"
       ],
-      "outstandingDependencies": 14
+      "outstandingDependencies": 13
     },
     {
       "name": "InfinitesimalTransport",
@@ -1128,7 +1108,7 @@
         "TorusCoordinates",
         70280
       ],
-      "outstandingDependencies": 16
+      "outstandingDependencies": 15
     },
     {
       "name": "AbsoluteSatake",
@@ -1212,7 +1192,7 @@
         "InfinitesimalWeight",
         "Factors"
       ],
-      "outstandingDependencies": 22
+      "outstandingDependencies": 21
     },
     {
       "name": "RelativeDiscreteSeries",
@@ -1236,7 +1216,7 @@
         74331,
         67937
       ],
-      "outstandingDependencies": 33
+      "outstandingDependencies": 32
     },
     {
       "name": "UnramifiedComparison",
@@ -1255,7 +1235,7 @@
         "AbsoluteSatake",
         "UnramifiedAtPoint"
       ],
-      "outstandingDependencies": 35
+      "outstandingDependencies": 34
     },
     {
       "name": "AbovePrime",
@@ -1274,7 +1254,7 @@
         "LocalAtPrime",
         "InfinitesimalTransport"
       ],
-      "outstandingDependencies": 53
+      "outstandingDependencies": 51
     },
     {
       "name": "RealPacket",
@@ -1296,7 +1276,7 @@
         "RealInduction",
         "RelativeDiscreteSeries"
       ],
-      "outstandingDependencies": 59
+      "outstandingDependencies": 57
     },
     {
       "name": "Association",
@@ -1315,7 +1295,7 @@
         "UnramifiedComparison",
         "LocalAtPrime"
       ],
-      "outstandingDependencies": 84
+      "outstandingDependencies": 82
     }
   ],
   "merged": [
@@ -1422,6 +1402,14 @@
       "head": "eabb9fa13d6b44c8f0c891ccbff2685616cb4661",
       "status": "merged",
       "commit": "083834481061f972272d7b3a63e932c3aa67473a"
+    },
+    {
+      "number": 70420,
+      "title": "descend maps of monoid algebras to the exponent monoids",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/70420",
+      "head": "a95acd9241f1d5e1c54baf48f4401046887da017",
+      "status": "merged",
+      "commit": "32b4cf19205be2b0415317151dfaafd9d39a7424"
     },
     {
       "number": 70130,
@@ -1590,6 +1578,14 @@
       "head": "b57e88a1d0db9e9c1e40fa78da3fca5fc9a27c0a",
       "status": "merged",
       "commit": "07671c0b86e0cf0cee0da4dba4ec806fcd423556"
+    },
+    {
+      "number": 68978,
+      "title": "identify the Lie algebra of a finite product of Lie groups",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/68978",
+      "head": "371092703b749abfff00cf01ee27fbaa11e351bb",
+      "status": "merged",
+      "commit": "4225fd2eeb0c5977bb951935e626113da073af55"
     },
     {
       "number": 68973,
