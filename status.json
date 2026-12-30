@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-30T18:55:44Z",
+  "generatedAt": "2026-12-30T19:17:58Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -31,13 +31,13 @@
     "workerForReviewTeamOnly": true,
     "reviewCandidates": [
       76312,
-      73180
+      70280
     ],
     "workerScope": [
       76312,
-      73180
+      70280
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 76312,73180 --dry-run"
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 76312,70280 --dry-run"
   },
   "counts": {
     "merged": 78,
@@ -80,12 +80,12 @@
       "waitingFor": []
     },
     {
-      "number": 73180,
-      "title": "transport maximal tori subject to a condition on points",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/73180",
-      "head": "f461316c37875d877e471bc54bcaea025eda22a7",
+      "number": 70280,
+      "title": "transport characters of conjugate diagonalizable subgroups",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/70280",
+      "head": "4c5038c9c7eedfdcbf5cbc0083d84c32217b12ac",
       "status": "review",
-      "dependentDrafts": 4,
+      "dependentDrafts": 5,
       "waitingFor": []
     },
     {
@@ -218,15 +218,6 @@
       "waitingFor": []
     },
     {
-      "number": 70280,
-      "title": "transport characters of conjugate diagonalizable subgroups",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/70280",
-      "head": "4c5038c9c7eedfdcbf5cbc0083d84c32217b12ac",
-      "status": "queued",
-      "dependentDrafts": 5,
-      "waitingFor": []
-    },
-    {
       "number": 72250,
       "title": "Compare cyclotomic eigenspaces of the period action with Hodge–Tate vectors",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/72250",
@@ -338,6 +329,15 @@
       },
       "status": "revision",
       "dependentDrafts": 7,
+      "waitingFor": []
+    },
+    {
+      "number": 73180,
+      "title": "transport maximal tori subject to a condition on points",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/73180",
+      "head": "f461316c37875d877e471bc54bcaea025eda22a7",
+      "status": "revision",
+      "dependentDrafts": 4,
       "waitingFor": []
     },
     {
