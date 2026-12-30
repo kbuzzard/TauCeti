@@ -1,6 +1,6 @@
 Algebraic reciprocity for number fields · Buzzard–Gee Conjecture 3.2.1
 LanglandsConjectures.LAlgebraicReciprocity
-Snapshot 2026-12-30T18:46:13Z
+Snapshot 2026-12-30T18:55:44Z
 https://kbuzzard.github.io/TauCeti/
 
 All the code for the statement is written. We need reviewers for existing PRs.
@@ -14,15 +14,15 @@ For members of the Tau Ceti GitHub review team only
 These PRs are ready for review. Each passed hosted CI or the full checks locally.
 The following single-round dry run restricts work to listed PRs and to review.
 It does not post a review. Run with your own authorised reviewer account.
-tauceti work --github --no-forgejo --only review --pr 67893,76312 --dry-run
+tauceti work --github --no-forgejo --only review --pr 76312,73180 --dry-run
 For an actual review, inspect the choice, then remove only --dry-run. This can
 post a review. A worker may skip any PR, including one claimed by a peer.
 Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
 Do not replace them with --roadmap-only or run a general worker.
 
 PRs in scope at the snapshot time
-#67893  https://github.com/TauCetiProject/TauCeti/pull/67893  74bd9359b399a05699709920154ab6be85dfb6a1  continuous sections of semidirect products up to conjugacy
 #76312  https://github.com/TauCetiProject/TauCeti/pull/76312  0550db6509ef8a455a7d792a9502ad9e390a4ba0  realize the Weyl action on dual cocharacters by conjugation
+#73180  https://github.com/TauCetiProject/TauCeti/pull/73180  f461316c37875d877e471bc54bcaea025eda22a7  transport maximal tori subject to a condition on points
 
 Progress from Tau Ceti main
 301569e5a4701de7424ab19826b61b2d1971270b
