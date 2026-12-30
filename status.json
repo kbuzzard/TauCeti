@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-30T17:09:16Z",
+  "generatedAt": "2026-12-30T17:38:26Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -40,9 +40,9 @@
   },
   "counts": {
     "merged": 76,
-    "open": 29,
-    "drafted": 38,
-    "draftFiles": 48,
+    "open": 30,
+    "drafted": 37,
+    "draftFiles": 47,
     "staging": 5,
     "review": 0
   },
@@ -204,6 +204,15 @@
       "waitingFor": []
     },
     {
+      "number": 76451,
+      "title": "evaluate regular functions on differentiable families at an infinite place",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76451",
+      "head": "0f925262149022b97c9f8857ed7682a1ec02dd96",
+      "status": "queued",
+      "dependentDrafts": 7,
+      "waitingFor": []
+    },
+    {
       "number": 76436,
       "title": "characterize occurrence and compatibility of automorphic representations",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76436",
@@ -267,10 +276,28 @@
       "waitingFor": []
     },
     {
+      "number": 73843,
+      "title": "the valuation cocharacter of an unramified torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
+      "head": "8f8577c1dd24d865234895bbdd666efe66f03c1d",
+      "status": "queued",
+      "dependentDrafts": 4,
+      "waitingFor": []
+    },
+    {
       "number": 68195,
       "title": "real radical characters and the action of central signs",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/68195",
       "head": "ab9526b259a51248206f06c937cc36ce1f63bf97",
+      "status": "queued",
+      "dependentDrafts": 3,
+      "waitingFor": []
+    },
+    {
+      "number": 73173,
+      "title": "the half modulus of a real parabolic from its adjoint action",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/73173",
+      "head": "95a5f7ffe5ca4038387abe8b0046e350b73473b2",
       "status": "queued",
       "dependentDrafts": 3,
       "waitingFor": []
@@ -314,28 +341,10 @@
       "waitingFor": []
     },
     {
-      "number": 73843,
-      "title": "the valuation cocharacter of an unramified torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
-      "head": "d749e79041240bd1d4fcf5383e304c7a92b2244a",
-      "status": "revision",
-      "dependentDrafts": 4,
-      "waitingFor": []
-    },
-    {
       "number": 69016,
       "title": "positive values and signs of central cocharacters",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/69016",
       "head": "a40a2ccf83b2a1133b1d7b3be0cfeac0434dafab",
-      "status": "revision",
-      "dependentDrafts": 3,
-      "waitingFor": []
-    },
-    {
-      "number": 73173,
-      "title": "the half modulus of a real parabolic from its adjoint action",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/73173",
-      "head": "f2345a3abdd27faf3e73825d8680c5dd19d6a921",
       "status": "revision",
       "dependentDrafts": 3,
       "waitingFor": []
@@ -360,20 +369,6 @@
           "section": "2.1",
           "description": "The product of the pairs at infinity",
           "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/GKModule/ProductLieGroup.lean"
-        }
-      ],
-      "waitingFor": [],
-      "outstandingDependencies": 0
-    },
-    {
-      "name": "RegularFunction",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "RegularFunction",
-          "section": "2.2",
-          "description": "Evaluate regular functions smoothly in either embedding at infinity",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/NumberTheory/NumberField/Global/AdelicPoints/RegularFunction.lean"
         }
       ],
       "waitingFor": [],
@@ -571,7 +566,7 @@
         }
       ],
       "waitingFor": [
-        "RegularFunction",
+        76451,
         76331
       ],
       "outstandingDependencies": 2
