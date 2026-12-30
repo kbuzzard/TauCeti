@@ -1,6 +1,6 @@
 Algebraic reciprocity for number fields · Buzzard–Gee Conjecture 3.2.1
 LanglandsConjectures.LAlgebraicReciprocity
-Snapshot 2026-12-30T10:49:00Z
+Snapshot 2026-12-30T10:55:17Z
 https://kbuzzard.github.io/TauCeti/
 
 All the code for the statement is written. We need reviewers for existing PRs.
@@ -14,18 +14,19 @@ For members of the Tau Ceti GitHub review team only
 These PRs are ready for review. Each passed hosted CI or the full checks locally.
 The following single-round dry run restricts work to listed PRs and to review.
 It does not post a review. Run with your own authorised reviewer account.
-tauceti work --github --no-forgejo --only review --pr 75340 --dry-run
+tauceti work --github --no-forgejo --only review --pr 72374,75340 --dry-run
 For an actual review, inspect the choice, then remove only --dry-run. This can
 post a review. A worker may skip any PR, including one claimed by a peer.
 Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
 Do not replace them with --roadmap-only or run a general worker.
 
 PRs in scope at the snapshot time
+#72374  https://github.com/TauCetiProject/TauCeti/pull/72374  b91ede95da9c6527ecb8b27bcf8e820c53e1c628  evaluate sums and products over the embeddings at an infinite place
 #75340  https://github.com/TauCetiProject/TauCeti/pull/75340  00c253319012cf4d0c30f6102b991860e2500b20  quotients of smooth induction on compact-finite vectors
 
 Progress from Tau Ceti main
 454fb9bf9e66b47ee768e8cc4761c5f3cf6741db
-72 merged, 28 open, 43 draft changes.
+72 merged, 29 open, 42 draft changes.
 The arrays open, merged and drafts in status.json describe existing work.
 A draft is a planned submission. It is not an invitation to reimplement it.
 https://kbuzzard.github.io/TauCeti/status.json

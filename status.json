@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-30T10:49:00Z",
+  "generatedAt": "2026-12-30T10:55:17Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -30,20 +30,22 @@
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
     "reviewCandidates": [
+      72374,
       75340
     ],
     "workerScope": [
+      72374,
       75340
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 75340 --dry-run"
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 72374,75340 --dry-run"
   },
   "counts": {
     "merged": 72,
-    "open": 28,
-    "drafted": 43,
-    "draftFiles": 55,
+    "open": 29,
+    "drafted": 42,
+    "draftFiles": 54,
     "staging": 6,
-    "review": 1
+    "review": 2
   },
   "mostDependedOn": [
     {
@@ -64,6 +66,15 @@
     }
   ],
   "open": [
+    {
+      "number": 72374,
+      "title": "evaluate sums and products over the embeddings at an infinite place",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/72374",
+      "head": "b91ede95da9c6527ecb8b27bcf8e820c53e1c628",
+      "status": "review",
+      "dependentDrafts": 9,
+      "waitingFor": []
+    },
     {
       "number": 75340,
       "title": "quotients of smooth induction on compact-finite vectors",
@@ -132,19 +143,19 @@
       "waitingFor": []
     },
     {
-      "number": 72374,
-      "title": "evaluate sums and products over the embeddings at an infinite place",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/72374",
-      "head": "b91ede95da9c6527ecb8b27bcf8e820c53e1c628",
-      "status": "building",
-      "dependentDrafts": 9,
-      "waitingFor": []
-    },
-    {
       "number": 66963,
       "title": "intertwiners and changes of reference for restricted tensor products",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/66963",
       "head": "fbb7b2499e576f63e594345bafd6e17564f57586",
+      "status": "queued",
+      "dependentDrafts": 7,
+      "waitingFor": []
+    },
+    {
+      "number": 76161,
+      "title": "combine a Harish-Chandra module with a commuting representation on a tensor factor",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76161",
+      "head": "114df4e16fa6592368d75ea1c6c63e57fd567702",
       "status": "queued",
       "dependentDrafts": 7,
       "waitingFor": []
@@ -334,20 +345,6 @@
   ],
   "drafts": [
     {
-      "name": "ExternalTensor",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "ExternalTensor",
-          "section": "2.1",
-          "description": "Tensoring a (𝔤, K)-module with a representation of another group",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/GKModule/ExternalTensor.lean"
-        }
-      ],
-      "waitingFor": [],
-      "outstandingDependencies": 0
-    },
-    {
       "name": "LatticePoints",
       "status": "draft",
       "modules": [
@@ -487,7 +484,7 @@
         }
       ],
       "waitingFor": [
-        "ExternalTensor"
+        76161
       ],
       "outstandingDependencies": 1
     },
