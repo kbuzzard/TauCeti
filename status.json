@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-30T13:28:08Z",
+  "generatedAt": "2026-12-30T13:39:35Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -43,7 +43,7 @@
     "open": 28,
     "drafted": 42,
     "draftFiles": 54,
-    "staging": 6,
+    "staging": 7,
     "review": 0
   },
   "mostDependedOn": [
@@ -65,6 +65,19 @@
     }
   ],
   "open": [
+    {
+      "number": 67896,
+      "title": "transport scalar actions to points of a model after base change",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/67896",
+      "head": "9c0869c234af4393f89e31d382036c5539a759a9",
+      "localCI": {
+        "base": "454fb9bf9e66b47ee768e8cc4761c5f3cf6741db",
+        "head": "9c0869c234af4393f89e31d382036c5539a759a9"
+      },
+      "status": "staging",
+      "dependentDrafts": 19,
+      "waitingFor": []
+    },
     {
       "number": 70315,
       "title": "independence of the infinitesimal character from the positive system",
@@ -193,19 +206,6 @@
       "head": "f461316c37875d877e471bc54bcaea025eda22a7",
       "status": "queued",
       "dependentDrafts": 4,
-      "waitingFor": []
-    },
-    {
-      "number": 67896,
-      "title": "transport scalar actions to points of a model after base change",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/67896",
-      "head": "9c0869c234af4393f89e31d382036c5539a759a9",
-      "localCI": {
-        "base": "454fb9bf9e66b47ee768e8cc4761c5f3cf6741db",
-        "head": "9c0869c234af4393f89e31d382036c5539a759a9"
-      },
-      "status": "pending",
-      "dependentDrafts": 19,
       "waitingFor": []
     },
     {
@@ -551,6 +551,23 @@
       "outstandingDependencies": 1
     },
     {
+      "name": "AbsoluteRootData",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "AbsoluteRootData",
+          "section": "1.1",
+          "description": "Realize the absolute based root datum and its Galois action",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/LanglandsDual/AbsoluteRootData.lean"
+        }
+      ],
+      "waitingFor": [
+        67896,
+        69650
+      ],
+      "outstandingDependencies": 2
+    },
+    {
       "name": "LinearLift",
       "status": "draft",
       "modules": [
@@ -598,23 +615,6 @@
       "waitingFor": [
         69054,
         67893
-      ],
-      "outstandingDependencies": 2
-    },
-    {
-      "name": "AbsoluteRootData",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "AbsoluteRootData",
-          "section": "1.1",
-          "description": "Realize the absolute based root datum and its Galois action",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/LanglandsDual/AbsoluteRootData.lean"
-        }
-      ],
-      "waitingFor": [
-        67896,
-        69650
       ],
       "outstandingDependencies": 2
     },
@@ -730,24 +730,6 @@
       "outstandingDependencies": 5
     },
     {
-      "name": "SatakeParameter",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "SatakeParameter",
-          "section": "3.1",
-          "description": "Normalized Satake parameters of a local representation",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Satake/Parameter.lean"
-        }
-      ],
-      "waitingFor": [
-        "SatakeData",
-        73843,
-        "AdjointDeterminant"
-      ],
-      "outstandingDependencies": 6
-    },
-    {
       "name": "GeometricTorus",
       "status": "draft",
       "modules": [
@@ -762,6 +744,24 @@
         "GeometricBorel",
         "LatticePoints",
         "WeylConjugacy"
+      ],
+      "outstandingDependencies": 6
+    },
+    {
+      "name": "SatakeParameter",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "SatakeParameter",
+          "section": "3.1",
+          "description": "Normalized Satake parameters of a local representation",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Satake/Parameter.lean"
+        }
+      ],
+      "waitingFor": [
+        "SatakeData",
+        73843,
+        "AdjointDeterminant"
       ],
       "outstandingDependencies": 6
     },
