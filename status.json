@@ -3,12 +3,12 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-30T17:38:26Z",
+  "generatedAt": "2026-12-30T18:30:50Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
   "goal": "State Conjecture 3.2.1 in Formal Conjectures with one import and every definition on Tau Ceti main.",
-  "main": "addc90d241877d5c6b91cbe09b4d502bc85bd91c",
+  "main": "301569e5a4701de7424ab19826b61b2d1971270b",
   "mainOnlyVerified": false,
   "review": {
     "branch": "bg321",
@@ -39,11 +39,11 @@
     "dryRun": "tauceti work --github --no-forgejo --only review --pr 67893,76312,67937,72374 --dry-run"
   },
   "counts": {
-    "merged": 76,
-    "open": 30,
+    "merged": 78,
+    "open": 28,
     "drafted": 37,
     "draftFiles": 47,
-    "staging": 5,
+    "staging": 3,
     "review": 0
   },
   "mostDependedOn": [
@@ -89,24 +89,6 @@
       },
       "status": "staging",
       "dependentDrafts": 8,
-      "waitingFor": []
-    },
-    {
-      "number": 74988,
-      "title": "compare de Rham conditions for intertwined matrix actions",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/74988",
-      "head": "dd42b4a8d1ab15df3254bdebc7bdf118b5cb7e9a",
-      "status": "staging",
-      "dependentDrafts": 4,
-      "waitingFor": []
-    },
-    {
-      "number": 69054,
-      "title": "unramified parameters and matching on the full Weil group",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/69054",
-      "head": "b49c191a56efde51aed2e719da23a2132dca88ef",
-      "status": "staging",
-      "dependentDrafts": 3,
       "waitingFor": []
     },
     {
@@ -294,6 +276,15 @@
       "waitingFor": []
     },
     {
+      "number": 69016,
+      "title": "positive values and signs of central cocharacters",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/69016",
+      "head": "21b344a66916bbbc8c7b6e57d22b5936b92d7eb4",
+      "status": "queued",
+      "dependentDrafts": 3,
+      "waitingFor": []
+    },
+    {
       "number": 73173,
       "title": "the half modulus of a real parabolic from its adjoint action",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/73173",
@@ -338,15 +329,6 @@
       },
       "status": "revision",
       "dependentDrafts": 7,
-      "waitingFor": []
-    },
-    {
-      "number": 69016,
-      "title": "positive values and signs of central cocharacters",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/69016",
-      "head": "a40a2ccf83b2a1133b1d7b3be0cfeac0434dafab",
-      "status": "revision",
-      "dependentDrafts": 3,
       "waitingFor": []
     },
     {
@@ -521,6 +503,22 @@
       "outstandingDependencies": 1
     },
     {
+      "name": "UnramifiedAtPoint",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "UnramifiedAtPoint",
+          "section": "3.2",
+          "description": "Match a Galois cocycle with a dual point on the whole Weil group",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/UnramifiedAtPoint.lean"
+        }
+      ],
+      "waitingFor": [
+        67893
+      ],
+      "outstandingDependencies": 1
+    },
+    {
       "name": "AbsoluteRootData",
       "status": "draft",
       "modules": [
@@ -534,23 +532,6 @@
       "waitingFor": [
         67896,
         69650
-      ],
-      "outstandingDependencies": 2
-    },
-    {
-      "name": "UnramifiedAtPoint",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "UnramifiedAtPoint",
-          "section": "3.2",
-          "description": "Match a Galois cocycle with a dual point on the whole Weil group",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/UnramifiedAtPoint.lean"
-        }
-      ],
-      "waitingFor": [
-        69054,
-        67893
       ],
       "outstandingDependencies": 2
     },
@@ -915,10 +896,9 @@
       "waitingFor": [
         "ParameterTest",
         "FramedLabelledWeight",
-        "DualCocharacter",
-        74988
+        "DualCocharacter"
       ],
-      "outstandingDependencies": 14
+      "outstandingDependencies": 13
     },
     {
       "name": "LocalAtPrime",
@@ -940,7 +920,7 @@
       "waitingFor": [
         "ParameterComparison"
       ],
-      "outstandingDependencies": 15
+      "outstandingDependencies": 14
     },
     {
       "name": "LAlgebraic",
@@ -976,7 +956,7 @@
         "AbsoluteSatake",
         "UnramifiedAtPoint"
       ],
-      "outstandingDependencies": 26
+      "outstandingDependencies": 25
     },
     {
       "name": "RelativeDiscreteSeries",
@@ -1018,7 +998,7 @@
         "LocalAtPrime",
         "InfinitesimalTransport"
       ],
-      "outstandingDependencies": 40
+      "outstandingDependencies": 39
     },
     {
       "name": "RealPacket",
@@ -1058,10 +1038,18 @@
         "UnramifiedComparison",
         "LocalAtPrime"
       ],
-      "outstandingDependencies": 66
+      "outstandingDependencies": 64
     }
   ],
   "merged": [
+    {
+      "number": 74988,
+      "title": "compare de Rham conditions for intertwined matrix actions",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/74988",
+      "head": "dd42b4a8d1ab15df3254bdebc7bdf118b5cb7e9a",
+      "status": "merged",
+      "commit": "69afd41257cebfce528da503d5c49b6fe70839ac"
+    },
     {
       "number": 74804,
       "title": "realize a pinned action on the torus of a root model",
@@ -1437,6 +1425,14 @@
       "head": "086eb03c58e2718d83ef5bdd9a1b1c12b61fd4e8",
       "status": "merged",
       "commit": "ced38944a295ea4ad1587ae5cf07d918cb9646af"
+    },
+    {
+      "number": 69054,
+      "title": "unramified parameters and matching on the full Weil group",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/69054",
+      "head": "b49c191a56efde51aed2e719da23a2132dca88ef",
+      "status": "merged",
+      "commit": "f35aa9194f3416b0adc5abc920dea8b7befabd87"
     },
     {
       "number": 69043,
