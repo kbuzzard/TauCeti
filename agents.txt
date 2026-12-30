@@ -1,6 +1,6 @@
 Algebraic reciprocity for number fields · Buzzard–Gee Conjecture 3.2.1
 LanglandsConjectures.LAlgebraicReciprocity
-Snapshot 2026-12-30T09:19:51Z
+Snapshot 2026-12-30T09:30:54Z
 https://kbuzzard.github.io/TauCeti/
 
 All the code for the statement is written. We need reviewers for existing PRs.
@@ -11,10 +11,10 @@ https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd
 https://arxiv.org/pdf/1009.0785#page=18
 
 For members of the Tau Ceti GitHub review team only
-No PR is flagged as ready for review. These targets are still waiting for CI.
+These PRs are ready for review. Each passed hosted CI or the full checks locally.
 The following single-round dry run restricts work to listed PRs and to review.
 It does not post a review. Run with your own authorised reviewer account.
-tauceti work --github --no-forgejo --only review --pr 74988,72374,70280,73180 --dry-run
+tauceti work --github --no-forgejo --only review --pr 74988 --dry-run
 For an actual review, inspect the choice, then remove only --dry-run. This can
 post a review. A worker may skip any PR, including one claimed by a peer.
 Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
@@ -22,9 +22,6 @@ Do not replace them with --roadmap-only or run a general worker.
 
 PRs in scope at the snapshot time
 #74988  https://github.com/TauCetiProject/TauCeti/pull/74988  dd42b4a8d1ab15df3254bdebc7bdf118b5cb7e9a  compare de Rham conditions for intertwined matrix actions
-#72374  https://github.com/TauCetiProject/TauCeti/pull/72374  b91ede95da9c6527ecb8b27bcf8e820c53e1c628  evaluate sums and products over the embeddings at an infinite place
-#70280  https://github.com/TauCetiProject/TauCeti/pull/70280  4c5038c9c7eedfdcbf5cbc0083d84c32217b12ac  transport characters of conjugate diagonalizable subgroups
-#73180  https://github.com/TauCetiProject/TauCeti/pull/73180  f461316c37875d877e471bc54bcaea025eda22a7  transport maximal tori subject to a condition on points
 
 Progress from Tau Ceti main
 454fb9bf9e66b47ee768e8cc4761c5f3cf6741db
