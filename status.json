@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-30T10:55:17Z",
+  "generatedAt": "2026-12-30T11:00:53Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -30,14 +30,12 @@
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
     "reviewCandidates": [
-      72374,
-      75340
+      72374
     ],
     "workerScope": [
-      72374,
-      75340
+      72374
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 72374,75340 --dry-run"
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 72374 --dry-run"
   },
   "counts": {
     "merged": 72,
@@ -45,7 +43,7 @@
     "drafted": 42,
     "draftFiles": 54,
     "staging": 6,
-    "review": 2
+    "review": 1
   },
   "mostDependedOn": [
     {
@@ -73,19 +71,6 @@
       "head": "b91ede95da9c6527ecb8b27bcf8e820c53e1c628",
       "status": "review",
       "dependentDrafts": 9,
-      "waitingFor": []
-    },
-    {
-      "number": 75340,
-      "title": "quotients of smooth induction on compact-finite vectors",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/75340",
-      "head": "00c253319012cf4d0c30f6102b991860e2500b20",
-      "localCI": {
-        "base": "454fb9bf9e66b47ee768e8cc4761c5f3cf6741db",
-        "head": "00c253319012cf4d0c30f6102b991860e2500b20"
-      },
-      "status": "review",
-      "dependentDrafts": 2,
       "waitingFor": []
     },
     {
@@ -340,6 +325,19 @@
       "head": "085616b8e0a002c0ca71a7481029b46db00f50de",
       "status": "revision",
       "dependentDrafts": 3,
+      "waitingFor": []
+    },
+    {
+      "number": 75340,
+      "title": "quotients of smooth induction on compact-finite vectors",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/75340",
+      "head": "00c253319012cf4d0c30f6102b991860e2500b20",
+      "localCI": {
+        "base": "454fb9bf9e66b47ee768e8cc4761c5f3cf6741db",
+        "head": "00c253319012cf4d0c30f6102b991860e2500b20"
+      },
+      "status": "revision",
+      "dependentDrafts": 2,
       "waitingFor": []
     }
   ],
