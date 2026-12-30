@@ -1,6 +1,6 @@
 Algebraic reciprocity for number fields · Buzzard–Gee Conjecture 3.2.1
 LanglandsConjectures.LAlgebraicReciprocity
-Snapshot 2026-12-30T11:22:58Z
+Snapshot 2026-12-30T12:06:37Z
 https://kbuzzard.github.io/TauCeti/
 
 All the code for the statement is written. We need reviewers for existing PRs.
@@ -14,7 +14,7 @@ For members of the Tau Ceti GitHub review team only
 No PR is flagged as ready for review. These targets are still waiting for CI.
 The following single-round dry run restricts work to listed PRs and to review.
 It does not post a review. Run with your own authorised reviewer account.
-tauceti work --github --no-forgejo --only review --pr 67893,66963,76161,70280 --dry-run
+tauceti work --github --no-forgejo --only review --pr 67893,67937,66963,76161 --dry-run
 For an actual review, inspect the choice, then remove only --dry-run. This can
 post a review. A worker may skip any PR, including one claimed by a peer.
 Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
@@ -22,9 +22,9 @@ Do not replace them with --roadmap-only or run a general worker.
 
 PRs in scope at the snapshot time
 #67893  https://github.com/TauCetiProject/TauCeti/pull/67893  74bd9359b399a05699709920154ab6be85dfb6a1  continuous sections of semidirect products up to conjugacy
+#67937  https://github.com/TauCetiProject/TauCeti/pull/67937  8a518f63b60096e2f8e179f0d74c26c2a17d0d06  differentiate the character lattice of a split torus
 #66963  https://github.com/TauCetiProject/TauCeti/pull/66963  fbb7b2499e576f63e594345bafd6e17564f57586  intertwiners and changes of reference for restricted tensor products
 #76161  https://github.com/TauCetiProject/TauCeti/pull/76161  114df4e16fa6592368d75ea1c6c63e57fd567702  combine a Harish-Chandra module with a commuting representation on a tensor factor
-#70280  https://github.com/TauCetiProject/TauCeti/pull/70280  4c5038c9c7eedfdcbf5cbc0083d84c32217b12ac  transport characters of conjugate diagonalizable subgroups
 
 Progress from Tau Ceti main
 454fb9bf9e66b47ee768e8cc4761c5f3cf6741db
