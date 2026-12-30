@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-30T11:00:53Z",
+  "generatedAt": "2026-12-30T11:04:47Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -29,13 +29,14 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [
-      72374
-    ],
+    "reviewCandidates": [],
     "workerScope": [
-      72374
+      66963,
+      76161,
+      70280,
+      73180
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 72374 --dry-run"
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 66963,76161,70280,73180 --dry-run"
   },
   "counts": {
     "merged": 72,
@@ -43,7 +44,7 @@
     "drafted": 42,
     "draftFiles": 54,
     "staging": 6,
-    "review": 1
+    "review": 0
   },
   "mostDependedOn": [
     {
@@ -64,15 +65,6 @@
     }
   ],
   "open": [
-    {
-      "number": 72374,
-      "title": "evaluate sums and products over the embeddings at an infinite place",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/72374",
-      "head": "b91ede95da9c6527ecb8b27bcf8e820c53e1c628",
-      "status": "review",
-      "dependentDrafts": 9,
-      "waitingFor": []
-    },
     {
       "number": 70250,
       "title": "specialize a conjugator to a rational point over an algebraically closed field",
@@ -222,6 +214,15 @@
       "head": "2e9bd012ecd0548b6522999905dda343d4265637",
       "status": "revision",
       "dependentDrafts": 16,
+      "waitingFor": []
+    },
+    {
+      "number": 72374,
+      "title": "evaluate sums and products over the embeddings at an infinite place",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/72374",
+      "head": "b91ede95da9c6527ecb8b27bcf8e820c53e1c628",
+      "status": "revision",
+      "dependentDrafts": 9,
       "waitingFor": []
     },
     {
