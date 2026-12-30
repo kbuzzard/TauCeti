@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-30T15:33:34Z",
+  "generatedAt": "2026-12-30T15:56:20Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -40,9 +40,9 @@
   },
   "counts": {
     "merged": 73,
-    "open": 30,
-    "drafted": 40,
-    "draftFiles": 52,
+    "open": 31,
+    "drafted": 39,
+    "draftFiles": 50,
     "staging": 8,
     "review": 0
   },
@@ -192,6 +192,15 @@
       "head": "d63649b936dd80ea1b4e31d78f190f26f2cec00a",
       "status": "queued",
       "dependentDrafts": 9,
+      "waitingFor": []
+    },
+    {
+      "number": 76389,
+      "title": "test semilinear identities on points of a split maximal torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76389",
+      "head": "b33a8091951584abad39c7f3e264576ed4d74f28",
+      "status": "queued",
+      "dependentDrafts": 8,
       "waitingFor": []
     },
     {
@@ -356,26 +365,6 @@
     }
   ],
   "drafts": [
-    {
-      "name": "LatticePoints",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "LatticePoints",
-          "section": "1.2",
-          "description": "Evaluate a group algebra on all points of a split torus",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/MonoidAlgebra/CharEval/Lattice.lean"
-        },
-        {
-          "name": "SemilinearTorus",
-          "section": "1.2",
-          "description": "Extend torus identities to a second field embedding",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/Pinning/RootModel/Semilinear.lean"
-        }
-      ],
-      "waitingFor": [],
-      "outstandingDependencies": 0
-    },
     {
       "name": "ProductLieGroup",
       "status": "draft",
@@ -732,7 +721,7 @@
       ],
       "waitingFor": [
         "GeometricBorel",
-        "LatticePoints",
+        76389,
         76312
       ],
       "outstandingDependencies": 6
