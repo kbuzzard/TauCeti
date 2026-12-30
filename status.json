@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-30T20:44:50Z",
+  "generatedAt": "2026-12-30T21:02:59Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -127,6 +127,12 @@
       "title": "Lie models of the local group and its maximal compact subgroup at infinity",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76331",
       "head": "d63649b936dd80ea1b4e31d78f190f26f2cec00a",
+      "localRequest": {
+        "head": "d63649b936dd80ea1b4e31d78f190f26f2cec00a",
+        "base": "addc90d241877d5c6b91cbe09b4d502bc85bd91c",
+        "request": "https://github.com/TauCetiProject/TauCeti/pull/76331#issuecomment-8234190706",
+        "job": "https://github.com/TauCetiProject/TauCeti/actions/runs/52836878474/job/163560318177"
+      },
       "status": "queued",
       "dependentDrafts": 9,
       "waitingFor": []
@@ -267,16 +273,13 @@
       "waitingFor": []
     },
     {
-      "number": 72155,
-      "title": "choose maximal tori at infinity and count both embedding labels",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/72155",
-      "head": "f8b373ee7ba2ef41230875f5f3b01bebe4f37a8e",
-      "status": "prerequisite",
-      "dependentDrafts": 9,
-      "waitingFor": [
-        72374,
-        67937
-      ]
+      "number": 74331,
+      "title": "essentially square-integrable globalizations of compact-finite modules",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/74331",
+      "head": "d53867e9acd0e77c42706e399980ae6e7b05e1e8",
+      "status": "queued",
+      "dependentDrafts": 3,
+      "waitingFor": []
     },
     {
       "number": 69650,
@@ -287,7 +290,7 @@
         "base": "addc90d241877d5c6b91cbe09b4d502bc85bd91c",
         "head": "d04d5f48d20fa699a8457f266a101cb31f4da8e1"
       },
-      "status": "revision",
+      "status": "pending",
       "dependentDrafts": 19,
       "waitingFor": []
     },
@@ -300,7 +303,7 @@
         "base": "2e8097d2d16d530eb1a2fa9bb49bb23b7007f055",
         "head": "74bd9359b399a05699709920154ab6be85dfb6a1"
       },
-      "status": "revision",
+      "status": "pending",
       "dependentDrafts": 16,
       "waitingFor": []
     },
@@ -313,7 +316,7 @@
         "base": "addc90d241877d5c6b91cbe09b4d502bc85bd91c",
         "head": "0550db6509ef8a455a7d792a9502ad9e390a4ba0"
       },
-      "status": "revision",
+      "status": "pending",
       "dependentDrafts": 11,
       "waitingFor": []
     },
@@ -321,12 +324,12 @@
       "number": 76161,
       "title": "combine a Harish-Chandra module with a commuting representation on a tensor factor",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76161",
-      "head": "114df4e16fa6592368d75ea1c6c63e57fd567702",
+      "head": "5a77a422ad7bb55cdbad665e279b0144567f9a35",
       "localCI": {
-        "base": "2e8097d2d16d530eb1a2fa9bb49bb23b7007f055",
-        "head": "114df4e16fa6592368d75ea1c6c63e57fd567702"
+        "base": "addc90d241877d5c6b91cbe09b4d502bc85bd91c",
+        "head": "5a77a422ad7bb55cdbad665e279b0144567f9a35"
       },
-      "status": "revision",
+      "status": "pending",
       "dependentDrafts": 7,
       "waitingFor": []
     },
@@ -335,7 +338,7 @@
       "title": "transport characters of conjugate diagonalizable subgroups",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/70280",
       "head": "4c5038c9c7eedfdcbf5cbc0083d84c32217b12ac",
-      "status": "revision",
+      "status": "pending",
       "dependentDrafts": 5,
       "waitingFor": []
     },
@@ -344,18 +347,21 @@
       "title": "transport maximal tori subject to a condition on points",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/73180",
       "head": "f461316c37875d877e471bc54bcaea025eda22a7",
-      "status": "revision",
+      "status": "pending",
       "dependentDrafts": 4,
       "waitingFor": []
     },
     {
-      "number": 74331,
-      "title": "essentially square-integrable globalizations of compact-finite modules",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/74331",
-      "head": "085616b8e0a002c0ca71a7481029b46db00f50de",
-      "status": "revision",
-      "dependentDrafts": 3,
-      "waitingFor": []
+      "number": 72155,
+      "title": "choose maximal tori at infinity and count both embedding labels",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/72155",
+      "head": "f8b373ee7ba2ef41230875f5f3b01bebe4f37a8e",
+      "status": "prerequisite",
+      "dependentDrafts": 9,
+      "waitingFor": [
+        72374,
+        67937
+      ]
     }
   ],
   "drafts": [
