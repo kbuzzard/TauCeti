@@ -1,6 +1,6 @@
 Algebraic reciprocity for number fields · Buzzard–Gee Conjecture 3.2.1
 LanglandsConjectures.LAlgebraicReciprocity
-Snapshot 2026-12-30T15:11:00Z
+Snapshot 2026-12-30T15:18:00Z
 https://kbuzzard.github.io/TauCeti/
 
 All the code for the statement is written. We need reviewers for existing PRs.
@@ -11,17 +11,20 @@ https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd
 https://arxiv.org/pdf/1009.0785#page=18
 
 For members of the Tau Ceti GitHub review team only
-These PRs are ready for review. Each passed hosted CI or the full checks locally.
+No PR is flagged as ready for review. These targets are still waiting for CI.
 The following single-round dry run restricts work to listed PRs and to review.
 It does not post a review. Run with your own authorised reviewer account.
-tauceti work --github --no-forgejo --only review --pr 75340 --dry-run
+tauceti work --github --no-forgejo --only review --pr 67893,76312,67937,72374 --dry-run
 For an actual review, inspect the choice, then remove only --dry-run. This can
 post a review. A worker may skip any PR, including one claimed by a peer.
 Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
 Do not replace them with --roadmap-only or run a general worker.
 
 PRs in scope at the snapshot time
-#75340  https://github.com/TauCetiProject/TauCeti/pull/75340  62a4d6151a43eb02a9b0c564df85fc60cdea0888  quotients of smooth induction on compact-finite vectors
+#67893  https://github.com/TauCetiProject/TauCeti/pull/67893  74bd9359b399a05699709920154ab6be85dfb6a1  continuous sections of semidirect products up to conjugacy
+#76312  https://github.com/TauCetiProject/TauCeti/pull/76312  0550db6509ef8a455a7d792a9502ad9e390a4ba0  realize the Weyl action on dual cocharacters by conjugation
+#67937  https://github.com/TauCetiProject/TauCeti/pull/67937  8a518f63b60096e2f8e179f0d74c26c2a17d0d06  differentiate the character lattice of a split torus
+#72374  https://github.com/TauCetiProject/TauCeti/pull/72374  5c259a391b88ba1bb7f05f47abfcf08b88d1e953  evaluate sums and products over the embeddings at an infinite place
 
 Progress from Tau Ceti main
 2e8097d2d16d530eb1a2fa9bb49bb23b7007f055
