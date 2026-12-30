@@ -3,12 +3,12 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-30T21:12:21Z",
+  "generatedAt": "2026-12-30T23:31:17Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
   "goal": "State Conjecture 3.2.1 in Formal Conjectures with one import and every definition on Tau Ceti main.",
-  "main": "301569e5a4701de7424ab19826b61b2d1971270b",
+  "main": "9a5cc9ccf8e5dc29d6fd1e212de824ac8db53632",
   "mainOnlyVerified": false,
   "review": {
     "branch": "bg321",
@@ -30,26 +30,26 @@
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
     "reviewCandidates": [
-      76331
+      67937,
+      66963,
+      68195
     ],
     "workerScope": [
-      76331
+      67937,
+      66963,
+      68195
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 76331 --dry-run"
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 67937,66963,68195 --dry-run"
   },
   "counts": {
-    "merged": 78,
-    "open": 29,
+    "merged": 81,
+    "open": 26,
     "drafted": 36,
     "draftFiles": 46,
-    "staging": 4,
-    "review": 1
+    "staging": 1,
+    "review": 3
   },
   "mostDependedOn": [
-    {
-      "number": 67896,
-      "dependentDrafts": 19
-    },
     {
       "number": 69650,
       "dependentDrafts": 19
@@ -61,46 +61,50 @@
     {
       "number": 76312,
       "dependentDrafts": 11
+    },
+    {
+      "number": 67937,
+      "dependentDrafts": 9
     }
   ],
   "open": [
     {
-      "number": 76331,
-      "title": "Lie models of the local group and its maximal compact subgroup at infinity",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76331",
-      "head": "d63649b936dd80ea1b4e31d78f190f26f2cec00a",
+      "number": 67937,
+      "title": "differentiate the character lattice of a split torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/67937",
+      "head": "7ab84cf2d45daa43ed0169e80e9b9d4faea5e739",
       "localCI": {
-        "base": "addc90d241877d5c6b91cbe09b4d502bc85bd91c",
-        "head": "d63649b936dd80ea1b4e31d78f190f26f2cec00a"
+        "base": "301569e5a4701de7424ab19826b61b2d1971270b",
+        "head": "7ab84cf2d45daa43ed0169e80e9b9d4faea5e739"
       },
       "status": "review",
       "dependentDrafts": 9,
       "waitingFor": []
     },
     {
-      "number": 67896,
-      "title": "transport scalar actions to points of a model after base change",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/67896",
-      "head": "9c0869c234af4393f89e31d382036c5539a759a9",
+      "number": 66963,
+      "title": "intertwiners and changes of reference for restricted tensor products",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/66963",
+      "head": "fbb7b2499e576f63e594345bafd6e17564f57586",
       "localCI": {
-        "base": "454fb9bf9e66b47ee768e8cc4761c5f3cf6741db",
-        "head": "9c0869c234af4393f89e31d382036c5539a759a9"
+        "base": "301569e5a4701de7424ab19826b61b2d1971270b",
+        "head": "fbb7b2499e576f63e594345bafd6e17564f57586"
       },
-      "status": "staging",
-      "dependentDrafts": 19,
+      "status": "review",
+      "dependentDrafts": 7,
       "waitingFor": []
     },
     {
-      "number": 70315,
-      "title": "independence of the infinitesimal character from the positive system",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/70315",
-      "head": "a1a922776651aabd4a447a1ed1924153d2d33f1a",
+      "number": 68195,
+      "title": "real radical characters and the action of central signs",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/68195",
+      "head": "ab9526b259a51248206f06c937cc36ce1f63bf97",
       "localCI": {
-        "base": "454fb9bf9e66b47ee768e8cc4761c5f3cf6741db",
-        "head": "a1a922776651aabd4a447a1ed1924153d2d33f1a"
+        "base": "addc90d241877d5c6b91cbe09b4d502bc85bd91c",
+        "head": "ab9526b259a51248206f06c937cc36ce1f63bf97"
       },
-      "status": "staging",
-      "dependentDrafts": 8,
+      "status": "review",
+      "dependentDrafts": 3,
       "waitingFor": []
     },
     {
@@ -114,28 +118,6 @@
       },
       "status": "staging",
       "dependentDrafts": 7,
-      "waitingFor": []
-    },
-    {
-      "number": 75340,
-      "title": "quotients of smooth induction on compact-finite vectors",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/75340",
-      "head": "62a4d6151a43eb02a9b0c564df85fc60cdea0888",
-      "localCI": {
-        "base": "454fb9bf9e66b47ee768e8cc4761c5f3cf6741db",
-        "head": "62a4d6151a43eb02a9b0c564df85fc60cdea0888"
-      },
-      "status": "staging",
-      "dependentDrafts": 2,
-      "waitingFor": []
-    },
-    {
-      "number": 67937,
-      "title": "differentiate the character lattice of a split torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/67937",
-      "head": "7ab84cf2d45daa43ed0169e80e9b9d4faea5e739",
-      "status": "queued",
-      "dependentDrafts": 9,
       "waitingFor": []
     },
     {
@@ -154,15 +136,6 @@
       "head": "b33a8091951584abad39c7f3e264576ed4d74f28",
       "status": "queued",
       "dependentDrafts": 8,
-      "waitingFor": []
-    },
-    {
-      "number": 66963,
-      "title": "intertwiners and changes of reference for restricted tensor products",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/66963",
-      "head": "fbb7b2499e576f63e594345bafd6e17564f57586",
-      "status": "queued",
-      "dependentDrafts": 7,
       "waitingFor": []
     },
     {
@@ -247,24 +220,6 @@
       "waitingFor": []
     },
     {
-      "number": 73843,
-      "title": "the valuation cocharacter of an unramified torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
-      "head": "8f8577c1dd24d865234895bbdd666efe66f03c1d",
-      "status": "queued",
-      "dependentDrafts": 4,
-      "waitingFor": []
-    },
-    {
-      "number": 68195,
-      "title": "real radical characters and the action of central signs",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/68195",
-      "head": "ab9526b259a51248206f06c937cc36ce1f63bf97",
-      "status": "queued",
-      "dependentDrafts": 3,
-      "waitingFor": []
-    },
-    {
       "number": 69016,
       "title": "positive values and signs of central cocharacters",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/69016",
@@ -289,6 +244,24 @@
       "head": "d53867e9acd0e77c42706e399980ae6e7b05e1e8",
       "status": "queued",
       "dependentDrafts": 3,
+      "waitingFor": []
+    },
+    {
+      "number": 67893,
+      "title": "continuous sections of semidirect products up to conjugacy",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/67893",
+      "head": "74bd9359b399a05699709920154ab6be85dfb6a1",
+      "status": "conflict",
+      "dependentDrafts": 16,
+      "waitingFor": []
+    },
+    {
+      "number": 73843,
+      "title": "the valuation cocharacter of an unramified torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
+      "head": "8f8577c1dd24d865234895bbdd666efe66f03c1d",
+      "status": "conflict",
+      "dependentDrafts": 4,
       "waitingFor": []
     },
     {
@@ -317,19 +290,6 @@
       "waitingFor": []
     },
     {
-      "number": 67893,
-      "title": "continuous sections of semidirect products up to conjugacy",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/67893",
-      "head": "74bd9359b399a05699709920154ab6be85dfb6a1",
-      "localCI": {
-        "base": "2e8097d2d16d530eb1a2fa9bb49bb23b7007f055",
-        "head": "74bd9359b399a05699709920154ab6be85dfb6a1"
-      },
-      "status": "revision",
-      "dependentDrafts": 16,
-      "waitingFor": []
-    },
-    {
       "number": 76312,
       "title": "realize the Weyl action on dual cocharacters by conjugation",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76312",
@@ -340,6 +300,19 @@
       },
       "status": "revision",
       "dependentDrafts": 11,
+      "waitingFor": []
+    },
+    {
+      "number": 76331,
+      "title": "Lie models of the local group and its maximal compact subgroup at infinity",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76331",
+      "head": "d63649b936dd80ea1b4e31d78f190f26f2cec00a",
+      "localCI": {
+        "base": "addc90d241877d5c6b91cbe09b4d502bc85bd91c",
+        "head": "d63649b936dd80ea1b4e31d78f190f26f2cec00a"
+      },
+      "status": "revision",
+      "dependentDrafts": 9,
       "waitingFor": []
     },
     {
@@ -363,6 +336,20 @@
   ],
   "drafts": [
     {
+      "name": "PositiveSystem",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "PositiveSystem",
+          "section": "2.2",
+          "description": "Test the shifted infinitesimal weight with any choice of positive roots",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/Lie/HighestWeight/CentralCharacter/Reductive/PositiveSystem.lean"
+        }
+      ],
+      "waitingFor": [],
+      "outstandingDependencies": 0
+    },
+    {
       "name": "Irreducible",
       "status": "draft",
       "modules": [
@@ -385,18 +372,18 @@
       "outstandingDependencies": 1
     },
     {
-      "name": "PositiveSystem",
+      "name": "AbsoluteRootData",
       "status": "draft",
       "modules": [
         {
-          "name": "PositiveSystem",
-          "section": "2.2",
-          "description": "Test the shifted infinitesimal weight with any choice of positive roots",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/Lie/HighestWeight/CentralCharacter/Reductive/PositiveSystem.lean"
+          "name": "AbsoluteRootData",
+          "section": "1.1",
+          "description": "Realize the absolute based root datum and its Galois action",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/LanglandsDual/AbsoluteRootData.lean"
         }
       ],
       "waitingFor": [
-        70315
+        69650
       ],
       "outstandingDependencies": 1
     },
@@ -525,23 +512,6 @@
       "outstandingDependencies": 1
     },
     {
-      "name": "AbsoluteRootData",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "AbsoluteRootData",
-          "section": "1.1",
-          "description": "Realize the absolute based root datum and its Galois action",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/LanglandsDual/AbsoluteRootData.lean"
-        }
-      ],
-      "waitingFor": [
-        67896,
-        69650
-      ],
-      "outstandingDependencies": 2
-    },
-    {
       "name": "ComplexTangent",
       "status": "draft",
       "modules": [
@@ -589,23 +559,7 @@
       "waitingFor": [
         "AbsoluteRootData"
       ],
-      "outstandingDependencies": 3
-    },
-    {
-      "name": "TorusCoordinates",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "TorusCoordinates",
-          "section": "2.2",
-          "description": "Transport labelled characters and their differentials between coordinates",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/NumberTheory/NumberField/InfinitePlace/MaximalTorus/Transport.lean"
-        }
-      ],
-      "waitingFor": [
-        72155
-      ],
-      "outstandingDependencies": 3
+      "outstandingDependencies": 2
     },
     {
       "name": "DualGroup",
@@ -634,7 +588,23 @@
         "AbsoluteRootData",
         67893
       ],
-      "outstandingDependencies": 4
+      "outstandingDependencies": 3
+    },
+    {
+      "name": "TorusCoordinates",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "TorusCoordinates",
+          "section": "2.2",
+          "description": "Transport labelled characters and their differentials between coordinates",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/NumberTheory/NumberField/InfinitePlace/MaximalTorus/Transport.lean"
+        }
+      ],
+      "waitingFor": [
+        72155
+      ],
+      "outstandingDependencies": 3
     },
     {
       "name": "BasedLevi",
@@ -648,6 +618,41 @@
         }
       ],
       "waitingFor": [
+        "DualGroup"
+      ],
+      "outstandingDependencies": 4
+    },
+    {
+      "name": "GeometricTorus",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "GeometricTorus",
+          "section": "4.2",
+          "description": "Conjugate the geometric Borel and torus by one element",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/LanglandsDual/AbsoluteRootData/Torus.lean"
+        }
+      ],
+      "waitingFor": [
+        "GeometricBorel",
+        76389,
+        76312
+      ],
+      "outstandingDependencies": 5
+    },
+    {
+      "name": "ParameterTest",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "ParameterTest",
+          "section": "5.1",
+          "description": "Faithful linear tests and finite models for a Galois section",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/LinearTest.lean"
+        }
+      ],
+      "waitingFor": [
+        "LinearLift",
         "DualGroup"
       ],
       "outstandingDependencies": 5
@@ -671,41 +676,6 @@
       "outstandingDependencies": 5
     },
     {
-      "name": "GeometricTorus",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "GeometricTorus",
-          "section": "4.2",
-          "description": "Conjugate the geometric Borel and torus by one element",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/LanglandsDual/AbsoluteRootData/Torus.lean"
-        }
-      ],
-      "waitingFor": [
-        "GeometricBorel",
-        76389,
-        76312
-      ],
-      "outstandingDependencies": 6
-    },
-    {
-      "name": "ParameterTest",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "ParameterTest",
-          "section": "5.1",
-          "description": "Faithful linear tests and finite models for a Galois section",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/LinearTest.lean"
-        }
-      ],
-      "waitingFor": [
-        "LinearLift",
-        "DualGroup"
-      ],
-      "outstandingDependencies": 6
-    },
-    {
       "name": "DualCocharacter",
       "status": "draft",
       "modules": [
@@ -721,7 +691,24 @@
         76312,
         70140
       ],
-      "outstandingDependencies": 7
+      "outstandingDependencies": 6
+    },
+    {
+      "name": "RealParameter",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "RealParameter",
+          "section": "4.2",
+          "description": "Real Weil parameters with prescribed Galois projection",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/RealParameter.lean"
+        }
+      ],
+      "waitingFor": [
+        "RealRestrictionConjugation",
+        "DualGroup"
+      ],
+      "outstandingDependencies": 6
     },
     {
       "name": "Factors",
@@ -757,23 +744,6 @@
       "outstandingDependencies": 7
     },
     {
-      "name": "RealParameter",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "RealParameter",
-          "section": "4.2",
-          "description": "Real Weil parameters with prescribed Galois projection",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/RealParameter.lean"
-        }
-      ],
-      "waitingFor": [
-        "RealRestrictionConjugation",
-        "DualGroup"
-      ],
-      "outstandingDependencies": 7
-    },
-    {
       "name": "InfinitesimalWeight",
       "status": "draft",
       "modules": [
@@ -789,7 +759,7 @@
         "ComplexTangent",
         "PositiveSystem"
       ],
-      "outstandingDependencies": 8
+      "outstandingDependencies": 7
     },
     {
       "name": "RealComparison",
@@ -805,7 +775,7 @@
       "waitingFor": [
         "RealParameter"
       ],
-      "outstandingDependencies": 8
+      "outstandingDependencies": 7
     },
     {
       "name": "RealLevi",
@@ -822,7 +792,7 @@
         73180,
         "RealParameter"
       ],
-      "outstandingDependencies": 9
+      "outstandingDependencies": 8
     },
     {
       "name": "CartanTorus",
@@ -839,7 +809,7 @@
         "TorusCoordinates",
         "InfinitesimalWeight"
       ],
-      "outstandingDependencies": 10
+      "outstandingDependencies": 9
     },
     {
       "name": "InfinitesimalTransport",
@@ -863,7 +833,7 @@
         "TorusCoordinates",
         70280
       ],
-      "outstandingDependencies": 12
+      "outstandingDependencies": 11
     },
     {
       "name": "AbsoluteSatake",
@@ -880,7 +850,7 @@
         "GeometricTorus",
         "SatakeParameter"
       ],
-      "outstandingDependencies": 13
+      "outstandingDependencies": 12
     },
     {
       "name": "ParameterComparison",
@@ -904,7 +874,7 @@
         "FramedLabelledWeight",
         "DualCocharacter"
       ],
-      "outstandingDependencies": 13
+      "outstandingDependencies": 12
     },
     {
       "name": "LocalAtPrime",
@@ -926,7 +896,7 @@
       "waitingFor": [
         "ParameterComparison"
       ],
-      "outstandingDependencies": 14
+      "outstandingDependencies": 13
     },
     {
       "name": "LAlgebraic",
@@ -943,7 +913,7 @@
         "InfinitesimalWeight",
         "Factors"
       ],
-      "outstandingDependencies": 16
+      "outstandingDependencies": 15
     },
     {
       "name": "UnramifiedComparison",
@@ -962,7 +932,7 @@
         "AbsoluteSatake",
         "UnramifiedAtPoint"
       ],
-      "outstandingDependencies": 25
+      "outstandingDependencies": 24
     },
     {
       "name": "RelativeDiscreteSeries",
@@ -985,7 +955,7 @@
         74331,
         67937
       ],
-      "outstandingDependencies": 27
+      "outstandingDependencies": 25
     },
     {
       "name": "AbovePrime",
@@ -1004,7 +974,7 @@
         "LocalAtPrime",
         "InfinitesimalTransport"
       ],
-      "outstandingDependencies": 39
+      "outstandingDependencies": 37
     },
     {
       "name": "RealPacket",
@@ -1019,13 +989,12 @@
       ],
       "waitingFor": [
         "BasedLevi",
-        75340,
         "LAlgebraic",
         "RealComparison",
         "RealInduction",
         "RelativeDiscreteSeries"
       ],
-      "outstandingDependencies": 45
+      "outstandingDependencies": 42
     },
     {
       "name": "Association",
@@ -1044,10 +1013,18 @@
         "UnramifiedComparison",
         "LocalAtPrime"
       ],
-      "outstandingDependencies": 64
+      "outstandingDependencies": 61
     }
   ],
   "merged": [
+    {
+      "number": 75340,
+      "title": "quotients of smooth induction on compact-finite vectors",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/75340",
+      "head": "62a4d6151a43eb02a9b0c564df85fc60cdea0888",
+      "status": "merged",
+      "commit": "c81523cd3bd638046681884c77513c09ed97846f"
+    },
     {
       "number": 74988,
       "title": "compare de Rham conditions for intertwined matrix actions",
@@ -1231,6 +1208,14 @@
       "head": "a95acd9241f1d5e1c54baf48f4401046887da017",
       "status": "merged",
       "commit": "32b4cf19205be2b0415317151dfaafd9d39a7424"
+    },
+    {
+      "number": 70315,
+      "title": "independence of the infinitesimal character from the positive system",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/70315",
+      "head": "a1a922776651aabd4a447a1ed1924153d2d33f1a",
+      "status": "merged",
+      "commit": "34d7f995fbc7ba3eaf3c39dc0bcd9c7d76c4b652"
     },
     {
       "number": 70311,
@@ -1615,6 +1600,14 @@
       "head": "2455ab748ce7ad84c4b93d816bb69edb1920bf00",
       "status": "merged",
       "commit": "9cf6e8b1ca383aa8518976606406551796ac52c3"
+    },
+    {
+      "number": 67896,
+      "title": "transport scalar actions to points of a model after base change",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/67896",
+      "head": "9c0869c234af4393f89e31d382036c5539a759a9",
+      "status": "merged",
+      "commit": "4623f0249d4588d1df6285696a2cf87b7033a1f3"
     },
     {
       "number": 67874,

@@ -1,6 +1,6 @@
 Algebraic reciprocity for number fields · Buzzard–Gee Conjecture 3.2.1
 LanglandsConjectures.LAlgebraicReciprocity
-Snapshot 2026-12-30T21:12:21Z
+Snapshot 2026-12-30T23:31:17Z
 https://kbuzzard.github.io/TauCeti/
 
 All the code for the statement is written. We need reviewers for existing PRs.
@@ -14,18 +14,20 @@ For members of the Tau Ceti GitHub review team only
 These PRs are ready for review. Each passed hosted CI or the full checks locally.
 The following single-round dry run restricts work to listed PRs and to review.
 It does not post a review. Run with your own authorised reviewer account.
-tauceti work --github --no-forgejo --only review --pr 76331 --dry-run
+tauceti work --github --no-forgejo --only review --pr 67937,66963,68195 --dry-run
 For an actual review, inspect the choice, then remove only --dry-run. This can
 post a review. A worker may skip any PR, including one claimed by a peer.
 Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
 Do not replace them with --roadmap-only or run a general worker.
 
 PRs in scope at the snapshot time
-#76331  https://github.com/TauCetiProject/TauCeti/pull/76331  d63649b936dd80ea1b4e31d78f190f26f2cec00a  Lie models of the local group and its maximal compact subgroup at infinity
+#67937  https://github.com/TauCetiProject/TauCeti/pull/67937  7ab84cf2d45daa43ed0169e80e9b9d4faea5e739  differentiate the character lattice of a split torus
+#66963  https://github.com/TauCetiProject/TauCeti/pull/66963  fbb7b2499e576f63e594345bafd6e17564f57586  intertwiners and changes of reference for restricted tensor products
+#68195  https://github.com/TauCetiProject/TauCeti/pull/68195  ab9526b259a51248206f06c937cc36ce1f63bf97  real radical characters and the action of central signs
 
 Progress from Tau Ceti main
-301569e5a4701de7424ab19826b61b2d1971270b
-78 merged, 29 open, 36 draft changes.
+9a5cc9ccf8e5dc29d6fd1e212de824ac8db53632
+81 merged, 26 open, 36 draft changes.
 The arrays open, merged and drafts in status.json describe existing work.
 A draft is a planned submission. It is not an invitation to reimplement it.
 https://kbuzzard.github.io/TauCeti/status.json
