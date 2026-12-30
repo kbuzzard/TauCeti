@@ -1,6 +1,6 @@
 Algebraic reciprocity for number fields · Buzzard–Gee Conjecture 3.2.1
 LanglandsConjectures.LAlgebraicReciprocity
-Snapshot 2026-12-30T09:43:44Z
+Snapshot 2026-12-30T09:54:57Z
 https://kbuzzard.github.io/TauCeti/
 
 All the code for the statement is written. We need reviewers for existing PRs.
@@ -11,17 +11,20 @@ https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd
 https://arxiv.org/pdf/1009.0785#page=18
 
 For members of the Tau Ceti GitHub review team only
-These PRs are ready for review. Each passed hosted CI or the full checks locally.
+No PR is flagged as ready for review. These targets are still waiting for CI.
 The following single-round dry run restricts work to listed PRs and to review.
 It does not post a review. Run with your own authorised reviewer account.
-tauceti work --github --no-forgejo --only review --pr 73843 --dry-run
+tauceti work --github --no-forgejo --only review --pr 72374,70280,73180,75340 --dry-run
 For an actual review, inspect the choice, then remove only --dry-run. This can
 post a review. A worker may skip any PR, including one claimed by a peer.
 Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
 Do not replace them with --roadmap-only or run a general worker.
 
 PRs in scope at the snapshot time
-#73843  https://github.com/TauCetiProject/TauCeti/pull/73843  d749e79041240bd1d4fcf5383e304c7a92b2244a  the valuation cocharacter of an unramified torus
+#72374  https://github.com/TauCetiProject/TauCeti/pull/72374  b91ede95da9c6527ecb8b27bcf8e820c53e1c628  evaluate sums and products over the embeddings at an infinite place
+#70280  https://github.com/TauCetiProject/TauCeti/pull/70280  4c5038c9c7eedfdcbf5cbc0083d84c32217b12ac  transport characters of conjugate diagonalizable subgroups
+#73180  https://github.com/TauCetiProject/TauCeti/pull/73180  f461316c37875d877e471bc54bcaea025eda22a7  transport maximal tori subject to a condition on points
+#75340  https://github.com/TauCetiProject/TauCeti/pull/75340  00c253319012cf4d0c30f6102b991860e2500b20  quotients of smooth induction on compact-finite vectors
 
 Progress from Tau Ceti main
 454fb9bf9e66b47ee768e8cc4761c5f3cf6741db

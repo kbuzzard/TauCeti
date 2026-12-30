@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-30T09:43:44Z",
+  "generatedAt": "2026-12-30T09:54:57Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -29,13 +29,14 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [
-      73843
-    ],
+    "reviewCandidates": [],
     "workerScope": [
-      73843
+      72374,
+      70280,
+      73180,
+      75340
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 73843 --dry-run"
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 72374,70280,73180,75340 --dry-run"
   },
   "counts": {
     "merged": 72,
@@ -43,7 +44,7 @@
     "drafted": 43,
     "draftFiles": 55,
     "staging": 6,
-    "review": 1
+    "review": 0
   },
   "mostDependedOn": [
     {
@@ -64,15 +65,6 @@
     }
   ],
   "open": [
-    {
-      "number": 73843,
-      "title": "the valuation cocharacter of an unramified torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
-      "head": "d749e79041240bd1d4fcf5383e304c7a92b2244a",
-      "status": "review",
-      "dependentDrafts": 4,
-      "waitingFor": []
-    },
     {
       "number": 70250,
       "title": "specialize a conjugator to a rational point over an algebraically closed field",
@@ -280,6 +272,15 @@
       "head": "ce9468f0d833e80e50c65e9dbd5551e09c1e7dee",
       "status": "revision",
       "dependentDrafts": 5,
+      "waitingFor": []
+    },
+    {
+      "number": 73843,
+      "title": "the valuation cocharacter of an unramified torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
+      "head": "d749e79041240bd1d4fcf5383e304c7a92b2244a",
+      "status": "revision",
+      "dependentDrafts": 4,
       "waitingFor": []
     },
     {
