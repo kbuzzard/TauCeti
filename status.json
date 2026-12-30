@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-30T13:39:35Z",
+  "generatedAt": "2026-12-30T13:46:54Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -32,17 +32,17 @@
     "reviewCandidates": [],
     "workerScope": [
       67893,
+      76312,
       67937,
-      72374,
-      66963
+      72374
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 67893,67937,72374,66963 --dry-run"
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 67893,76312,67937,72374 --dry-run"
   },
   "counts": {
     "merged": 73,
-    "open": 28,
-    "drafted": 42,
-    "draftFiles": 54,
+    "open": 29,
+    "drafted": 41,
+    "draftFiles": 53,
     "staging": 7,
     "review": 0
   },
@@ -60,8 +60,8 @@
       "dependentDrafts": 16
     },
     {
-      "number": 67937,
-      "dependentDrafts": 9
+      "number": 76312,
+      "dependentDrafts": 11
     }
   ],
   "open": [
@@ -143,6 +143,15 @@
       "head": "74bd9359b399a05699709920154ab6be85dfb6a1",
       "status": "queued",
       "dependentDrafts": 16,
+      "waitingFor": []
+    },
+    {
+      "number": 76312,
+      "title": "realize the Weyl action on dual cocharacters by conjugation",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76312",
+      "head": "0550db6509ef8a455a7d792a9502ad9e390a4ba0",
+      "status": "queued",
+      "dependentDrafts": 11,
       "waitingFor": []
     },
     {
@@ -395,20 +404,6 @@
           "section": "2.2",
           "description": "Evaluate regular functions smoothly in either embedding at infinity",
           "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/NumberTheory/NumberField/Global/AdelicPoints/RegularFunction.lean"
-        }
-      ],
-      "waitingFor": [],
-      "outstandingDependencies": 0
-    },
-    {
-      "name": "WeylConjugacy",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "WeylConjugacy",
-          "section": "5.2",
-          "description": "Compare torus identifications by Weyl elements and conjugate dual cocharacters",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/Pinning/RootModel/WeylConjugacy.lean"
         }
       ],
       "waitingFor": [],
@@ -743,7 +738,7 @@
       "waitingFor": [
         "GeometricBorel",
         "LatticePoints",
-        "WeylConjugacy"
+        76312
       ],
       "outstandingDependencies": 6
     },
@@ -795,7 +790,7 @@
       ],
       "waitingFor": [
         "DualGroup",
-        "WeylConjugacy",
+        76312,
         70140
       ],
       "outstandingDependencies": 7
