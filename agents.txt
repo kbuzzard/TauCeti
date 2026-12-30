@@ -1,6 +1,6 @@
 Algebraic reciprocity for number fields · Buzzard–Gee Conjecture 3.2.1
 LanglandsConjectures.LAlgebraicReciprocity
-Snapshot 2026-12-30T15:56:20Z
+Snapshot 2026-12-30T16:10:57Z
 https://kbuzzard.github.io/TauCeti/
 
 All the code for the statement is written. We need reviewers for existing PRs.
@@ -14,7 +14,7 @@ For members of the Tau Ceti GitHub review team only
 No PR is flagged as ready for review. These targets are still waiting for CI.
 The following single-round dry run restricts work to listed PRs and to review.
 It does not post a review. Run with your own authorised reviewer account.
-tauceti work --github --no-forgejo --only review --pr 67893,76312,67937,72374 --dry-run
+tauceti work --github --no-forgejo --only review --pr 67893,76312,72374,76331 --dry-run
 For an actual review, inspect the choice, then remove only --dry-run. This can
 post a review. A worker may skip any PR, including one claimed by a peer.
 Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
@@ -23,12 +23,12 @@ Do not replace them with --roadmap-only or run a general worker.
 PRs in scope at the snapshot time
 #67893  https://github.com/TauCetiProject/TauCeti/pull/67893  74bd9359b399a05699709920154ab6be85dfb6a1  continuous sections of semidirect products up to conjugacy
 #76312  https://github.com/TauCetiProject/TauCeti/pull/76312  0550db6509ef8a455a7d792a9502ad9e390a4ba0  realize the Weyl action on dual cocharacters by conjugation
-#67937  https://github.com/TauCetiProject/TauCeti/pull/67937  8a518f63b60096e2f8e179f0d74c26c2a17d0d06  differentiate the character lattice of a split torus
 #72374  https://github.com/TauCetiProject/TauCeti/pull/72374  5c259a391b88ba1bb7f05f47abfcf08b88d1e953  evaluate sums and products over the embeddings at an infinite place
+#76331  https://github.com/TauCetiProject/TauCeti/pull/76331  d63649b936dd80ea1b4e31d78f190f26f2cec00a  Lie models of the local group and its maximal compact subgroup at infinity
 
 Progress from Tau Ceti main
-2e8097d2d16d530eb1a2fa9bb49bb23b7007f055
-73 merged, 31 open, 39 draft changes.
+addc90d241877d5c6b91cbe09b4d502bc85bd91c
+76 merged, 28 open, 39 draft changes.
 The arrays open, merged and drafts in status.json describe existing work.
 A draft is a planned submission. It is not an invitation to reimplement it.
 https://kbuzzard.github.io/TauCeti/status.json

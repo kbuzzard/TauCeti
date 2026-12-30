@@ -3,12 +3,12 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-30T15:56:20Z",
+  "generatedAt": "2026-12-30T16:10:57Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
   "goal": "State Conjecture 3.2.1 in Formal Conjectures with one import and every definition on Tau Ceti main.",
-  "main": "2e8097d2d16d530eb1a2fa9bb49bb23b7007f055",
+  "main": "addc90d241877d5c6b91cbe09b4d502bc85bd91c",
   "mainOnlyVerified": false,
   "review": {
     "branch": "bg321",
@@ -33,17 +33,17 @@
     "workerScope": [
       67893,
       76312,
-      67937,
-      72374
+      72374,
+      76331
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 67893,76312,67937,72374 --dry-run"
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 67893,76312,72374,76331 --dry-run"
   },
   "counts": {
-    "merged": 73,
-    "open": 31,
+    "merged": 76,
+    "open": 28,
     "drafted": 39,
     "draftFiles": 50,
-    "staging": 8,
+    "staging": 5,
     "review": 0
   },
   "mostDependedOn": [
@@ -89,33 +89,6 @@
       },
       "status": "staging",
       "dependentDrafts": 8,
-      "waitingFor": []
-    },
-    {
-      "number": 72601,
-      "title": "the space of automorphic forms and its right translations",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/72601",
-      "head": "28e464753b853312c38ddc206312b31971d258b9",
-      "status": "staging",
-      "dependentDrafts": 7,
-      "waitingFor": []
-    },
-    {
-      "number": 71742,
-      "title": "evaluate a faithful matrix test on a finite semidirect product",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/71742",
-      "head": "40aac0df3f0f8ebea5b26dbf19cf02723160ffd2",
-      "status": "staging",
-      "dependentDrafts": 6,
-      "waitingFor": []
-    },
-    {
-      "number": 72221,
-      "title": "identify points of a Hopf quotient with the topological subgroup",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/72221",
-      "head": "179cb3e5193fea03e05f5bcbcacbaf73c7f38ea4",
-      "status": "staging",
-      "dependentDrafts": 5,
       "waitingFor": []
     },
     {
@@ -165,15 +138,6 @@
       "head": "0550db6509ef8a455a7d792a9502ad9e390a4ba0",
       "status": "queued",
       "dependentDrafts": 11,
-      "waitingFor": []
-    },
-    {
-      "number": 67937,
-      "title": "differentiate the character lattice of a split torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/67937",
-      "head": "8a518f63b60096e2f8e179f0d74c26c2a17d0d06",
-      "status": "queued",
-      "dependentDrafts": 9,
       "waitingFor": []
     },
     {
@@ -276,6 +240,15 @@
       "waitingFor": []
     },
     {
+      "number": 73457,
+      "title": "transport labelled period spaces along a coefficient extension",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/73457",
+      "head": "f254dab5f6a480698f6664288924ef19cc949a91",
+      "status": "queued",
+      "dependentDrafts": 5,
+      "waitingFor": []
+    },
+    {
       "number": 73180,
       "title": "transport maximal tori subject to a condition on points",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/73180",
@@ -294,6 +267,15 @@
       "waitingFor": []
     },
     {
+      "number": 67937,
+      "title": "differentiate the character lattice of a split torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/67937",
+      "head": "8a518f63b60096e2f8e179f0d74c26c2a17d0d06",
+      "status": "conflict",
+      "dependentDrafts": 9,
+      "waitingFor": []
+    },
+    {
       "number": 72155,
       "title": "choose maximal tori at infinity and count both embedding labels",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/72155",
@@ -309,22 +291,13 @@
       "number": 69650,
       "title": "characterize actions factoring through a finite Galois level",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/69650",
-      "head": "7572e12ca2fd8997998ffeaab51911efbe80f781",
+      "head": "8f977cbf693c63b786e88ff07ca551bb13df9524",
       "localCI": {
-        "base": "454fb9bf9e66b47ee768e8cc4761c5f3cf6741db",
-        "head": "7572e12ca2fd8997998ffeaab51911efbe80f781"
+        "base": "2e8097d2d16d530eb1a2fa9bb49bb23b7007f055",
+        "head": "8f977cbf693c63b786e88ff07ca551bb13df9524"
       },
       "status": "revision",
       "dependentDrafts": 19,
-      "waitingFor": []
-    },
-    {
-      "number": 73457,
-      "title": "transport labelled period spaces along a coefficient extension",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/73457",
-      "head": "ce9468f0d833e80e50c65e9dbd5551e09c1e7dee",
-      "status": "revision",
-      "dependentDrafts": 5,
       "waitingFor": []
     },
     {
@@ -366,6 +339,26 @@
   ],
   "drafts": [
     {
+      "name": "Occurrence",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "Occurrence",
+          "section": "2.1",
+          "description": "Occurrence in the largest jointly stable space of automorphic forms",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Automorphic/Occurrence.lean"
+        },
+        {
+          "name": "Compatible",
+          "section": "2.1",
+          "description": "Differentiate the compact action on automorphic subquotients",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Automorphic/Compatible.lean"
+        }
+      ],
+      "waitingFor": [],
+      "outstandingDependencies": 0
+    },
+    {
       "name": "ProductLieGroup",
       "status": "draft",
       "modules": [
@@ -392,28 +385,6 @@
       ],
       "waitingFor": [],
       "outstandingDependencies": 0
-    },
-    {
-      "name": "Occurrence",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "Occurrence",
-          "section": "2.1",
-          "description": "Occurrence in the largest jointly stable space of automorphic forms",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Automorphic/Occurrence.lean"
-        },
-        {
-          "name": "Compatible",
-          "section": "2.1",
-          "description": "Differentiate the compact action on automorphic subquotients",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Automorphic/Compatible.lean"
-        }
-      ],
-      "waitingFor": [
-        72601
-      ],
-      "outstandingDependencies": 1
     },
     {
       "name": "PositiveSystem",
@@ -476,6 +447,22 @@
       "outstandingDependencies": 1
     },
     {
+      "name": "LinearLift",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "LinearLift",
+          "section": "5.1",
+          "description": "Detect lifts and their conjugacy classes by a faithful matrix representation",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/ConstantGroup/SemidirectProduct/Lift.lean"
+        }
+      ],
+      "waitingFor": [
+        67893
+      ],
+      "outstandingDependencies": 1
+    },
+    {
       "name": "RealInduction",
       "status": "draft",
       "modules": [
@@ -530,6 +517,22 @@
       "outstandingDependencies": 1
     },
     {
+      "name": "SatakeData",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "SatakeData",
+          "section": "3.1",
+          "description": "A Borel pair and a compatible hyperspecial subgroup",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Satake/Data.lean"
+        }
+      ],
+      "waitingFor": [
+        72412
+      ],
+      "outstandingDependencies": 1
+    },
+    {
       "name": "AbsoluteRootData",
       "status": "draft",
       "modules": [
@@ -543,40 +546,6 @@
       "waitingFor": [
         67896,
         69650
-      ],
-      "outstandingDependencies": 2
-    },
-    {
-      "name": "LinearLift",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "LinearLift",
-          "section": "5.1",
-          "description": "Detect lifts and their conjugacy classes by a faithful matrix representation",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/ConstantGroup/SemidirectProduct/Lift.lean"
-        }
-      ],
-      "waitingFor": [
-        71742,
-        67893
-      ],
-      "outstandingDependencies": 2
-    },
-    {
-      "name": "SatakeData",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "SatakeData",
-          "section": "3.1",
-          "description": "A Borel pair and a compatible hyperspecial subgroup",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Satake/Data.lean"
-        }
-      ],
-      "waitingFor": [
-        72221,
-        72412
       ],
       "outstandingDependencies": 2
     },
@@ -709,6 +678,24 @@
       "outstandingDependencies": 5
     },
     {
+      "name": "SatakeParameter",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "SatakeParameter",
+          "section": "3.1",
+          "description": "Normalized Satake parameters of a local representation",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Satake/Parameter.lean"
+        }
+      ],
+      "waitingFor": [
+        "SatakeData",
+        73843,
+        "AdjointDeterminant"
+      ],
+      "outstandingDependencies": 5
+    },
+    {
       "name": "GeometricTorus",
       "status": "draft",
       "modules": [
@@ -727,24 +714,6 @@
       "outstandingDependencies": 6
     },
     {
-      "name": "SatakeParameter",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "SatakeParameter",
-          "section": "3.1",
-          "description": "Normalized Satake parameters of a local representation",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Satake/Parameter.lean"
-        }
-      ],
-      "waitingFor": [
-        "SatakeData",
-        73843,
-        "AdjointDeterminant"
-      ],
-      "outstandingDependencies": 6
-    },
-    {
       "name": "ParameterTest",
       "status": "draft",
       "modules": [
@@ -759,7 +728,7 @@
         "LinearLift",
         "DualGroup"
       ],
-      "outstandingDependencies": 7
+      "outstandingDependencies": 6
     },
     {
       "name": "DualCocharacter",
@@ -827,7 +796,7 @@
         76331,
         "ProductLieGroup"
       ],
-      "outstandingDependencies": 8
+      "outstandingDependencies": 7
     },
     {
       "name": "InfinitesimalWeight",
@@ -936,7 +905,7 @@
         "GeometricTorus",
         "SatakeParameter"
       ],
-      "outstandingDependencies": 14
+      "outstandingDependencies": 13
     },
     {
       "name": "ParameterComparison",
@@ -961,7 +930,7 @@
         "DualCocharacter",
         74988
       ],
-      "outstandingDependencies": 15
+      "outstandingDependencies": 14
     },
     {
       "name": "LocalAtPrime",
@@ -983,7 +952,7 @@
       "waitingFor": [
         "ParameterComparison"
       ],
-      "outstandingDependencies": 16
+      "outstandingDependencies": 15
     },
     {
       "name": "LAlgebraic",
@@ -1000,7 +969,26 @@
         "InfinitesimalWeight",
         "Factors"
       ],
-      "outstandingDependencies": 17
+      "outstandingDependencies": 16
+    },
+    {
+      "name": "UnramifiedComparison",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "UnramifiedComparison",
+          "section": "3.2",
+          "description": "Match one Satake point with the full Weil group outside a finite set",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/UnramifiedComparison.lean"
+        }
+      ],
+      "waitingFor": [
+        "Factors",
+        "DualGroup",
+        "AbsoluteSatake",
+        "UnramifiedAtPoint"
+      ],
+      "outstandingDependencies": 26
     },
     {
       "name": "RelativeDiscreteSeries",
@@ -1026,25 +1014,6 @@
       "outstandingDependencies": 27
     },
     {
-      "name": "UnramifiedComparison",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "UnramifiedComparison",
-          "section": "3.2",
-          "description": "Match one Satake point with the full Weil group outside a finite set",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/UnramifiedComparison.lean"
-        }
-      ],
-      "waitingFor": [
-        "Factors",
-        "DualGroup",
-        "AbsoluteSatake",
-        "UnramifiedAtPoint"
-      ],
-      "outstandingDependencies": 28
-    },
-    {
       "name": "AbovePrime",
       "status": "draft",
       "modules": [
@@ -1061,7 +1030,7 @@
         "LocalAtPrime",
         "InfinitesimalTransport"
       ],
-      "outstandingDependencies": 42
+      "outstandingDependencies": 40
     },
     {
       "name": "RealPacket",
@@ -1082,7 +1051,7 @@
         "RealInduction",
         "RelativeDiscreteSeries"
       ],
-      "outstandingDependencies": 46
+      "outstandingDependencies": 45
     },
     {
       "name": "Association",
@@ -1101,7 +1070,7 @@
         "UnramifiedComparison",
         "LocalAtPrime"
       ],
-      "outstandingDependencies": 69
+      "outstandingDependencies": 66
     }
   ],
   "merged": [
@@ -1128,6 +1097,14 @@
       "head": "ea86bc2985e997122b0e97924e7f842b51dedcb2",
       "status": "merged",
       "commit": "60c3900ae1109c223d1bb2fb3f9dab0335b10954"
+    },
+    {
+      "number": 72601,
+      "title": "the space of automorphic forms and its right translations",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/72601",
+      "head": "28e464753b853312c38ddc206312b31971d258b9",
+      "status": "merged",
+      "commit": "3a86a00c70571eadf22a96c4f250beaca8553c22"
     },
     {
       "number": 72476,
@@ -1168,6 +1145,14 @@
       "head": "b01828cf6520faebc296c9be09b286667048b9e8",
       "status": "merged",
       "commit": "35f9d42ff2377bf78e7661d77ba7e64cd635ef14"
+    },
+    {
+      "number": 72221,
+      "title": "identify points of a Hopf quotient with the topological subgroup",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/72221",
+      "head": "179cb3e5193fea03e05f5bcbcacbaf73c7f38ea4",
+      "status": "merged",
+      "commit": "cc50503759894c44ee53c76caa9644202f49273c"
     },
     {
       "number": 72217,
@@ -1224,6 +1209,14 @@
       "head": "d607313a589bdc99cb2112e4c11237c6c68a1a5f",
       "status": "merged",
       "commit": "08cc1f3d7c14a05bd3e36ea9a6c8142c3ed49dfa"
+    },
+    {
+      "number": 71742,
+      "title": "evaluate a faithful matrix test on a finite semidirect product",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/71742",
+      "head": "40aac0df3f0f8ebea5b26dbf19cf02723160ffd2",
+      "status": "merged",
+      "commit": "c7950d4fff57f721b681d8763db8de4be5fea8f7"
     },
     {
       "number": 70628,
