@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-30T21:08:58Z",
+  "generatedAt": "2026-12-30T21:12:21Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -30,19 +30,19 @@
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
     "reviewCandidates": [
-      76161
+      76331
     ],
     "workerScope": [
-      76161
+      76331
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 76161 --dry-run"
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 76331 --dry-run"
   },
   "counts": {
     "merged": 78,
     "open": 29,
     "drafted": 36,
     "draftFiles": 46,
-    "staging": 3,
+    "staging": 4,
     "review": 1
   },
   "mostDependedOn": [
@@ -65,16 +65,16 @@
   ],
   "open": [
     {
-      "number": 76161,
-      "title": "combine a Harish-Chandra module with a commuting representation on a tensor factor",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76161",
-      "head": "5a77a422ad7bb55cdbad665e279b0144567f9a35",
+      "number": 76331,
+      "title": "Lie models of the local group and its maximal compact subgroup at infinity",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76331",
+      "head": "d63649b936dd80ea1b4e31d78f190f26f2cec00a",
       "localCI": {
         "base": "addc90d241877d5c6b91cbe09b4d502bc85bd91c",
-        "head": "5a77a422ad7bb55cdbad665e279b0144567f9a35"
+        "head": "d63649b936dd80ea1b4e31d78f190f26f2cec00a"
       },
       "status": "review",
-      "dependentDrafts": 7,
+      "dependentDrafts": 9,
       "waitingFor": []
     },
     {
@@ -104,6 +104,19 @@
       "waitingFor": []
     },
     {
+      "number": 76161,
+      "title": "combine a Harish-Chandra module with a commuting representation on a tensor factor",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76161",
+      "head": "5a77a422ad7bb55cdbad665e279b0144567f9a35",
+      "localCI": {
+        "base": "addc90d241877d5c6b91cbe09b4d502bc85bd91c",
+        "head": "5a77a422ad7bb55cdbad665e279b0144567f9a35"
+      },
+      "status": "staging",
+      "dependentDrafts": 7,
+      "waitingFor": []
+    },
+    {
       "number": 75340,
       "title": "quotients of smooth induction on compact-finite vectors",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/75340",
@@ -130,21 +143,6 @@
       "title": "evaluate sums and products over the embeddings at an infinite place",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/72374",
       "head": "5c259a391b88ba1bb7f05f47abfcf08b88d1e953",
-      "status": "queued",
-      "dependentDrafts": 9,
-      "waitingFor": []
-    },
-    {
-      "number": 76331,
-      "title": "Lie models of the local group and its maximal compact subgroup at infinity",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76331",
-      "head": "d63649b936dd80ea1b4e31d78f190f26f2cec00a",
-      "localRequest": {
-        "head": "d63649b936dd80ea1b4e31d78f190f26f2cec00a",
-        "base": "addc90d241877d5c6b91cbe09b4d502bc85bd91c",
-        "request": "https://github.com/TauCetiProject/TauCeti/pull/76331#issuecomment-8234190706",
-        "job": "https://github.com/TauCetiProject/TauCeti/actions/runs/52836878474/job/163560318177"
-      },
       "status": "queued",
       "dependentDrafts": 9,
       "waitingFor": []
@@ -365,6 +363,28 @@
   ],
   "drafts": [
     {
+      "name": "Irreducible",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "Irreducible",
+          "section": "2.1",
+          "description": "Irreducibility of the finite and infinite factors",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/GKModule/ExternalTensor/Irreducible.lean"
+        },
+        {
+          "name": "Admissible",
+          "section": "2.1",
+          "description": "Admissibility of the factors of a joint action",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/GKModule/ExternalTensor/Admissible.lean"
+        }
+      ],
+      "waitingFor": [
+        76161
+      ],
+      "outstandingDependencies": 1
+    },
+    {
       "name": "PositiveSystem",
       "status": "draft",
       "modules": [
@@ -399,28 +419,6 @@
       ],
       "waitingFor": [
         68924
-      ],
-      "outstandingDependencies": 1
-    },
-    {
-      "name": "Irreducible",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "Irreducible",
-          "section": "2.1",
-          "description": "Irreducibility of the finite and infinite factors",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/GKModule/ExternalTensor/Irreducible.lean"
-        },
-        {
-          "name": "Admissible",
-          "section": "2.1",
-          "description": "Admissibility of the factors of a joint action",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/GKModule/ExternalTensor/Admissible.lean"
-        }
-      ],
-      "waitingFor": [
-        76161
       ],
       "outstandingDependencies": 1
     },
@@ -726,23 +724,6 @@
       "outstandingDependencies": 7
     },
     {
-      "name": "RealParameter",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "RealParameter",
-          "section": "4.2",
-          "description": "Real Weil parameters with prescribed Galois projection",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/RealParameter.lean"
-        }
-      ],
-      "waitingFor": [
-        "RealRestrictionConjugation",
-        "DualGroup"
-      ],
-      "outstandingDependencies": 7
-    },
-    {
       "name": "Factors",
       "status": "draft",
       "modules": [
@@ -772,6 +753,23 @@
         "RestrictedIrreducible",
         76331,
         76562
+      ],
+      "outstandingDependencies": 7
+    },
+    {
+      "name": "RealParameter",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "RealParameter",
+          "section": "4.2",
+          "description": "Real Weil parameters with prescribed Galois projection",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/RealParameter.lean"
+        }
+      ],
+      "waitingFor": [
+        "RealRestrictionConjugation",
+        "DualGroup"
       ],
       "outstandingDependencies": 7
     },

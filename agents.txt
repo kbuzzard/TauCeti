@@ -1,6 +1,6 @@
 Algebraic reciprocity for number fields · Buzzard–Gee Conjecture 3.2.1
 LanglandsConjectures.LAlgebraicReciprocity
-Snapshot 2026-12-30T21:08:58Z
+Snapshot 2026-12-30T21:12:21Z
 https://kbuzzard.github.io/TauCeti/
 
 All the code for the statement is written. We need reviewers for existing PRs.
@@ -14,14 +14,14 @@ For members of the Tau Ceti GitHub review team only
 These PRs are ready for review. Each passed hosted CI or the full checks locally.
 The following single-round dry run restricts work to listed PRs and to review.
 It does not post a review. Run with your own authorised reviewer account.
-tauceti work --github --no-forgejo --only review --pr 76161 --dry-run
+tauceti work --github --no-forgejo --only review --pr 76331 --dry-run
 For an actual review, inspect the choice, then remove only --dry-run. This can
 post a review. A worker may skip any PR, including one claimed by a peer.
 Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
 Do not replace them with --roadmap-only or run a general worker.
 
 PRs in scope at the snapshot time
-#76161  https://github.com/TauCetiProject/TauCeti/pull/76161  5a77a422ad7bb55cdbad665e279b0144567f9a35  combine a Harish-Chandra module with a commuting representation on a tensor factor
+#76331  https://github.com/TauCetiProject/TauCeti/pull/76331  d63649b936dd80ea1b4e31d78f190f26f2cec00a  Lie models of the local group and its maximal compact subgroup at infinity
 
 Progress from Tau Ceti main
 301569e5a4701de7424ab19826b61b2d1971270b
