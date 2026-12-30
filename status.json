@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-30T15:20:26Z",
+  "generatedAt": "2026-12-30T15:33:34Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -249,6 +249,15 @@
       "waitingFor": []
     },
     {
+      "number": 72250,
+      "title": "Compare cyclotomic eigenspaces of the period action with Hodge–Tate vectors",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/72250",
+      "head": "c0b3f2bc83ec1a668d8c9ac3c00dcf28adb1a90d",
+      "status": "queued",
+      "dependentDrafts": 5,
+      "waitingFor": []
+    },
+    {
       "number": 72412,
       "title": "Hecke triples for the integral points of smooth models",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/72412",
@@ -264,6 +273,15 @@
       "head": "f461316c37875d877e471bc54bcaea025eda22a7",
       "status": "queued",
       "dependentDrafts": 4,
+      "waitingFor": []
+    },
+    {
+      "number": 68195,
+      "title": "real radical characters and the action of central signs",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/68195",
+      "head": "ab9526b259a51248206f06c937cc36ce1f63bf97",
+      "status": "queued",
+      "dependentDrafts": 3,
       "waitingFor": []
     },
     {
@@ -292,15 +310,6 @@
       "waitingFor": []
     },
     {
-      "number": 72250,
-      "title": "Compare cyclotomic eigenspaces of the period action with Hodge–Tate vectors",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/72250",
-      "head": "7b4655efc39bff97ecfb3f77e23e17e77f3070d6",
-      "status": "revision",
-      "dependentDrafts": 5,
-      "waitingFor": []
-    },
-    {
       "number": 73457,
       "title": "transport labelled period spaces along a coefficient extension",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/73457",
@@ -316,15 +325,6 @@
       "head": "d749e79041240bd1d4fcf5383e304c7a92b2244a",
       "status": "revision",
       "dependentDrafts": 4,
-      "waitingFor": []
-    },
-    {
-      "number": 68195,
-      "title": "real radical characters and the action of central signs",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/68195",
-      "head": "221d73095603875df382956215e2d3736e2b98c4",
-      "status": "revision",
-      "dependentDrafts": 3,
       "waitingFor": []
     },
     {
