@@ -1,6 +1,6 @@
 Algebraic reciprocity for number fields · Buzzard–Gee Conjecture 3.2.1
 LanglandsConjectures.LAlgebraicReciprocity
-Snapshot 2026-12-30T09:30:54Z
+Snapshot 2026-12-30T09:43:44Z
 https://kbuzzard.github.io/TauCeti/
 
 All the code for the statement is written. We need reviewers for existing PRs.
@@ -14,14 +14,14 @@ For members of the Tau Ceti GitHub review team only
 These PRs are ready for review. Each passed hosted CI or the full checks locally.
 The following single-round dry run restricts work to listed PRs and to review.
 It does not post a review. Run with your own authorised reviewer account.
-tauceti work --github --no-forgejo --only review --pr 74988 --dry-run
+tauceti work --github --no-forgejo --only review --pr 73843 --dry-run
 For an actual review, inspect the choice, then remove only --dry-run. This can
 post a review. A worker may skip any PR, including one claimed by a peer.
 Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
 Do not replace them with --roadmap-only or run a general worker.
 
 PRs in scope at the snapshot time
-#74988  https://github.com/TauCetiProject/TauCeti/pull/74988  dd42b4a8d1ab15df3254bdebc7bdf118b5cb7e9a  compare de Rham conditions for intertwined matrix actions
+#73843  https://github.com/TauCetiProject/TauCeti/pull/73843  d749e79041240bd1d4fcf5383e304c7a92b2244a  the valuation cocharacter of an unramified torus
 
 Progress from Tau Ceti main
 454fb9bf9e66b47ee768e8cc4761c5f3cf6741db
