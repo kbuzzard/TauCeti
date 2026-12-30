@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-30T23:31:17Z",
+  "generatedAt": "2026-12-30T23:42:53Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -29,17 +29,14 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [
-      67937,
-      66963,
-      68195
-    ],
+    "reviewCandidates": [],
     "workerScope": [
-      67937,
-      66963,
-      68195
+      72374,
+      76389,
+      69029,
+      70140
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 67937,66963,68195 --dry-run"
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 72374,76389,69029,70140 --dry-run"
   },
   "counts": {
     "merged": 81,
@@ -47,7 +44,7 @@
     "drafted": 36,
     "draftFiles": 46,
     "staging": 1,
-    "review": 3
+    "review": 0
   },
   "mostDependedOn": [
     {
@@ -68,45 +65,6 @@
     }
   ],
   "open": [
-    {
-      "number": 67937,
-      "title": "differentiate the character lattice of a split torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/67937",
-      "head": "7ab84cf2d45daa43ed0169e80e9b9d4faea5e739",
-      "localCI": {
-        "base": "301569e5a4701de7424ab19826b61b2d1971270b",
-        "head": "7ab84cf2d45daa43ed0169e80e9b9d4faea5e739"
-      },
-      "status": "review",
-      "dependentDrafts": 9,
-      "waitingFor": []
-    },
-    {
-      "number": 66963,
-      "title": "intertwiners and changes of reference for restricted tensor products",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/66963",
-      "head": "fbb7b2499e576f63e594345bafd6e17564f57586",
-      "localCI": {
-        "base": "301569e5a4701de7424ab19826b61b2d1971270b",
-        "head": "fbb7b2499e576f63e594345bafd6e17564f57586"
-      },
-      "status": "review",
-      "dependentDrafts": 7,
-      "waitingFor": []
-    },
-    {
-      "number": 68195,
-      "title": "real radical characters and the action of central signs",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/68195",
-      "head": "ab9526b259a51248206f06c937cc36ce1f63bf97",
-      "localCI": {
-        "base": "addc90d241877d5c6b91cbe09b4d502bc85bd91c",
-        "head": "ab9526b259a51248206f06c937cc36ce1f63bf97"
-      },
-      "status": "review",
-      "dependentDrafts": 3,
-      "waitingFor": []
-    },
     {
       "number": 76161,
       "title": "combine a Harish-Chandra module with a commuting representation on a tensor factor",
@@ -303,6 +261,19 @@
       "waitingFor": []
     },
     {
+      "number": 67937,
+      "title": "differentiate the character lattice of a split torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/67937",
+      "head": "7ab84cf2d45daa43ed0169e80e9b9d4faea5e739",
+      "localCI": {
+        "base": "301569e5a4701de7424ab19826b61b2d1971270b",
+        "head": "7ab84cf2d45daa43ed0169e80e9b9d4faea5e739"
+      },
+      "status": "revision",
+      "dependentDrafts": 9,
+      "waitingFor": []
+    },
+    {
       "number": 76331,
       "title": "Lie models of the local group and its maximal compact subgroup at infinity",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76331",
@@ -313,6 +284,19 @@
       },
       "status": "revision",
       "dependentDrafts": 9,
+      "waitingFor": []
+    },
+    {
+      "number": 66963,
+      "title": "intertwiners and changes of reference for restricted tensor products",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/66963",
+      "head": "fbb7b2499e576f63e594345bafd6e17564f57586",
+      "localCI": {
+        "base": "301569e5a4701de7424ab19826b61b2d1971270b",
+        "head": "fbb7b2499e576f63e594345bafd6e17564f57586"
+      },
+      "status": "revision",
+      "dependentDrafts": 7,
       "waitingFor": []
     },
     {
@@ -331,6 +315,19 @@
       "head": "f461316c37875d877e471bc54bcaea025eda22a7",
       "status": "revision",
       "dependentDrafts": 4,
+      "waitingFor": []
+    },
+    {
+      "number": 68195,
+      "title": "real radical characters and the action of central signs",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/68195",
+      "head": "ab9526b259a51248206f06c937cc36ce1f63bf97",
+      "localCI": {
+        "base": "addc90d241877d5c6b91cbe09b4d502bc85bd91c",
+        "head": "ab9526b259a51248206f06c937cc36ce1f63bf97"
+      },
+      "status": "revision",
+      "dependentDrafts": 3,
       "waitingFor": []
     }
   ],
