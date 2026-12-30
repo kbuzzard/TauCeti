@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-30T16:56:39Z",
+  "generatedAt": "2026-12-30T17:09:16Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -29,21 +29,22 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [
-      76161
-    ],
+    "reviewCandidates": [],
     "workerScope": [
-      76161
+      67893,
+      76312,
+      67937,
+      72374
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 76161 --dry-run"
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 67893,76312,67937,72374 --dry-run"
   },
   "counts": {
     "merged": 76,
-    "open": 28,
-    "drafted": 39,
-    "draftFiles": 50,
+    "open": 29,
+    "drafted": 38,
+    "draftFiles": 48,
     "staging": 5,
-    "review": 1
+    "review": 0
   },
   "mostDependedOn": [
     {
@@ -64,19 +65,6 @@
     }
   ],
   "open": [
-    {
-      "number": 76161,
-      "title": "combine a Harish-Chandra module with a commuting representation on a tensor factor",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76161",
-      "head": "114df4e16fa6592368d75ea1c6c63e57fd567702",
-      "localCI": {
-        "base": "2e8097d2d16d530eb1a2fa9bb49bb23b7007f055",
-        "head": "114df4e16fa6592368d75ea1c6c63e57fd567702"
-      },
-      "status": "review",
-      "dependentDrafts": 7,
-      "waitingFor": []
-    },
     {
       "number": 67896,
       "title": "transport scalar actions to points of a model after base change",
@@ -216,6 +204,15 @@
       "waitingFor": []
     },
     {
+      "number": 76436,
+      "title": "characterize occurrence and compatibility of automorphic representations",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76436",
+      "head": "062d5b88bb233304ad5644b050c4f93cc32b1da2",
+      "status": "queued",
+      "dependentDrafts": 6,
+      "waitingFor": []
+    },
+    {
       "number": 68924,
       "title": "construct the algebraic determinant character of a finite free comodule",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/68924",
@@ -304,6 +301,19 @@
       "waitingFor": []
     },
     {
+      "number": 76161,
+      "title": "combine a Harish-Chandra module with a commuting representation on a tensor factor",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76161",
+      "head": "114df4e16fa6592368d75ea1c6c63e57fd567702",
+      "localCI": {
+        "base": "2e8097d2d16d530eb1a2fa9bb49bb23b7007f055",
+        "head": "114df4e16fa6592368d75ea1c6c63e57fd567702"
+      },
+      "status": "revision",
+      "dependentDrafts": 7,
+      "waitingFor": []
+    },
+    {
       "number": 73843,
       "title": "the valuation cocharacter of an unramified torus",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
@@ -341,26 +351,6 @@
     }
   ],
   "drafts": [
-    {
-      "name": "Occurrence",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "Occurrence",
-          "section": "2.1",
-          "description": "Occurrence in the largest jointly stable space of automorphic forms",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Automorphic/Occurrence.lean"
-        },
-        {
-          "name": "Compatible",
-          "section": "2.1",
-          "description": "Differentiate the compact action on automorphic subquotients",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Automorphic/Compatible.lean"
-        }
-      ],
-      "waitingFor": [],
-      "outstandingDependencies": 0
-    },
     {
       "name": "ProductLieGroup",
       "status": "draft",
@@ -792,7 +782,7 @@
         }
       ],
       "waitingFor": [
-        "Occurrence",
+        76436,
         "Irreducible",
         66963,
         "RestrictedIrreducible",
