@@ -3,12 +3,12 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-30T12:15:25Z",
+  "generatedAt": "2026-12-30T12:28:13Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
   "goal": "State Conjecture 3.2.1 in Formal Conjectures with one import and every definition on Tau Ceti main.",
-  "main": "454fb9bf9e66b47ee768e8cc4761c5f3cf6741db",
+  "main": "2e8097d2d16d530eb1a2fa9bb49bb23b7007f055",
   "mainOnlyVerified": false,
   "review": {
     "branch": "bg321",
@@ -39,11 +39,11 @@
     "dryRun": "tauceti work --github --no-forgejo --only review --pr 67893,67937,66963,76161 --dry-run"
   },
   "counts": {
-    "merged": 72,
-    "open": 29,
+    "merged": 73,
+    "open": 28,
     "drafted": 42,
     "draftFiles": 54,
-    "staging": 6,
+    "staging": 5,
     "review": 0
   },
   "mostDependedOn": [
@@ -60,20 +60,11 @@
       "dependentDrafts": 16
     },
     {
-      "number": 70250,
-      "dependentDrafts": 12
+      "number": 67937,
+      "dependentDrafts": 9
     }
   ],
   "open": [
-    {
-      "number": 70250,
-      "title": "specialize a conjugator to a rational point over an algebraically closed field",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/70250",
-      "head": "cb8fc46263d8ebb791c5490ea316300e5d5dadc5",
-      "status": "staging",
-      "dependentDrafts": 12,
-      "waitingFor": []
-    },
     {
       "number": 72601,
       "title": "the space of automorphic forms and its right translations",
@@ -174,19 +165,6 @@
       "waitingFor": []
     },
     {
-      "number": 69650,
-      "title": "characterize actions factoring through a finite Galois level",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/69650",
-      "head": "7572e12ca2fd8997998ffeaab51911efbe80f781",
-      "localCI": {
-        "base": "454fb9bf9e66b47ee768e8cc4761c5f3cf6741db",
-        "head": "7572e12ca2fd8997998ffeaab51911efbe80f781"
-      },
-      "status": "pending",
-      "dependentDrafts": 19,
-      "waitingFor": []
-    },
-    {
       "number": 72412,
       "title": "Hecke triples for the integral points of smooth models",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/72412",
@@ -215,6 +193,19 @@
       "localCI": {
         "base": "77364cc14b4dadae4ce0b9c46015a354b04f7233",
         "head": "7c077e6acfe26eb070395df6b03938309a6c5e95"
+      },
+      "status": "revision",
+      "dependentDrafts": 19,
+      "waitingFor": []
+    },
+    {
+      "number": 69650,
+      "title": "characterize actions factoring through a finite Galois level",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/69650",
+      "head": "7572e12ca2fd8997998ffeaab51911efbe80f781",
+      "localCI": {
+        "base": "454fb9bf9e66b47ee768e8cc4761c5f3cf6741db",
+        "head": "7572e12ca2fd8997998ffeaab51911efbe80f781"
       },
       "status": "revision",
       "dependentDrafts": 19,
@@ -410,6 +401,20 @@
       "outstandingDependencies": 0
     },
     {
+      "name": "WeylConjugacy",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "WeylConjugacy",
+          "section": "5.2",
+          "description": "Compare torus identifications by Weyl elements and conjugate dual cocharacters",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/Pinning/RootModel/WeylConjugacy.lean"
+        }
+      ],
+      "waitingFor": [],
+      "outstandingDependencies": 0
+    },
+    {
       "name": "Occurrence",
       "status": "draft",
       "modules": [
@@ -428,22 +433,6 @@
       ],
       "waitingFor": [
         72601
-      ],
-      "outstandingDependencies": 1
-    },
-    {
-      "name": "WeylConjugacy",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "WeylConjugacy",
-          "section": "5.2",
-          "description": "Compare torus identifications by Weyl elements and conjugate dual cocharacters",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/Pinning/RootModel/WeylConjugacy.lean"
-        }
-      ],
-      "waitingFor": [
-        70250
       ],
       "outstandingDependencies": 1
     },
@@ -774,7 +763,7 @@
         "LatticePoints",
         "WeylConjugacy"
       ],
-      "outstandingDependencies": 7
+      "outstandingDependencies": 6
     },
     {
       "name": "ParameterTest",
@@ -789,23 +778,6 @@
       ],
       "waitingFor": [
         "LinearLift",
-        "DualGroup"
-      ],
-      "outstandingDependencies": 7
-    },
-    {
-      "name": "RealParameter",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "RealParameter",
-          "section": "4.2",
-          "description": "Real Weil parameters with prescribed Galois projection",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/RealParameter.lean"
-        }
-      ],
-      "waitingFor": [
-        "RealRestrictionConjugation",
         "DualGroup"
       ],
       "outstandingDependencies": 7
@@ -826,7 +798,24 @@
         "WeylConjugacy",
         70140
       ],
-      "outstandingDependencies": 8
+      "outstandingDependencies": 7
+    },
+    {
+      "name": "RealParameter",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "RealParameter",
+          "section": "4.2",
+          "description": "Real Weil parameters with prescribed Galois projection",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/RealParameter.lean"
+        }
+      ],
+      "waitingFor": [
+        "RealRestrictionConjugation",
+        "DualGroup"
+      ],
+      "outstandingDependencies": 7
     },
     {
       "name": "Factors",
@@ -951,7 +940,7 @@
         "TorusCoordinates",
         70280
       ],
-      "outstandingDependencies": 13
+      "outstandingDependencies": 12
     },
     {
       "name": "AbsoluteSatake",
@@ -968,7 +957,7 @@
         "GeometricTorus",
         "SatakeParameter"
       ],
-      "outstandingDependencies": 15
+      "outstandingDependencies": 14
     },
     {
       "name": "ParameterComparison",
@@ -993,7 +982,7 @@
         "DualCocharacter",
         74988
       ],
-      "outstandingDependencies": 16
+      "outstandingDependencies": 15
     },
     {
       "name": "LocalAtPrime",
@@ -1015,7 +1004,7 @@
       "waitingFor": [
         "ParameterComparison"
       ],
-      "outstandingDependencies": 17
+      "outstandingDependencies": 16
     },
     {
       "name": "LAlgebraic",
@@ -1055,7 +1044,7 @@
         74331,
         67937
       ],
-      "outstandingDependencies": 28
+      "outstandingDependencies": 27
     },
     {
       "name": "UnramifiedComparison",
@@ -1074,7 +1063,7 @@
         "AbsoluteSatake",
         "UnramifiedAtPoint"
       ],
-      "outstandingDependencies": 29
+      "outstandingDependencies": 28
     },
     {
       "name": "AbovePrime",
@@ -1093,7 +1082,7 @@
         "LocalAtPrime",
         "InfinitesimalTransport"
       ],
-      "outstandingDependencies": 43
+      "outstandingDependencies": 42
     },
     {
       "name": "RealPacket",
@@ -1114,7 +1103,7 @@
         "RealInduction",
         "RelativeDiscreteSeries"
       ],
-      "outstandingDependencies": 47
+      "outstandingDependencies": 46
     },
     {
       "name": "Association",
@@ -1133,7 +1122,7 @@
         "UnramifiedComparison",
         "LocalAtPrime"
       ],
-      "outstandingDependencies": 70
+      "outstandingDependencies": 69
     }
   ],
   "merged": [
@@ -1296,6 +1285,14 @@
       "head": "0e9f329ed981fc66b236a77963dce838021a1b32",
       "status": "merged",
       "commit": "24630913af0817457d7f362cb569705bd0a2fa93"
+    },
+    {
+      "number": 70250,
+      "title": "specialize a conjugator to a rational point over an algebraically closed field",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/70250",
+      "head": "cb8fc46263d8ebb791c5490ea316300e5d5dadc5",
+      "status": "merged",
+      "commit": "0b68176af7563b6aeed11f82d1f675a9a20d59c5"
     },
     {
       "number": 70146,
