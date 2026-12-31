@@ -1,6 +1,6 @@
 Algebraic reciprocity for number fields · Buzzard–Gee Conjecture 3.2.1
 LanglandsConjectures.LAlgebraicReciprocity
-Snapshot 2026-12-31T19:15:47Z
+Snapshot 2026-12-31T20:00:22Z
 https://kbuzzard.github.io/TauCeti/
 
 All the code for the statement is written. We need reviewers for existing PRs.
@@ -14,17 +14,17 @@ For members of the Tau Ceti GitHub review team only
 No PR is flagged as ready for review. These targets are still waiting for CI.
 The following single-round dry run restricts work to listed PRs and to review.
 It does not post a review. Run with your own authorised reviewer account.
-tauceti work --github --no-forgejo --only review --pr 69029,70140,76451,76562 --dry-run
+tauceti work --github --no-forgejo --only review --pr 73843,69029,70140,76451 --dry-run
 For an actual review, inspect the choice, then remove only --dry-run. This can
 post a review. A worker may skip any PR, including one claimed by a peer.
 Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
 Do not replace them with --roadmap-only or run a general worker.
 
 PRs in scope at the snapshot time
+#73843  https://github.com/TauCetiProject/TauCeti/pull/73843  0d03506de6f8abfcf08b112ed1c219e6c6269694  the valuation cocharacter of an unramified torus
 #69029  https://github.com/TauCetiProject/TauCeti/pull/69029  0df42e6cc3bd1b1011a7e6a7eff7607fadb99bf8  Zariski density of the real points of the Deligne torus
 #70140  https://github.com/TauCetiProject/TauCeti/pull/70140  ef76f6d8d26b711b5f78e239f815b93b30049f3d  extend cocharacter conjugacy classes along a scalar algebra
 #76451  https://github.com/TauCetiProject/TauCeti/pull/76451  178435f6f313cd82620283b7762172b104470ed7  evaluate regular functions on differentiable families at an infinite place
-#76562  https://github.com/TauCetiProject/TauCeti/pull/76562  cfc7ada854caef1b4f5f5cff3b46002f1247da4e  identify the pair of a finite product of real Lie groups
 
 Progress from Tau Ceti main
 20ae8a5501ee5723520886dcce0052971b6901a7

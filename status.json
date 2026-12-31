@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-31T19:15:47Z",
+  "generatedAt": "2026-12-31T20:00:22Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -31,12 +31,12 @@
     "workerForReviewTeamOnly": true,
     "reviewCandidates": [],
     "workerScope": [
+      73843,
       69029,
       70140,
-      76451,
-      76562
+      76451
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 69029,70140,76451,76562 --dry-run"
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 73843,69029,70140,76451 --dry-run"
   },
   "counts": {
     "merged": 83,
@@ -93,6 +93,15 @@
       "waitingFor": []
     },
     {
+      "number": 73843,
+      "title": "the valuation cocharacter of an unramified torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
+      "head": "0d03506de6f8abfcf08b112ed1c219e6c6269694",
+      "status": "building",
+      "dependentDrafts": 4,
+      "waitingFor": []
+    },
+    {
       "number": 69029,
       "title": "Zariski density of the real points of the Deligne torus",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/69029",
@@ -135,7 +144,12 @@
       "head": "3db142d8837f01990437fb58168a0b12b6fd0da8",
       "status": "queued",
       "dependentDrafts": 6,
-      "waitingFor": []
+      "waitingFor": [],
+      "localCheck": {
+        "revision": "published",
+        "stagesPassed": 2,
+        "stagesTotal": 9
+      }
     },
     {
       "number": 70280,
@@ -162,15 +176,6 @@
       "head": "b428faf60adcb4c56752e2f1b119ce7475bb3e6a",
       "status": "queued",
       "dependentDrafts": 5,
-      "waitingFor": []
-    },
-    {
-      "number": 73843,
-      "title": "the valuation cocharacter of an unramified torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
-      "head": "0d03506de6f8abfcf08b112ed1c219e6c6269694",
-      "status": "queued",
-      "dependentDrafts": 4,
       "waitingFor": []
     },
     {
@@ -216,6 +221,24 @@
       "head": "380d86da37d6119f8d53bbac65e126cec714a7da",
       "status": "queued",
       "dependentDrafts": 0,
+      "waitingFor": []
+    },
+    {
+      "number": 76331,
+      "title": "Lie models of the local group and its maximal compact subgroup at infinity",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76331",
+      "head": "a59c5c53bccf1e0e506797540df554f790a56979",
+      "selfTested": {
+        "head": "a59c5c53bccf1e0e506797540df554f790a56979",
+        "base": "571c0ae0966a4886be692407840c9d911769ec27",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76331#issuecomment-8234190706"
+      },
+      "localCI": {
+        "base": "571c0ae0966a4886be692407840c9d911769ec27",
+        "head": "a59c5c53bccf1e0e506797540df554f790a56979"
+      },
+      "status": "pending",
+      "dependentDrafts": 9,
       "waitingFor": []
     },
     {
@@ -338,29 +361,6 @@
       "status": "revision",
       "dependentDrafts": 9,
       "waitingFor": []
-    },
-    {
-      "number": 76331,
-      "title": "Lie models of the local group and its maximal compact subgroup at infinity",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76331",
-      "head": "d63649b936dd80ea1b4e31d78f190f26f2cec00a",
-      "selfTested": {
-        "head": "d63649b936dd80ea1b4e31d78f190f26f2cec00a",
-        "base": "addc90d241877d5c6b91cbe09b4d502bc85bd91c",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76331#issuecomment-8234190706"
-      },
-      "localCI": {
-        "base": "addc90d241877d5c6b91cbe09b4d502bc85bd91c",
-        "head": "d63649b936dd80ea1b4e31d78f190f26f2cec00a"
-      },
-      "status": "revision",
-      "dependentDrafts": 9,
-      "waitingFor": [],
-      "localCheck": {
-        "revision": "proposed",
-        "stagesPassed": 3,
-        "stagesTotal": 9
-      }
     },
     {
       "number": 76389,
