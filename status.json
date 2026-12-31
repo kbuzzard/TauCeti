@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-31T05:40:05Z",
+  "generatedAt": "2026-12-31T06:01:16Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -215,6 +215,33 @@
       "waitingFor": []
     },
     {
+      "number": 67893,
+      "title": "continuous sections of semidirect products up to conjugacy",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/67893",
+      "head": "57b895c3836d725b2bfa87ede47e0196fa61d0fb",
+      "selfTested": {
+        "head": "57b895c3836d725b2bfa87ede47e0196fa61d0fb",
+        "base": "571c0ae0966a4886be692407840c9d911769ec27",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/67893#issuecomment-8230999976"
+      },
+      "localCI": {
+        "base": "571c0ae0966a4886be692407840c9d911769ec27",
+        "head": "57b895c3836d725b2bfa87ede47e0196fa61d0fb"
+      },
+      "status": "pending",
+      "dependentDrafts": 16,
+      "waitingFor": []
+    },
+    {
+      "number": 73180,
+      "title": "transport maximal tori subject to a condition on points",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/73180",
+      "head": "4b8a32faef03de2cfa826722321e540d43f25cf4",
+      "status": "pending",
+      "dependentDrafts": 4,
+      "waitingFor": []
+    },
+    {
       "number": 72155,
       "title": "choose maximal tori at infinity and count both embedding labels",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/72155",
@@ -225,29 +252,6 @@
         72374,
         67937
       ]
-    },
-    {
-      "number": 67893,
-      "title": "continuous sections of semidirect products up to conjugacy",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/67893",
-      "head": "811f2ae2e661f74843b77e32e2b6cb8ca29ec133",
-      "selfTested": {
-        "head": "811f2ae2e661f74843b77e32e2b6cb8ca29ec133",
-        "base": "9a5cc9ccf8e5dc29d6fd1e212de824ac8db53632",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/67893#issuecomment-8230999976"
-      },
-      "localCI": {
-        "base": "9a5cc9ccf8e5dc29d6fd1e212de824ac8db53632",
-        "head": "811f2ae2e661f74843b77e32e2b6cb8ca29ec133"
-      },
-      "status": "revision",
-      "dependentDrafts": 16,
-      "waitingFor": [],
-      "localCheck": {
-        "revision": "proposed",
-        "stagesPassed": 4,
-        "stagesTotal": 9
-      }
     },
     {
       "number": 69650,
@@ -301,7 +305,12 @@
       },
       "status": "revision",
       "dependentDrafts": 9,
-      "waitingFor": []
+      "waitingFor": [],
+      "localCheck": {
+        "revision": "proposed",
+        "stagesPassed": 2,
+        "stagesTotal": 9
+      }
     },
     {
       "number": 72374,
@@ -376,7 +385,7 @@
       "waitingFor": [],
       "localCheck": {
         "revision": "proposed",
-        "stagesPassed": 3,
+        "stagesPassed": 4,
         "stagesTotal": 9
       }
     },
@@ -405,15 +414,6 @@
       "head": "4c5038c9c7eedfdcbf5cbc0083d84c32217b12ac",
       "status": "revision",
       "dependentDrafts": 5,
-      "waitingFor": []
-    },
-    {
-      "number": 73180,
-      "title": "transport maximal tori subject to a condition on points",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/73180",
-      "head": "f461316c37875d877e471bc54bcaea025eda22a7",
-      "status": "revision",
-      "dependentDrafts": 4,
       "waitingFor": []
     },
     {
