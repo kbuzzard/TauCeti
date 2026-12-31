@@ -3,7 +3,7 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-31T20:15:27Z",
+  "generatedAt": "2026-12-31T20:50:04Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -29,13 +29,14 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [
-      73843
-    ],
+    "reviewCandidates": [],
     "workerScope": [
-      73843
+      69029,
+      70140,
+      76451,
+      76562
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 73843 --dry-run",
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 69029,70140,76451,76562 --dry-run",
     "scope": "reciprocity"
   },
   "counts": {
@@ -44,7 +45,7 @@
     "drafted": 31,
     "draftFiles": 39,
     "staging": 2,
-    "review": 1
+    "review": 0
   },
   "mostDependedOn": [
     {
@@ -65,15 +66,6 @@
     }
   ],
   "open": [
-    {
-      "number": 73843,
-      "title": "the valuation cocharacter of an unramified torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
-      "head": "0d03506de6f8abfcf08b112ed1c219e6c6269694",
-      "status": "review",
-      "dependentDrafts": 4,
-      "waitingFor": []
-    },
     {
       "number": 76678,
       "title": "transport an infinitesimal weight between positive systems",
@@ -419,6 +411,15 @@
       },
       "status": "revision",
       "dependentDrafts": 6,
+      "waitingFor": []
+    },
+    {
+      "number": 73843,
+      "title": "the valuation cocharacter of an unramified torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
+      "head": "0d03506de6f8abfcf08b112ed1c219e6c6269694",
+      "status": "revision",
+      "dependentDrafts": 4,
       "waitingFor": []
     },
     {
@@ -1779,7 +1780,10 @@
         "kind": "review",
         "policy": "All the code is written. We need reviewers of existing Tau Ceti PRs. Do not start new implementations.",
         "workerScope": [
-          73843
+          69029,
+          70140,
+          76451,
+          76562
         ],
         "guide": "https://kbuzzard.github.io/TauCeti/#worker"
       },
