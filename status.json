@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-31T17:47:46Z",
+  "generatedAt": "2026-12-31T18:26:03Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -31,12 +31,12 @@
     "workerForReviewTeamOnly": true,
     "reviewCandidates": [],
     "workerScope": [
+      69029,
       70140,
       76451,
-      76888,
-      70280
+      76888
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 70140,76451,76888,70280 --dry-run"
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 69029,70140,76451,76888 --dry-run"
   },
   "counts": {
     "merged": 83,
@@ -93,6 +93,15 @@
       "waitingFor": []
     },
     {
+      "number": 69029,
+      "title": "Zariski density of the real points of the Deligne torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/69029",
+      "head": "0df42e6cc3bd1b1011a7e6a7eff7607fadb99bf8",
+      "status": "queued",
+      "dependentDrafts": 7,
+      "waitingFor": []
+    },
+    {
       "number": 70140,
       "title": "extend cocharacter conjugacy classes along a scalar algebra",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/70140",
@@ -124,6 +133,15 @@
       "title": "transport characters of conjugate diagonalizable subgroups",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/70280",
       "head": "62fcb211c626adee9020da9453e7de286fccad4b",
+      "status": "queued",
+      "dependentDrafts": 5,
+      "waitingFor": []
+    },
+    {
+      "number": 72250,
+      "title": "Compare cyclotomic eigenspaces of the period action with Hodge–Tate vectors",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/72250",
+      "head": "e6fee36cb9eb53ae945446e7e975697064024fb6",
       "status": "queued",
       "dependentDrafts": 5,
       "waitingFor": []
@@ -162,6 +180,24 @@
       "head": "65b9eb323be3ca931b94d1df34e0ede4f9138eda",
       "status": "queued",
       "dependentDrafts": 3,
+      "waitingFor": []
+    },
+    {
+      "number": 76705,
+      "title": "Realize the absolute based root datum and its Galois action",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76705",
+      "head": "123d0a35536e3deb82feef867ee8a31572abdabb",
+      "selfTested": {
+        "head": "123d0a35536e3deb82feef867ee8a31572abdabb",
+        "base": "38ecd6e11b535a4ee1ec5b05e4ee2c1908dacd99",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76705#issuecomment-8247329230"
+      },
+      "localCI": {
+        "base": "38ecd6e11b535a4ee1ec5b05e4ee2c1908dacd99",
+        "head": "123d0a35536e3deb82feef867ee8a31572abdabb"
+      },
+      "status": "pending",
+      "dependentDrafts": 18,
       "waitingFor": []
     },
     {
@@ -212,29 +248,6 @@
         72374,
         67937
       ]
-    },
-    {
-      "number": 76705,
-      "title": "Realize the absolute based root datum and its Galois action",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76705",
-      "head": "160f61e4180985e71348f77a15011541a1c1291f",
-      "selfTested": {
-        "head": "160f61e4180985e71348f77a15011541a1c1291f",
-        "base": "9a5cc9ccf8e5dc29d6fd1e212de824ac8db53632",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76705#issuecomment-8247329230"
-      },
-      "localCI": {
-        "base": "9a5cc9ccf8e5dc29d6fd1e212de824ac8db53632",
-        "head": "160f61e4180985e71348f77a15011541a1c1291f"
-      },
-      "status": "revision",
-      "dependentDrafts": 18,
-      "waitingFor": [],
-      "localCheck": {
-        "revision": "proposed",
-        "stagesPassed": 3,
-        "stagesTotal": 9
-      }
     },
     {
       "number": 67893,
@@ -306,7 +319,12 @@
       },
       "status": "revision",
       "dependentDrafts": 9,
-      "waitingFor": []
+      "waitingFor": [],
+      "localCheck": {
+        "revision": "proposed",
+        "stagesPassed": 2,
+        "stagesTotal": 9
+      }
     },
     {
       "number": 76389,
@@ -350,15 +368,6 @@
       }
     },
     {
-      "number": 69029,
-      "title": "Zariski density of the real points of the Deligne torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/69029",
-      "head": "86ccbda9b4c88e8cf5e7f5508ed76bb58ec0c1dc",
-      "status": "revision",
-      "dependentDrafts": 7,
-      "waitingFor": []
-    },
-    {
       "number": 76436,
       "title": "characterize occurrence and compatibility of automorphic representations",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76436",
@@ -383,15 +392,6 @@
       "head": "178c938a3f376cc783e33984351e2737d2c0c73e",
       "status": "revision",
       "dependentDrafts": 6,
-      "waitingFor": []
-    },
-    {
-      "number": 72250,
-      "title": "Compare cyclotomic eigenspaces of the period action with Hodge–Tate vectors",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/72250",
-      "head": "c0b3f2bc83ec1a668d8c9ac3c00dcf28adb1a90d",
-      "status": "revision",
-      "dependentDrafts": 5,
       "waitingFor": []
     },
     {
