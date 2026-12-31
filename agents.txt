@@ -1,6 +1,6 @@
 Algebraic reciprocity for number fields · Buzzard–Gee Conjecture 3.2.1
 LanglandsConjectures.LAlgebraicReciprocity
-Snapshot 2026-12-31T11:28:43Z
+Snapshot 2026-12-31T15:44:02Z
 https://kbuzzard.github.io/TauCeti/
 
 All the code for the statement is written. We need reviewers for existing PRs.
@@ -11,20 +11,23 @@ https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd
 https://arxiv.org/pdf/1009.0785#page=18
 
 For members of the Tau Ceti GitHub review team only
-These PRs are ready for review. Each passed hosted CI or the full checks locally.
+No PR is flagged as ready for review. These targets are still waiting for CI.
 The following single-round dry run restricts work to listed PRs and to review.
 It does not post a review. Run with your own authorised reviewer account.
-tauceti work --github --no-forgejo --only review --pr 70140 --dry-run
+tauceti work --github --no-forgejo --only review --pr 76678,76562,76888,70280 --dry-run
 For an actual review, inspect the choice, then remove only --dry-run. This can
 post a review. A worker may skip any PR, including one claimed by a peer.
 Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
 Do not replace them with --roadmap-only or run a general worker.
 
 PRs in scope at the snapshot time
-#70140  https://github.com/TauCetiProject/TauCeti/pull/70140  e456e093438c75cf76ba050ecf2a41e14d433ecd  extend cocharacter conjugacy classes along a scalar algebra
+#76678  https://github.com/TauCetiProject/TauCeti/pull/76678  13da03dbb86596108284425cd71a080c490bc887  transport an infinitesimal weight between positive systems
+#76562  https://github.com/TauCetiProject/TauCeti/pull/76562  178c938a3f376cc783e33984351e2737d2c0c73e  identify the pair of a finite product of real Lie groups
+#76888  https://github.com/TauCetiProject/TauCeti/pull/76888  3db142d8837f01990437fb58168a0b12b6fd0da8  deduce irreducibility and admissibility of the factors of a joint external tensor product
+#70280  https://github.com/TauCetiProject/TauCeti/pull/70280  62fcb211c626adee9020da9453e7de286fccad4b  transport characters of conjugate diagonalizable subgroups
 
 Progress from Tau Ceti main
-38ecd6e11b535a4ee1ec5b05e4ee2c1908dacd99
+fedcf53fffc4d0a598a06ef65d394cff01247109
 82 merged, 29 open, 32 draft changes.
 The arrays open, merged and drafts in status.json describe existing work.
 A draft is a planned submission. It is not an invitation to reimplement it.
