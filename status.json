@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-31T04:50:21Z",
+  "generatedAt": "2026-12-31T05:40:05Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -90,7 +90,12 @@
       "head": "160f61e4180985e71348f77a15011541a1c1291f",
       "status": "queued",
       "dependentDrafts": 18,
-      "waitingFor": []
+      "waitingFor": [],
+      "localCheck": {
+        "revision": "published",
+        "stagesPassed": 2,
+        "stagesTotal": 9
+      }
     },
     {
       "number": 69029,
@@ -240,7 +245,7 @@
       "waitingFor": [],
       "localCheck": {
         "revision": "proposed",
-        "stagesPassed": 2,
+        "stagesPassed": 4,
         "stagesTotal": 9
       }
     },
@@ -371,7 +376,7 @@
       "waitingFor": [],
       "localCheck": {
         "revision": "proposed",
-        "stagesPassed": 2,
+        "stagesPassed": 3,
         "stagesTotal": 9
       }
     },
