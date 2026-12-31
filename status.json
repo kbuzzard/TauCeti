@@ -3,7 +3,7 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-31T21:13:45Z",
+  "generatedAt": "2026-12-31T21:54:39Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -134,14 +134,14 @@
       "title": "deduce irreducibility and admissibility of the factors of a joint external tensor product",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76888",
       "head": "3db142d8837f01990437fb58168a0b12b6fd0da8",
+      "localRequest": {
+        "head": "3db142d8837f01990437fb58168a0b12b6fd0da8",
+        "base": "38ecd6e11b535a4ee1ec5b05e4ee2c1908dacd99",
+        "request": "https://github.com/TauCetiProject/TauCeti/pull/76888#issuecomment-8266098859"
+      },
       "status": "queued",
       "dependentDrafts": 6,
-      "waitingFor": [],
-      "localCheck": {
-        "revision": "published",
-        "stagesPassed": 3,
-        "stagesTotal": 9
-      }
+      "waitingFor": []
     },
     {
       "number": 70280,
@@ -289,7 +289,12 @@
       },
       "status": "revision",
       "dependentDrafts": 18,
-      "waitingFor": []
+      "waitingFor": [],
+      "localCheck": {
+        "revision": "proposed",
+        "stagesPassed": 2,
+        "stagesTotal": 9
+      }
     },
     {
       "number": 67893,
@@ -307,7 +312,12 @@
       },
       "status": "revision",
       "dependentDrafts": 16,
-      "waitingFor": []
+      "waitingFor": [],
+      "localCheck": {
+        "revision": "proposed",
+        "stagesPassed": 2,
+        "stagesTotal": 9
+      }
     },
     {
       "number": 76312,
@@ -385,24 +395,19 @@
       "number": 66963,
       "title": "intertwiners and changes of reference for restricted tensor products",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/66963",
-      "head": "3e9e7ee64c4220efce0cdb847213b082f9d4018f",
+      "head": "2a6be7c3212ec734fd2ed584bf5930f63ea4a829",
       "selfTested": {
-        "head": "3e9e7ee64c4220efce0cdb847213b082f9d4018f",
-        "base": "9a5cc9ccf8e5dc29d6fd1e212de824ac8db53632",
+        "head": "2a6be7c3212ec734fd2ed584bf5930f63ea4a829",
+        "base": "27ba1c4f01c2a84d4bc04dd21a7fd3d6e0176c4d",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/66963#issuecomment-8238027129"
       },
       "localCI": {
-        "base": "9a5cc9ccf8e5dc29d6fd1e212de824ac8db53632",
-        "head": "3e9e7ee64c4220efce0cdb847213b082f9d4018f"
+        "base": "27ba1c4f01c2a84d4bc04dd21a7fd3d6e0176c4d",
+        "head": "2a6be7c3212ec734fd2ed584bf5930f63ea4a829"
       },
       "status": "revision",
       "dependentDrafts": 7,
-      "waitingFor": [],
-      "localCheck": {
-        "revision": "proposed",
-        "stagesPassed": 3,
-        "stagesTotal": 9
-      }
+      "waitingFor": []
     },
     {
       "number": 76436,
