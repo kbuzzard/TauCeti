@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "project": "Algebraic reciprocity for number fields",
+  "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-31T20:00:22Z",
+  "generatedAt": "2026-12-31T20:15:27Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
-  "goal": "State Conjecture 3.2.1 in Formal Conjectures with one import and every definition on Tau Ceti main.",
+  "goal": "State global reciprocity and functoriality conjectures in Lean with definitions from Tau Ceti main.",
   "main": "20ae8a5501ee5723520886dcce0052971b6901a7",
   "mainOnlyVerified": false,
   "review": {
@@ -25,18 +25,18 @@
     "proof": false
   },
   "contributing": {
-    "policy": "All the code is written. We need reviewers of existing Tau Ceti PRs. Do not start new implementations.",
+    "policy": "Number-field reciprocity only. All the code is written. Review existing PRs. Do not reimplement drafts.",
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [],
-    "workerScope": [
-      73843,
-      69029,
-      70140,
-      76451
+    "reviewCandidates": [
+      73843
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 73843,69029,70140,76451 --dry-run"
+    "workerScope": [
+      73843
+    ],
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 73843 --dry-run",
+    "scope": "reciprocity"
   },
   "counts": {
     "merged": 83,
@@ -44,7 +44,7 @@
     "drafted": 31,
     "draftFiles": 39,
     "staging": 2,
-    "review": 0
+    "review": 1
   },
   "mostDependedOn": [
     {
@@ -65,6 +65,15 @@
     }
   ],
   "open": [
+    {
+      "number": 73843,
+      "title": "the valuation cocharacter of an unramified torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
+      "head": "0d03506de6f8abfcf08b112ed1c219e6c6269694",
+      "status": "review",
+      "dependentDrafts": 4,
+      "waitingFor": []
+    },
     {
       "number": 76678,
       "title": "transport an infinitesimal weight between positive systems",
@@ -90,15 +99,6 @@
       "head": "95a5f7ffe5ca4038387abe8b0046e350b73473b2",
       "status": "staging",
       "dependentDrafts": 3,
-      "waitingFor": []
-    },
-    {
-      "number": 73843,
-      "title": "the valuation cocharacter of an unramified torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
-      "head": "0d03506de6f8abfcf08b112ed1c219e6c6269694",
-      "status": "building",
-      "dependentDrafts": 4,
       "waitingFor": []
     },
     {
@@ -224,24 +224,6 @@
       "waitingFor": []
     },
     {
-      "number": 76331,
-      "title": "Lie models of the local group and its maximal compact subgroup at infinity",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76331",
-      "head": "a59c5c53bccf1e0e506797540df554f790a56979",
-      "selfTested": {
-        "head": "a59c5c53bccf1e0e506797540df554f790a56979",
-        "base": "571c0ae0966a4886be692407840c9d911769ec27",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76331#issuecomment-8234190706"
-      },
-      "localCI": {
-        "base": "571c0ae0966a4886be692407840c9d911769ec27",
-        "head": "a59c5c53bccf1e0e506797540df554f790a56979"
-      },
-      "status": "pending",
-      "dependentDrafts": 9,
-      "waitingFor": []
-    },
-    {
       "number": 73180,
       "title": "transport maximal tori subject to a condition on points",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/73180",
@@ -357,6 +339,24 @@
       "localCI": {
         "base": "571c0ae0966a4886be692407840c9d911769ec27",
         "head": "1b7128a82682c81e1d4f59641d79a6f2f0280723"
+      },
+      "status": "revision",
+      "dependentDrafts": 9,
+      "waitingFor": []
+    },
+    {
+      "number": 76331,
+      "title": "Lie models of the local group and its maximal compact subgroup at infinity",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76331",
+      "head": "a59c5c53bccf1e0e506797540df554f790a56979",
+      "selfTested": {
+        "head": "a59c5c53bccf1e0e506797540df554f790a56979",
+        "base": "571c0ae0966a4886be692407840c9d911769ec27",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76331#issuecomment-8234190706"
+      },
+      "localCI": {
+        "base": "571c0ae0966a4886be692407840c9d911769ec27",
+        "head": "a59c5c53bccf1e0e506797540df554f790a56979"
       },
       "status": "revision",
       "dependentDrafts": 9,
@@ -1759,5 +1759,161 @@
     "merged": 11,
     "open": 12,
     "staging": 1
+  },
+  "trackerScope": "reciprocity",
+  "roadmaps": [
+    {
+      "title": "Local conditions on Galois parameters for L-algebraic representations",
+      "pr": 7670,
+      "merged": true,
+      "accepted": "2026-12-23T16:22:48Z",
+      "source": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/7670",
+      "area": "GaloisParametersForLAlgebraicRepresentations",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/ade921ca805c5ce9b94133ba8b2584e0818add60/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
+      "id": "reciprocity",
+      "name": "Algebraic reciprocity",
+      "field": "Number fields",
+      "goal": "State Conjecture 3.2.1 in Formal Conjectures with one import and every definition on Tau Ceti main.",
+      "status": "The five-line Lean statement compiles on the review branch. Definitions are being merged into Tau Ceti.",
+      "contribution": {
+        "kind": "review",
+        "policy": "All the code is written. We need reviewers of existing Tau Ceti PRs. Do not start new implementations.",
+        "workerScope": [
+          73843
+        ],
+        "guide": "https://kbuzzard.github.io/TauCeti/#worker"
+      },
+      "statement": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/LanglandsConjectures/LAlgebraicReciprocity.lean#L25-L29"
+    },
+    {
+      "title": "Weak Langlands functoriality over a number field, in the Weil and Galois forms",
+      "pr": 10020,
+      "merged": true,
+      "accepted": "2026-12-29T13:42:40Z",
+      "source": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/10020",
+      "area": "ModularityAndLanglandsExtensions",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/ade921ca805c5ce9b94133ba8b2584e0818add60/TauCetiRoadmap/ModularityAndLanglandsExtensions/README.md?plain=1#L2586-L2626",
+      "id": "functoriality",
+      "name": "Weak functoriality",
+      "field": "Number fields",
+      "goal": "State weak functoriality for connected reductive groups, with a quasi-split target, in both Weil and Galois forms.",
+      "status": "Parts of the local theory are on main. The general automorphic statement still needs the weak lift for arbitrary reductive groups.",
+      "sections": [
+        {
+          "label": "Weak functoriality §5.2",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/ade921ca805c5ce9b94133ba8b2584e0818add60/TauCetiRoadmap/ModularityAndLanglandsExtensions/README.md?plain=1#L2586-L2626"
+        },
+        {
+          "label": "L-homomorphisms RG2.5.4",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/ade921ca805c5ce9b94133ba8b2584e0818add60/TauCetiRoadmap/ReductiveGroupsPartII/README.md?plain=1#L7157-L7281"
+        }
+      ],
+      "library": [
+        {
+          "label": "L-homomorphisms",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/20ae8a5501ee5723520886dcce0052971b6901a7/TauCeti/RepresentationTheory/Langlands/LHom/Basic.lean"
+        },
+        {
+          "label": "Admissibility",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/20ae8a5501ee5723520886dcce0052971b6901a7/TauCeti/RepresentationTheory/Langlands/LHom/Admissible.lean"
+        },
+        {
+          "label": "Descent modulo inertia",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/20ae8a5501ee5723520886dcce0052971b6901a7/TauCeti/RepresentationTheory/Langlands/LGroup/Unramified/Basic.lean"
+        },
+        {
+          "label": "Conjugacy classes",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/20ae8a5501ee5723520886dcce0052971b6901a7/TauCeti/RepresentationTheory/Langlands/LHom/ConjClass.lean"
+        },
+        {
+          "label": "Weak lifts for GLₙ → GLₘ",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/20ae8a5501ee5723520886dcce0052971b6901a7/TauCeti/RepresentationTheory/Langlands/LHom/WeakLift.lean"
+        }
+      ],
+      "contribution": {
+        "kind": "implementation",
+        "id": "global-langlands-frobenius-classes",
+        "state": "open",
+        "description": "ModularityAndLanglandsExtensions/README.md §5.2, restriction to a place. Show that an unramified admissible L-homomorphism, with inertia acting trivially on both dual groups, induces a well-defined map on semisimple dual-group conjugacy classes over arithmetic Frobenius, compatible with composition. Reuse LGroup.IsUnramifiedOn.descend and the existing LHom conjugacy-class results. Check for an existing composite result first. Do not rebuild Satake parameters.",
+        "pulls": [],
+        "search": "https://github.com/TauCetiProject/TauCeti/pulls?q=is%3Apr%20%22global-langlands-frobenius-classes%22%20in%3Abody",
+        "dryRun": "tauceti work --github --no-forgejo --only roadmap --roadmap-targets langlands-targets.md --no-roadmap-targets-fallback --roadmap-only ModularityAndLanglandsExtensions --dry-run"
+      }
+    },
+    {
+      "title": "New roadmap: automorphic representations and Langlands parameters over function fields",
+      "pr": 10455,
+      "merged": true,
+      "accepted": "2026-12-30T15:56:40Z",
+      "source": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/10455",
+      "area": "LanglandsOverFunctionFields",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/ade921ca805c5ce9b94133ba8b2584e0818add60/TauCetiRoadmap/LanglandsOverFunctionFields/README.md",
+      "id": "function-fields",
+      "name": "Reciprocity and functoriality",
+      "field": "Function fields",
+      "goal": "Define weak lifts and matching with ℓ-adic parameters over global function fields.",
+      "status": "The Weil group and its topology are on main. The roadmap also needs the local maps, automorphic representations and both matching relations.",
+      "sections": [
+        {
+          "label": "Local Weil maps §1.2",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/ade921ca805c5ce9b94133ba8b2584e0818add60/TauCetiRoadmap/LanglandsOverFunctionFields/README.md?plain=1#L109-L146"
+        },
+        {
+          "label": "Weak lifts §3.3",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/ade921ca805c5ce9b94133ba8b2584e0818add60/TauCetiRoadmap/LanglandsOverFunctionFields/README.md?plain=1#L646-L681"
+        },
+        {
+          "label": "Matching §4.4",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/ade921ca805c5ce9b94133ba8b2584e0818add60/TauCetiRoadmap/LanglandsOverFunctionFields/README.md?plain=1#L898-L937"
+        }
+      ],
+      "library": [
+        {
+          "label": "Global Weil group",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/20ae8a5501ee5723520886dcce0052971b6901a7/TauCeti/FieldTheory/WeilGroup/Basic.lean"
+        },
+        {
+          "label": "Weil topology",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/20ae8a5501ee5723520886dcce0052971b6901a7/TauCeti/FieldTheory/WeilGroup/Topology.lean"
+        },
+        {
+          "label": "Local Weil group",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/20ae8a5501ee5723520886dcce0052971b6901a7/TauCeti/NumberTheory/ClassFieldTheory/WeilGroup/Topology.lean"
+        },
+        {
+          "label": "Adeles",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/20ae8a5501ee5723520886dcce0052971b6901a7/TauCeti/FieldTheory/FunctionField/Adele/Basic.lean"
+        }
+      ],
+      "contribution": {
+        "kind": "implementation",
+        "id": "global-langlands-local-weil",
+        "state": "open",
+        "description": "LanglandsOverFunctionFields/README.md §1.2, local Weil maps. For a chosen embedding of closures at a place v, restrict the map of absolute Galois groups to a continuous map from the local Weil group into the global Weil group of the function field. Prove the degree formula of §1.2, accounting for the local arithmetic sign. Use TauCeti.WeilGroup and TauCeti.ClassFieldTheory.WeilGroup. Do not redefine either group.",
+        "pulls": [],
+        "search": "https://github.com/TauCetiProject/TauCeti/pulls?q=is%3Apr%20%22global-langlands-local-weil%22%20in%3Abody",
+        "dryRun": "tauceti work --github --no-forgejo --only roadmap --roadmap-targets langlands-targets.md --no-roadmap-targets-fallback --roadmap-only LanglandsOverFunctionFields --dry-run"
+      }
+    }
+  ],
+  "roadmapRevision": "ade921ca805c5ce9b94133ba8b2584e0818add60",
+  "implementation": {
+    "scope": [
+      "functoriality",
+      "function-fields"
+    ],
+    "targetFile": "https://kbuzzard.github.io/TauCeti/langlands-targets.md",
+    "format": "tauceti-targets:v1",
+    "guidance": [
+      "Start with the named section only. Check current main, both forges, active claims and open PRs before writing any code. Reuse the existing declarations. If the result is covered, claimed, or blocked by an unmerged prerequisite, stop. Do not switch targets. Keep to one topic per PR against main.",
+      "Leave the number-field reciprocity code and its drafts to the existing authors. Do not add any conjecture to Tau Ceti."
+    ],
+    "docs": "https://github.com/TauCetiProject/TauCetiWorker/blob/32fc1b9a730a002932b260f0fcdf0665af68df47/docs/target-lists.md",
+    "sharedPrerequisite": {
+      "number": 77009,
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/77009",
+      "label": "Spherical parameters as twisted conjugacy classes",
+      "state": "in staging"
+    }
   }
 }

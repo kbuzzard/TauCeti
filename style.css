@@ -294,3 +294,78 @@ h1#name{font:normal clamp(2.3rem,4.1vw,3.4rem)/1.09 var(--serif);letter-spacing:
 @media(max-width:855px){.topbar{flex-wrap:wrap;gap:.4rem}.brand{font-size:1.32rem}.intro{gap:1.6rem}.review-now{align-items:start;flex-direction:column;gap:.6rem}}
 @media(max-width:710px){.topbar{display:block;padding:.9rem 0 .36rem}nav{justify-content:space-between;gap:.32rem .6rem}.intro{padding:1.7rem 0 1.4rem}h1#name{font-size:clamp(1.92rem,8.35vw,2.6rem)}.lead p{font-size:1rem}}
 @media(max-width:425px){.button{font-size:.88rem}.actions{gap:.5rem}}
+
+/* The roadmap overview links to three independent contribution routes. */
+.mast{padding:2.8rem 0 2.2rem;display:grid;grid-template-columns:1.93fr 1fr;gap:3rem;align-items:center}
+.mast h1#name{font-size:clamp(2.25rem,3.95vw,3.38rem);line-height:1.065;margin:0;text-wrap:balance}
+.mast p{line-height:1.58;font-size:1.075rem;max-width:38rem}
+.mapline{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1rem;justify-content:space-between;padding:.75rem 0}
+.mapline h2,.area,.shared h2{font:650 .84rem/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;letter-spacing:.012em}
+.mapline time{font-size:.84rem;color:var(--soft)}
+.global{padding-bottom:2.4rem}
+.paths,.next{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem}
+.path{display:flex;flex-direction:column;align-items:start;background:white;border:1px solid var(--line);border-radius:.82rem;padding:1.35rem 1.35rem 1.2rem;gap:.78rem;box-shadow:0 2px 2px #17397405}
+.area{display:flex;align-items:center;gap:.65rem;color:var(--soft)}
+.area span{color:var(--blue);font:650 .87rem/1 var(--mono);padding-right:.65rem;border-right:1px solid #aebed9}
+.path h3,.route h3{font:normal clamp(1.45rem,2vw,1.69rem)/1.15 var(--serif);letter-spacing:-.033em;color:var(--ink)}
+.path p{font-size:.97rem;line-height:1.55}
+.path .signal{padding-top:.4rem;margin-top:auto;color:#086650;font-size:.9rem;font-weight:630}
+.path-links{padding-top:.86rem;border-top:1px solid var(--line);display:flex;gap:.5rem 1rem;flex-wrap:wrap;width:100%;align-items:center;justify-content:space-between;font-size:.9rem}
+.path-links a:first-child{font-weight:650}
+.path-links a:last-child{color:var(--soft);text-decoration-color:#a6b6cb}
+#reciprocity,.next,.shared{border-top:1px solid var(--line)}
+#bg-title,.route h2{margin:.65rem 0 1rem;line-height:1.16;font-weight:normal;font-size:clamp(1.9rem,3vw,2.5rem);letter-spacing:-.033em}
+#roadmaps,.route,#reciprocity,#statement,#worker{scroll-margin-top:1.5rem}
+.next{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(2.4rem,5vw,4rem);padding:3rem 0}
+.route{display:flex;flex-direction:column;align-items:stretch;min-width:0}
+.route p{font-size:1rem;line-height:1.62}
+.route p+p,.route .reading+p,.task+p{margin-top:.7rem}
+.route h3{margin:1.6rem 0 .7rem}
+.reading{margin-top:1.2rem;padding:.65rem 1rem;background:var(--pale);border-radius:.6rem;font-size:.925rem}
+.reading>div{padding:.45rem 0;display:grid;grid-template-columns:5.1rem 1fr;gap:.5rem}
+.reading>div+div{border-top:1px solid var(--line)}
+.reading dt{font-weight:650}
+.reading span{color:var(--soft)}
+.route .task{margin:1.15rem 0 0;border:1px solid #d0dbeb;background:#fff;border-radius:.6rem;padding:.75rem 1rem;overflow-wrap:anywhere}
+.task summary{font-weight:630;color:var(--blue);font-size:.98rem;cursor:pointer}
+.task summary+p{margin-top:.85rem}
+.task p{font-size:.96rem}
+.task .run{align-items:start;display:flex;flex-wrap:wrap;gap:.75rem;padding:.9rem}
+.task .run code{display:block;min-width:0;overflow-wrap:anywhere;font-size:.9rem;white-space:pre-wrap}
+.shared{padding:1.55rem 0 2.15rem;display:flex;align-items:baseline;gap:1.1rem}
+.shared h2{white-space:nowrap;font-size:1rem}
+.shared p{font-size:.98rem}
+@media(max-width:1020px){
+ .mast{gap:2rem;grid-template-columns:1.65fr 1fr}
+ .mast p{font-size:1rem}
+ .paths{gap:.75rem}
+ .path{padding:1.05rem}
+ .path-links{font-size:.87rem}
+ .next .reading>div{display:block}
+}
+@media(max-width:850px){
+ .mast{display:block;padding:2rem 0 1.25rem}
+ .mast h1#name{font-size:clamp(2.1rem,6.25vw,3rem);margin-bottom:.95rem}
+ .mast p{max-width:40rem}
+ .paths,.next{grid-template-columns:1fr}
+ .path{padding:1rem 1.2rem;gap:.5rem}
+ .path .signal,.path-links{padding-top:.38rem}
+ .path h3{font-size:1.59rem}
+ .next{gap:2.35rem;padding:2.35rem 0}
+ .next .reading>div{display:grid}
+ .route+.route{padding-top:2.35rem;border-top:1px solid var(--line)}
+ .shared{display:block}
+ .shared h2{margin-bottom:.4rem}
+}
+@media(max-width:560px){
+ .mast{padding:1.55rem 0 .75rem}
+ .mast h1#name{font-size:clamp(2rem,8vw,2.45rem);line-height:1.06}
+ .mast #name em{display:inline}
+ .mapline{display:block}
+ .mapline time{font-size:.81rem}
+ .path{padding:1rem}
+ .global{padding-bottom:1.75rem}
+ .next .reading>div{display:block}
+ .path-links{padding-top:.66rem}
+}
+@media print{.path,.task,.reading{break-inside:avoid}.task[open] .run{background:none;color:#111}}
