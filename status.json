@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-31T10:58:24Z",
+  "generatedAt": "2026-12-31T11:21:49Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -29,14 +29,13 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [],
-    "workerScope": [
-      70140,
-      76451,
-      76678,
-      76562
+    "reviewCandidates": [
+      68924
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 70140,76451,76678,76562 --dry-run"
+    "workerScope": [
+      68924
+    ],
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 68924 --dry-run"
   },
   "counts": {
     "merged": 82,
@@ -44,7 +43,7 @@
     "drafted": 32,
     "draftFiles": 40,
     "staging": 1,
-    "review": 0
+    "review": 1
   },
   "mostDependedOn": [
     {
@@ -65,6 +64,15 @@
     }
   ],
   "open": [
+    {
+      "number": 68924,
+      "title": "construct the algebraic determinant character of a finite free comodule",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/68924",
+      "head": "76141a5f9299411a5da34dcfa36860987ebab848",
+      "status": "review",
+      "dependentDrafts": 0,
+      "waitingFor": []
+    },
     {
       "number": 72412,
       "title": "Hecke triples for the integral points of smooth models",
@@ -88,7 +96,7 @@
       "title": "extend cocharacter conjugacy classes along a scalar algebra",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/70140",
       "head": "e456e093438c75cf76ba050ecf2a41e14d433ecd",
-      "status": "queued",
+      "status": "building",
       "dependentDrafts": 7,
       "waitingFor": []
     },
@@ -198,15 +206,6 @@
       "head": "d53867e9acd0e77c42706e399980ae6e7b05e1e8",
       "status": "queued",
       "dependentDrafts": 3,
-      "waitingFor": []
-    },
-    {
-      "number": 68924,
-      "title": "construct the algebraic determinant character of a finite free comodule",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/68924",
-      "head": "76141a5f9299411a5da34dcfa36860987ebab848",
-      "status": "queued",
-      "dependentDrafts": 0,
       "waitingFor": []
     },
     {
