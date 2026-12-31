@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-30T23:42:53Z",
+  "generatedAt": "2026-12-31T00:39:56Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -70,6 +70,11 @@
       "title": "combine a Harish-Chandra module with a commuting representation on a tensor factor",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76161",
       "head": "5a77a422ad7bb55cdbad665e279b0144567f9a35",
+      "selfTested": {
+        "head": "5a77a422ad7bb55cdbad665e279b0144567f9a35",
+        "base": "addc90d241877d5c6b91cbe09b4d502bc85bd91c",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76161#issuecomment-8228119011"
+      },
       "localCI": {
         "base": "addc90d241877d5c6b91cbe09b4d502bc85bd91c",
         "head": "5a77a422ad7bb55cdbad665e279b0144567f9a35"
@@ -92,6 +97,12 @@
       "title": "test semilinear identities on points of a split maximal torus",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76389",
       "head": "b33a8091951584abad39c7f3e264576ed4d74f28",
+      "localRequest": {
+        "head": "b33a8091951584abad39c7f3e264576ed4d74f28",
+        "base": "301569e5a4701de7424ab19826b61b2d1971270b",
+        "request": "https://github.com/TauCetiProject/TauCeti/pull/76389#issuecomment-8239555215",
+        "job": "https://github.com/TauCetiProject/TauCeti/actions/runs/52872148121/job/163680000035"
+      },
       "status": "queued",
       "dependentDrafts": 8,
       "waitingFor": []
@@ -209,6 +220,11 @@
       "title": "continuous sections of semidirect products up to conjugacy",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/67893",
       "head": "74bd9359b399a05699709920154ab6be85dfb6a1",
+      "selfTested": {
+        "head": "74bd9359b399a05699709920154ab6be85dfb6a1",
+        "base": "2e8097d2d16d530eb1a2fa9bb49bb23b7007f055",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/67893#issuecomment-8230999976"
+      },
       "status": "conflict",
       "dependentDrafts": 16,
       "waitingFor": []
@@ -239,6 +255,11 @@
       "title": "characterize actions factoring through a finite Galois level",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/69650",
       "head": "d04d5f48d20fa699a8457f266a101cb31f4da8e1",
+      "selfTested": {
+        "head": "d04d5f48d20fa699a8457f266a101cb31f4da8e1",
+        "base": "addc90d241877d5c6b91cbe09b4d502bc85bd91c",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/69650#issuecomment-8192044462"
+      },
       "localCI": {
         "base": "addc90d241877d5c6b91cbe09b4d502bc85bd91c",
         "head": "d04d5f48d20fa699a8457f266a101cb31f4da8e1"
@@ -252,6 +273,11 @@
       "title": "realize the Weyl action on dual cocharacters by conjugation",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76312",
       "head": "0550db6509ef8a455a7d792a9502ad9e390a4ba0",
+      "selfTested": {
+        "head": "0550db6509ef8a455a7d792a9502ad9e390a4ba0",
+        "base": "addc90d241877d5c6b91cbe09b4d502bc85bd91c",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76312#issuecomment-8231081273"
+      },
       "localCI": {
         "base": "addc90d241877d5c6b91cbe09b4d502bc85bd91c",
         "head": "0550db6509ef8a455a7d792a9502ad9e390a4ba0"
@@ -265,6 +291,11 @@
       "title": "differentiate the character lattice of a split torus",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/67937",
       "head": "7ab84cf2d45daa43ed0169e80e9b9d4faea5e739",
+      "selfTested": {
+        "head": "7ab84cf2d45daa43ed0169e80e9b9d4faea5e739",
+        "base": "301569e5a4701de7424ab19826b61b2d1971270b",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/67937#issuecomment-8238014695"
+      },
       "localCI": {
         "base": "301569e5a4701de7424ab19826b61b2d1971270b",
         "head": "7ab84cf2d45daa43ed0169e80e9b9d4faea5e739"
@@ -278,6 +309,11 @@
       "title": "Lie models of the local group and its maximal compact subgroup at infinity",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76331",
       "head": "d63649b936dd80ea1b4e31d78f190f26f2cec00a",
+      "selfTested": {
+        "head": "d63649b936dd80ea1b4e31d78f190f26f2cec00a",
+        "base": "addc90d241877d5c6b91cbe09b4d502bc85bd91c",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76331#issuecomment-8234190706"
+      },
       "localCI": {
         "base": "addc90d241877d5c6b91cbe09b4d502bc85bd91c",
         "head": "d63649b936dd80ea1b4e31d78f190f26f2cec00a"
@@ -291,6 +327,11 @@
       "title": "intertwiners and changes of reference for restricted tensor products",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/66963",
       "head": "fbb7b2499e576f63e594345bafd6e17564f57586",
+      "selfTested": {
+        "head": "fbb7b2499e576f63e594345bafd6e17564f57586",
+        "base": "301569e5a4701de7424ab19826b61b2d1971270b",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/66963#issuecomment-8238027129"
+      },
       "localCI": {
         "base": "301569e5a4701de7424ab19826b61b2d1971270b",
         "head": "fbb7b2499e576f63e594345bafd6e17564f57586"
@@ -322,6 +363,11 @@
       "title": "real radical characters and the action of central signs",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/68195",
       "head": "ab9526b259a51248206f06c937cc36ce1f63bf97",
+      "selfTested": {
+        "head": "ab9526b259a51248206f06c937cc36ce1f63bf97",
+        "base": "addc90d241877d5c6b91cbe09b4d502bc85bd91c",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/68195#issuecomment-8238021006"
+      },
       "localCI": {
         "base": "addc90d241877d5c6b91cbe09b4d502bc85bd91c",
         "head": "ab9526b259a51248206f06c937cc36ce1f63bf97"
@@ -1019,6 +1065,11 @@
       "title": "quotients of smooth induction on compact-finite vectors",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/75340",
       "head": "62a4d6151a43eb02a9b0c564df85fc60cdea0888",
+      "selfTested": {
+        "head": "62a4d6151a43eb02a9b0c564df85fc60cdea0888",
+        "base": "454fb9bf9e66b47ee768e8cc4761c5f3cf6741db",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/75340#issuecomment-8218394217"
+      },
       "status": "merged",
       "commit": "c81523cd3bd638046681884c77513c09ed97846f"
     },
@@ -1035,6 +1086,11 @@
       "title": "realize a pinned action on the torus of a root model",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/74804",
       "head": "d0c2c9de1585a061650943e3697ff6aefc3fb8bb",
+      "selfTested": {
+        "head": "d0c2c9de1585a061650943e3697ff6aefc3fb8bb",
+        "base": "cbc82c39a3769b1e927ea5aa21a847019f72402d",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/74804#issuecomment-8184372857"
+      },
       "status": "merged",
       "commit": "a4d578291478a97413983d779ce58af5a7087483"
     },
@@ -1043,6 +1099,11 @@
       "title": "construct Lie group charts for the points at an infinite place",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/73169",
       "head": "d0639fad10340d8afd03c257d8868d3751cb8090",
+      "selfTested": {
+        "head": "d0639fad10340d8afd03c257d8868d3751cb8090",
+        "base": "cbc82c39a3769b1e927ea5aa21a847019f72402d",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/73169#issuecomment-8192542255"
+      },
       "status": "merged",
       "commit": "140f25a891b43007b35b1a0b8585c5a58f2ebb4d"
     },
@@ -1123,6 +1184,11 @@
       "title": "construct models of the full real group for the relative discrete series test",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/72215",
       "head": "706097cad9627a8d00ff8e324cade97bbd6e000f",
+      "selfTested": {
+        "head": "706097cad9627a8d00ff8e324cade97bbd6e000f",
+        "base": "cbc82c39a3769b1e927ea5aa21a847019f72402d",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/72215#issuecomment-8185319344"
+      },
       "status": "merged",
       "commit": "864e2fedb033974a960228f693d77cb255c844c5"
     },
@@ -1139,6 +1205,11 @@
       "title": "choose automorphic data and compare adelic growth for different embeddings",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/72185",
       "head": "82a2ce826046cf363047b19437d2bdedeb774138",
+      "selfTested": {
+        "head": "82a2ce826046cf363047b19437d2bdedeb774138",
+        "base": "77364cc14b4dadae4ce0b9c46015a354b04f7233",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/72185#issuecomment-8199129539"
+      },
       "status": "merged",
       "commit": "8304ac77d895ed25d7f121c04eb08918a101b831"
     },
@@ -1163,6 +1234,11 @@
       "title": "tensor modules for a finite product of Harish-Chandra pairs",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/71966",
       "head": "d607313a589bdc99cb2112e4c11237c6c68a1a5f",
+      "selfTested": {
+        "head": "d607313a589bdc99cb2112e4c11237c6c68a1a5f",
+        "base": "3b8e3a1a5e2eba91c26ce3194549ead045dc29af",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/71966#issuecomment-8202612747"
+      },
       "status": "merged",
       "commit": "08cc1f3d7c14a05bd3e36ea9a6c8142c3ed49dfa"
     },
@@ -1211,6 +1287,11 @@
       "title": "independence of the infinitesimal character from the positive system",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/70315",
       "head": "a1a922776651aabd4a447a1ed1924153d2d33f1a",
+      "selfTested": {
+        "head": "a1a922776651aabd4a447a1ed1924153d2d33f1a",
+        "base": "454fb9bf9e66b47ee768e8cc4761c5f3cf6741db",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/70315#issuecomment-8201543712"
+      },
       "status": "merged",
       "commit": "34d7f995fbc7ba3eaf3c39dc0bcd9c7d76c4b652"
     },
@@ -1219,6 +1300,11 @@
       "title": "K-finite vectors and pointwise derivatives in smooth coinduction",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/70311",
       "head": "0e9f329ed981fc66b236a77963dce838021a1b32",
+      "selfTested": {
+        "head": "0e9f329ed981fc66b236a77963dce838021a1b32",
+        "base": "2d55339fe6eab663d6e989e60e37a92d30ad26cc",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/70311#issuecomment-8186341637"
+      },
       "status": "merged",
       "commit": "24630913af0817457d7f362cb569705bd0a2fa93"
     },
@@ -1603,6 +1689,11 @@
       "title": "transport scalar actions to points of a model after base change",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/67896",
       "head": "9c0869c234af4393f89e31d382036c5539a759a9",
+      "selfTested": {
+        "head": "9c0869c234af4393f89e31d382036c5539a759a9",
+        "base": "454fb9bf9e66b47ee768e8cc4761c5f3cf6741db",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/67896#issuecomment-8183476789"
+      },
       "status": "merged",
       "commit": "4623f0249d4588d1df6285696a2cf87b7033a1f3"
     },
@@ -1662,5 +1753,11 @@
       "status": "merged",
       "commit": "67f89fa2efa491951412104ec533f804d677cbf7"
     }
-  ]
+  ],
+  "selfTested": {
+    "total": 17,
+    "merged": 9,
+    "open": 8,
+    "staging": 1
+  }
 }
