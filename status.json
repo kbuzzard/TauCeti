@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-31T17:04:02Z",
+  "generatedAt": "2026-12-31T17:47:46Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -32,17 +32,17 @@
     "reviewCandidates": [],
     "workerScope": [
       70140,
+      76451,
       76888,
-      70280,
-      73843
+      70280
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 70140,76888,70280,73843 --dry-run"
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 70140,76451,76888,70280 --dry-run"
   },
   "counts": {
     "merged": 83,
-    "open": 28,
-    "drafted": 32,
-    "draftFiles": 40,
+    "open": 29,
+    "drafted": 31,
+    "draftFiles": 39,
     "staging": 2,
     "review": 0
   },
@@ -102,6 +102,15 @@
       "waitingFor": []
     },
     {
+      "number": 76451,
+      "title": "evaluate regular functions on differentiable families at an infinite place",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76451",
+      "head": "178435f6f313cd82620283b7762172b104470ed7",
+      "status": "queued",
+      "dependentDrafts": 7,
+      "waitingFor": []
+    },
+    {
       "number": 76888,
       "title": "deduce irreducibility and admissibility of the factors of a joint external tensor product",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76888",
@@ -138,12 +147,21 @@
       "waitingFor": []
     },
     {
-      "number": 76451,
-      "title": "evaluate regular functions on differentiable families at an infinite place",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76451",
-      "head": "178435f6f313cd82620283b7762172b104470ed7",
-      "status": "pending",
-      "dependentDrafts": 7,
+      "number": 77428,
+      "title": "choose Borel representatives for the unramified Satake test",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/77428",
+      "head": "f1edad20f44ee4bd5ad4e38aa656b1557a4bbf2c",
+      "status": "queued",
+      "dependentDrafts": 4,
+      "waitingFor": []
+    },
+    {
+      "number": 74331,
+      "title": "essentially square-integrable globalizations of compact-finite modules",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/74331",
+      "head": "65b9eb323be3ca931b94d1df34e0ede4f9138eda",
+      "status": "queued",
+      "dependentDrafts": 3,
       "waitingFor": []
     },
     {
@@ -188,7 +206,7 @@
       "title": "choose maximal tori at infinity and count both embedding labels",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/72155",
       "head": "f8b373ee7ba2ef41230875f5f3b01bebe4f37a8e",
-      "status": "prerequisite",
+      "status": "conflict",
       "dependentDrafts": 9,
       "waitingFor": [
         72374,
@@ -214,7 +232,7 @@
       "waitingFor": [],
       "localCheck": {
         "revision": "proposed",
-        "stagesPassed": 2,
+        "stagesPassed": 3,
         "stagesTotal": 9
       }
     },
@@ -420,32 +438,9 @@
       "status": "revision",
       "dependentDrafts": 0,
       "waitingFor": []
-    },
-    {
-      "number": 74331,
-      "title": "essentially square-integrable globalizations of compact-finite modules",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/74331",
-      "head": "d53867e9acd0e77c42706e399980ae6e7b05e1e8",
-      "status": "ci_attention",
-      "dependentDrafts": 3,
-      "waitingFor": []
     }
   ],
   "drafts": [
-    {
-      "name": "SatakeData",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "SatakeData",
-          "section": "3.1",
-          "description": "A Borel pair and a compatible hyperspecial subgroup",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Satake/Data.lean"
-        }
-      ],
-      "waitingFor": [],
-      "outstandingDependencies": 0
-    },
     {
       "name": "RealInduction",
       "status": "draft",
@@ -624,7 +619,7 @@
         }
       ],
       "waitingFor": [
-        "SatakeData",
+        77428,
         73843,
         76900
       ],
