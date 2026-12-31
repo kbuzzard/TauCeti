@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-31T01:02:35Z",
+  "generatedAt": "2026-12-31T01:12:43Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -40,9 +40,9 @@
   },
   "counts": {
     "merged": 81,
-    "open": 26,
-    "drafted": 36,
-    "draftFiles": 46,
+    "open": 27,
+    "drafted": 35,
+    "draftFiles": 45,
     "staging": 1,
     "review": 0
   },
@@ -115,6 +115,15 @@
       "title": "evaluate regular functions on differentiable families at an infinite place",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76451",
       "head": "0f925262149022b97c9f8857ed7682a1ec02dd96",
+      "status": "queued",
+      "dependentDrafts": 7,
+      "waitingFor": []
+    },
+    {
+      "number": 76678,
+      "title": "transport an infinitesimal weight between positive systems",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76678",
+      "head": "13da03dbb86596108284425cd71a080c490bc887",
       "status": "queued",
       "dependentDrafts": 7,
       "waitingFor": []
@@ -390,20 +399,6 @@
           "section": "1.1",
           "description": "Realize the absolute based root datum and its Galois action",
           "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/LanglandsDual/AbsoluteRootData.lean"
-        }
-      ],
-      "waitingFor": [],
-      "outstandingDependencies": 0
-    },
-    {
-      "name": "PositiveSystem",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "PositiveSystem",
-          "section": "2.2",
-          "description": "Test the shifted infinitesimal weight with any choice of positive roots",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/Lie/HighestWeight/CentralCharacter/Reductive/PositiveSystem.lean"
         }
       ],
       "waitingFor": [],
@@ -802,7 +797,7 @@
       "waitingFor": [
         72155,
         "ComplexTangent",
-        "PositiveSystem"
+        76678
       ],
       "outstandingDependencies": 7
     },
@@ -994,7 +989,7 @@
         "DualCocharacter",
         "InfinitesimalTransport",
         69016,
-        "PositiveSystem",
+        76678,
         68195,
         "RealLevi",
         74331,
