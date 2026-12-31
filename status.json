@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-31T03:10:08Z",
+  "generatedAt": "2026-12-31T03:47:18Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -29,14 +29,13 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [],
-    "workerScope": [
-      76705,
-      69029,
-      70140,
-      76451
+    "reviewCandidates": [
+      76436
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 76705,69029,70140,76451 --dry-run"
+    "workerScope": [
+      76436
+    ],
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 76436 --dry-run"
   },
   "counts": {
     "merged": 81,
@@ -44,7 +43,7 @@
     "drafted": 34,
     "draftFiles": 44,
     "staging": 1,
-    "review": 0
+    "review": 1
   },
   "mostDependedOn": [
     {
@@ -65,6 +64,24 @@
     }
   ],
   "open": [
+    {
+      "number": 76436,
+      "title": "characterize occurrence and compatibility of automorphic representations",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76436",
+      "head": "062d5b88bb233304ad5644b050c4f93cc32b1da2",
+      "selfTested": {
+        "head": "062d5b88bb233304ad5644b050c4f93cc32b1da2",
+        "base": "9a5cc9ccf8e5dc29d6fd1e212de824ac8db53632",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76436#issuecomment-8243369403"
+      },
+      "localCI": {
+        "base": "9a5cc9ccf8e5dc29d6fd1e212de824ac8db53632",
+        "head": "062d5b88bb233304ad5644b050c4f93cc32b1da2"
+      },
+      "status": "review",
+      "dependentDrafts": 6,
+      "waitingFor": []
+    },
     {
       "number": 76161,
       "title": "combine a Harish-Chandra module with a commuting representation on a tensor factor",
@@ -127,20 +144,6 @@
       "status": "queued",
       "dependentDrafts": 7,
       "waitingFor": []
-    },
-    {
-      "number": 76436,
-      "title": "characterize occurrence and compatibility of automorphic representations",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76436",
-      "head": "062d5b88bb233304ad5644b050c4f93cc32b1da2",
-      "status": "queued",
-      "dependentDrafts": 6,
-      "waitingFor": [],
-      "localCheck": {
-        "revision": "published",
-        "stagesPassed": 3,
-        "stagesTotal": 9
-      }
     },
     {
       "number": 76562,
@@ -290,7 +293,7 @@
       "waitingFor": [],
       "localCheck": {
         "revision": "proposed",
-        "stagesPassed": 2,
+        "stagesPassed": 4,
         "stagesTotal": 9
       }
     },
@@ -1775,9 +1778,9 @@
     }
   ],
   "selfTested": {
-    "total": 19,
+    "total": 20,
     "merged": 9,
-    "open": 10,
+    "open": 11,
     "staging": 1
   }
 }
