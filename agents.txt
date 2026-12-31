@@ -1,6 +1,6 @@
 Algebraic reciprocity for number fields · Buzzard–Gee Conjecture 3.2.1
 LanglandsConjectures.LAlgebraicReciprocity
-Snapshot 2026-12-31T10:28:40Z
+Snapshot 2026-12-31T10:48:34Z
 https://kbuzzard.github.io/TauCeti/
 
 All the code for the statement is written. We need reviewers for existing PRs.
@@ -11,10 +11,10 @@ https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd
 https://arxiv.org/pdf/1009.0785#page=18
 
 For members of the Tau Ceti GitHub review team only
-No PR is flagged as ready for review. These targets are still waiting for CI.
+These PRs are ready for review. Each passed hosted CI or the full checks locally.
 The following single-round dry run restricts work to listed PRs and to review.
 It does not post a review. Run with your own authorised reviewer account.
-tauceti work --github --no-forgejo --only review --pr 69029,70140,76451,76678 --dry-run
+tauceti work --github --no-forgejo --only review --pr 69029 --dry-run
 For an actual review, inspect the choice, then remove only --dry-run. This can
 post a review. A worker may skip any PR, including one claimed by a peer.
 Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
@@ -22,9 +22,6 @@ Do not replace them with --roadmap-only or run a general worker.
 
 PRs in scope at the snapshot time
 #69029  https://github.com/TauCetiProject/TauCeti/pull/69029  86ccbda9b4c88e8cf5e7f5508ed76bb58ec0c1dc  Zariski density of the real points of the Deligne torus
-#70140  https://github.com/TauCetiProject/TauCeti/pull/70140  e456e093438c75cf76ba050ecf2a41e14d433ecd  extend cocharacter conjugacy classes along a scalar algebra
-#76451  https://github.com/TauCetiProject/TauCeti/pull/76451  0f925262149022b97c9f8857ed7682a1ec02dd96  evaluate regular functions on differentiable families at an infinite place
-#76678  https://github.com/TauCetiProject/TauCeti/pull/76678  13da03dbb86596108284425cd71a080c490bc887  transport an infinitesimal weight between positive systems
 
 Progress from Tau Ceti main
 38ecd6e11b535a4ee1ec5b05e4ee2c1908dacd99

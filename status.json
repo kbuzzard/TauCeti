@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-31T10:28:40Z",
+  "generatedAt": "2026-12-31T10:48:34Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -29,14 +29,13 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [],
-    "workerScope": [
-      69029,
-      70140,
-      76451,
-      76678
+    "reviewCandidates": [
+      69029
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 69029,70140,76451,76678 --dry-run"
+    "workerScope": [
+      69029
+    ],
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 69029 --dry-run"
   },
   "counts": {
     "merged": 82,
@@ -44,7 +43,7 @@
     "drafted": 32,
     "draftFiles": 40,
     "staging": 1,
-    "review": 0
+    "review": 1
   },
   "mostDependedOn": [
     {
@@ -66,6 +65,15 @@
   ],
   "open": [
     {
+      "number": 69029,
+      "title": "Zariski density of the real points of the Deligne torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/69029",
+      "head": "86ccbda9b4c88e8cf5e7f5508ed76bb58ec0c1dc",
+      "status": "review",
+      "dependentDrafts": 7,
+      "waitingFor": []
+    },
+    {
       "number": 72412,
       "title": "Hecke triples for the integral points of smooth models",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/72412",
@@ -81,15 +89,6 @@
       },
       "status": "staging",
       "dependentDrafts": 5,
-      "waitingFor": []
-    },
-    {
-      "number": 69029,
-      "title": "Zariski density of the real points of the Deligne torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/69029",
-      "head": "86ccbda9b4c88e8cf5e7f5508ed76bb58ec0c1dc",
-      "status": "building",
-      "dependentDrafts": 7,
       "waitingFor": []
     },
     {
@@ -310,12 +309,7 @@
       },
       "status": "revision",
       "dependentDrafts": 11,
-      "waitingFor": [],
-      "localCheck": {
-        "revision": "proposed",
-        "stagesPassed": 4,
-        "stagesTotal": 9
-      }
+      "waitingFor": []
     },
     {
       "number": 67937,
