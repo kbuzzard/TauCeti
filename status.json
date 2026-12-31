@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-31T15:47:13Z",
+  "generatedAt": "2026-12-31T16:39:11Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -29,14 +29,13 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [],
-    "workerScope": [
-      76678,
-      76562,
-      76888,
-      70280
+    "reviewCandidates": [
+      76678
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 76678,76562,76888,70280 --dry-run"
+    "workerScope": [
+      76678
+    ],
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 76678 --dry-run"
   },
   "counts": {
     "merged": 82,
@@ -44,7 +43,7 @@
     "drafted": 32,
     "draftFiles": 40,
     "staging": 2,
-    "review": 0
+    "review": 1
   },
   "mostDependedOn": [
     {
@@ -65,6 +64,24 @@
     }
   ],
   "open": [
+    {
+      "number": 76678,
+      "title": "transport an infinitesimal weight between positive systems",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76678",
+      "head": "13da03dbb86596108284425cd71a080c490bc887",
+      "selfTested": {
+        "head": "13da03dbb86596108284425cd71a080c490bc887",
+        "base": "27ba1c4f01c2a84d4bc04dd21a7fd3d6e0176c4d",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76678#issuecomment-8259784406"
+      },
+      "localCI": {
+        "base": "27ba1c4f01c2a84d4bc04dd21a7fd3d6e0176c4d",
+        "head": "13da03dbb86596108284425cd71a080c490bc887"
+      },
+      "status": "review",
+      "dependentDrafts": 7,
+      "waitingFor": []
+    },
     {
       "number": 72412,
       "title": "Hecke triples for the integral points of smooth models",
@@ -93,26 +110,21 @@
       "waitingFor": []
     },
     {
-      "number": 76678,
-      "title": "transport an infinitesimal weight between positive systems",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76678",
-      "head": "13da03dbb86596108284425cd71a080c490bc887",
-      "status": "queued",
-      "dependentDrafts": 7,
-      "waitingFor": [],
-      "localCheck": {
-        "revision": "published",
-        "stagesPassed": 2,
-        "stagesTotal": 9
-      }
-    },
-    {
       "number": 76562,
       "title": "identify the pair of a finite product of real Lie groups",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76562",
       "head": "178c938a3f376cc783e33984351e2737d2c0c73e",
-      "status": "queued",
+      "status": "building",
       "dependentDrafts": 6,
+      "waitingFor": []
+    },
+    {
+      "number": 74331,
+      "title": "essentially square-integrable globalizations of compact-finite modules",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/74331",
+      "head": "d53867e9acd0e77c42706e399980ae6e7b05e1e8",
+      "status": "building",
+      "dependentDrafts": 3,
       "waitingFor": []
     },
     {
@@ -152,12 +164,21 @@
       "waitingFor": []
     },
     {
-      "number": 74331,
-      "title": "essentially square-integrable globalizations of compact-finite modules",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/74331",
-      "head": "d53867e9acd0e77c42706e399980ae6e7b05e1e8",
-      "status": "queued",
-      "dependentDrafts": 3,
+      "number": 67893,
+      "title": "continuous sections of semidirect products up to conjugacy",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/67893",
+      "head": "1aeade5889c6952d9a22e2082747e977852f1c5a",
+      "selfTested": {
+        "head": "1aeade5889c6952d9a22e2082747e977852f1c5a",
+        "base": "27ba1c4f01c2a84d4bc04dd21a7fd3d6e0176c4d",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/67893#issuecomment-8230999976"
+      },
+      "localCI": {
+        "base": "27ba1c4f01c2a84d4bc04dd21a7fd3d6e0176c4d",
+        "head": "1aeade5889c6952d9a22e2082747e977852f1c5a"
+      },
+      "status": "pending",
+      "dependentDrafts": 16,
       "waitingFor": []
     },
     {
@@ -225,24 +246,6 @@
       },
       "status": "revision",
       "dependentDrafts": 18,
-      "waitingFor": []
-    },
-    {
-      "number": 67893,
-      "title": "continuous sections of semidirect products up to conjugacy",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/67893",
-      "head": "57b895c3836d725b2bfa87ede47e0196fa61d0fb",
-      "selfTested": {
-        "head": "57b895c3836d725b2bfa87ede47e0196fa61d0fb",
-        "base": "571c0ae0966a4886be692407840c9d911769ec27",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/67893#issuecomment-8230999976"
-      },
-      "localCI": {
-        "base": "571c0ae0966a4886be692407840c9d911769ec27",
-        "head": "57b895c3836d725b2bfa87ede47e0196fa61d0fb"
-      },
-      "status": "revision",
-      "dependentDrafts": 16,
       "waitingFor": [],
       "localCheck": {
         "revision": "proposed",
@@ -338,7 +341,12 @@
       },
       "status": "revision",
       "dependentDrafts": 7,
-      "waitingFor": []
+      "waitingFor": [],
+      "localCheck": {
+        "revision": "proposed",
+        "stagesPassed": 2,
+        "stagesTotal": 9
+      }
     },
     {
       "number": 69029,
@@ -1758,9 +1766,9 @@
     }
   ],
   "selfTested": {
-    "total": 22,
+    "total": 23,
     "merged": 10,
-    "open": 12,
+    "open": 13,
     "staging": 1
   }
 }
