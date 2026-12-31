@@ -3,12 +3,12 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-31T16:53:10Z",
+  "generatedAt": "2026-12-31T17:04:02Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
   "goal": "State Conjecture 3.2.1 in Formal Conjectures with one import and every definition on Tau Ceti main.",
-  "main": "fedcf53fffc4d0a598a06ef65d394cff01247109",
+  "main": "20ae8a5501ee5723520886dcce0052971b6901a7",
   "mainOnlyVerified": false,
   "review": {
     "branch": "bg321",
@@ -29,21 +29,22 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [
-      76562
-    ],
+    "reviewCandidates": [],
     "workerScope": [
-      76562
+      70140,
+      76888,
+      70280,
+      73843
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 76562 --dry-run"
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 70140,76888,70280,73843 --dry-run"
   },
   "counts": {
-    "merged": 82,
-    "open": 29,
+    "merged": 83,
+    "open": 28,
     "drafted": 32,
     "draftFiles": 40,
-    "staging": 3,
-    "review": 1
+    "staging": 2,
+    "review": 0
   },
   "mostDependedOn": [
     {
@@ -65,15 +66,6 @@
   ],
   "open": [
     {
-      "number": 76562,
-      "title": "identify the pair of a finite product of real Lie groups",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76562",
-      "head": "178c938a3f376cc783e33984351e2737d2c0c73e",
-      "status": "review",
-      "dependentDrafts": 6,
-      "waitingFor": []
-    },
-    {
       "number": 76678,
       "title": "transport an infinitesimal weight between positive systems",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76678",
@@ -89,24 +81,6 @@
       },
       "status": "staging",
       "dependentDrafts": 7,
-      "waitingFor": []
-    },
-    {
-      "number": 72412,
-      "title": "Hecke triples for the integral points of smooth models",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/72412",
-      "head": "568ab99af404a1528ab54f826dbd9ad8147e211b",
-      "selfTested": {
-        "head": "568ab99af404a1528ab54f826dbd9ad8147e211b",
-        "base": "571c0ae0966a4886be692407840c9d911769ec27",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/72412#issuecomment-8248565346"
-      },
-      "localCI": {
-        "base": "571c0ae0966a4886be692407840c9d911769ec27",
-        "head": "568ab99af404a1528ab54f826dbd9ad8147e211b"
-      },
-      "status": "staging",
-      "dependentDrafts": 5,
       "waitingFor": []
     },
     {
@@ -161,6 +135,15 @@
       "head": "45b25be771744d69a2d07e586e30d23ecd22454f",
       "status": "queued",
       "dependentDrafts": 4,
+      "waitingFor": []
+    },
+    {
+      "number": 76451,
+      "title": "evaluate regular functions on differentiable families at an infinite place",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76451",
+      "head": "178435f6f313cd82620283b7762172b104470ed7",
+      "status": "pending",
+      "dependentDrafts": 7,
       "waitingFor": []
     },
     {
@@ -358,15 +341,6 @@
       "waitingFor": []
     },
     {
-      "number": 76451,
-      "title": "evaluate regular functions on differentiable families at an infinite place",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76451",
-      "head": "0f925262149022b97c9f8857ed7682a1ec02dd96",
-      "status": "revision",
-      "dependentDrafts": 7,
-      "waitingFor": []
-    },
-    {
       "number": 76436,
       "title": "characterize occurrence and compatibility of automorphic representations",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76436",
@@ -380,6 +354,15 @@
         "base": "9a5cc9ccf8e5dc29d6fd1e212de824ac8db53632",
         "head": "062d5b88bb233304ad5644b050c4f93cc32b1da2"
       },
+      "status": "revision",
+      "dependentDrafts": 6,
+      "waitingFor": []
+    },
+    {
+      "number": 76562,
+      "title": "identify the pair of a finite product of real Lie groups",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76562",
+      "head": "178c938a3f376cc783e33984351e2737d2c0c73e",
       "status": "revision",
       "dependentDrafts": 6,
       "waitingFor": []
@@ -450,6 +433,20 @@
   ],
   "drafts": [
     {
+      "name": "SatakeData",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "SatakeData",
+          "section": "3.1",
+          "description": "A Borel pair and a compatible hyperspecial subgroup",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Satake/Data.lean"
+        }
+      ],
+      "waitingFor": [],
+      "outstandingDependencies": 0
+    },
+    {
       "name": "RealInduction",
       "status": "draft",
       "modules": [
@@ -462,22 +459,6 @@
       ],
       "waitingFor": [
         73173
-      ],
-      "outstandingDependencies": 1
-    },
-    {
-      "name": "SatakeData",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "SatakeData",
-          "section": "3.1",
-          "description": "A Borel pair and a compatible hyperspecial subgroup",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Satake/Data.lean"
-        }
-      ],
-      "waitingFor": [
-        72412
       ],
       "outstandingDependencies": 1
     },
@@ -632,22 +613,6 @@
       "outstandingDependencies": 3
     },
     {
-      "name": "TorusCoordinates",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "TorusCoordinates",
-          "section": "2.2",
-          "description": "Transport labelled characters and their differentials between coordinates",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/NumberTheory/NumberField/InfinitePlace/MaximalTorus/Transport.lean"
-        }
-      ],
-      "waitingFor": [
-        72155
-      ],
-      "outstandingDependencies": 3
-    },
-    {
       "name": "SatakeParameter",
       "status": "draft",
       "modules": [
@@ -663,7 +628,23 @@
         73843,
         76900
       ],
-      "outstandingDependencies": 4
+      "outstandingDependencies": 3
+    },
+    {
+      "name": "TorusCoordinates",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "TorusCoordinates",
+          "section": "2.2",
+          "description": "Transport labelled characters and their differentials between coordinates",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/NumberTheory/NumberField/InfinitePlace/MaximalTorus/Transport.lean"
+        }
+      ],
+      "waitingFor": [
+        72155
+      ],
+      "outstandingDependencies": 3
     },
     {
       "name": "BasedLevi",
@@ -867,7 +848,7 @@
         "GeometricTorus",
         "SatakeParameter"
       ],
-      "outstandingDependencies": 10
+      "outstandingDependencies": 9
     },
     {
       "name": "InfinitesimalTransport",
@@ -973,7 +954,7 @@
         "AbsoluteSatake",
         "UnramifiedAtPoint"
       ],
-      "outstandingDependencies": 22
+      "outstandingDependencies": 21
     },
     {
       "name": "RelativeDiscreteSeries",
@@ -1054,7 +1035,7 @@
         "UnramifiedComparison",
         "LocalAtPrime"
       ],
-      "outstandingDependencies": 59
+      "outstandingDependencies": 58
     }
   ],
   "merged": [
@@ -1141,6 +1122,19 @@
       "head": "c0922b421d2f52ca8d2bfbedd577a25adcae409c",
       "status": "merged",
       "commit": "745fd3243751a4dea19f862aec3df1cbb1e938ec"
+    },
+    {
+      "number": 72412,
+      "title": "Hecke triples for the integral points of smooth models",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/72412",
+      "head": "568ab99af404a1528ab54f826dbd9ad8147e211b",
+      "selfTested": {
+        "head": "568ab99af404a1528ab54f826dbd9ad8147e211b",
+        "base": "571c0ae0966a4886be692407840c9d911769ec27",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/72412#issuecomment-8248565346"
+      },
+      "status": "merged",
+      "commit": "4160a12bced2e9551a0347090d1d08cbd9534213"
     },
     {
       "number": 72292,
@@ -1767,8 +1761,8 @@
   ],
   "selfTested": {
     "total": 23,
-    "merged": 10,
-    "open": 13,
-    "staging": 2
+    "merged": 11,
+    "open": 12,
+    "staging": 1
   }
 }
