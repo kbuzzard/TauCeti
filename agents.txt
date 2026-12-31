@@ -1,6 +1,6 @@
 Algebraic reciprocity for number fields · Buzzard–Gee Conjecture 3.2.1
 LanglandsConjectures.LAlgebraicReciprocity
-Snapshot 2026-12-31T06:55:05Z
+Snapshot 2026-12-31T07:15:59Z
 https://kbuzzard.github.io/TauCeti/
 
 All the code for the statement is written. We need reviewers for existing PRs.
@@ -11,10 +11,10 @@ https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd
 https://arxiv.org/pdf/1009.0785#page=18
 
 For members of the Tau Ceti GitHub review team only
-No PR is flagged as ready for review. These targets are still waiting for CI.
+These PRs are ready for review. Each passed hosted CI or the full checks locally.
 The following single-round dry run restricts work to listed PRs and to review.
 It does not post a review. Run with your own authorised reviewer account.
-tauceti work --github --no-forgejo --only review --pr 76705,69029,70140,76451 --dry-run
+tauceti work --github --no-forgejo --only review --pr 76705 --dry-run
 For an actual review, inspect the choice, then remove only --dry-run. This can
 post a review. A worker may skip any PR, including one claimed by a peer.
 Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
@@ -22,9 +22,6 @@ Do not replace them with --roadmap-only or run a general worker.
 
 PRs in scope at the snapshot time
 #76705  https://github.com/TauCetiProject/TauCeti/pull/76705  160f61e4180985e71348f77a15011541a1c1291f  Realize the absolute based root datum and its Galois action
-#69029  https://github.com/TauCetiProject/TauCeti/pull/69029  86ccbda9b4c88e8cf5e7f5508ed76bb58ec0c1dc  Zariski density of the real points of the Deligne torus
-#70140  https://github.com/TauCetiProject/TauCeti/pull/70140  e456e093438c75cf76ba050ecf2a41e14d433ecd  extend cocharacter conjugacy classes along a scalar algebra
-#76451  https://github.com/TauCetiProject/TauCeti/pull/76451  0f925262149022b97c9f8857ed7682a1ec02dd96  evaluate regular functions on differentiable families at an infinite place
 
 Progress from Tau Ceti main
 27ba1c4f01c2a84d4bc04dd21a7fd3d6e0176c4d
