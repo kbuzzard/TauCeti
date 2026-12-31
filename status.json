@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-31T10:06:55Z",
+  "generatedAt": "2026-12-31T10:28:40Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -88,7 +88,7 @@
       "title": "Zariski density of the real points of the Deligne torus",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/69029",
       "head": "86ccbda9b4c88e8cf5e7f5508ed76bb58ec0c1dc",
-      "status": "queued",
+      "status": "building",
       "dependentDrafts": 7,
       "waitingFor": []
     },
@@ -313,7 +313,7 @@
       "waitingFor": [],
       "localCheck": {
         "revision": "proposed",
-        "stagesPassed": 3,
+        "stagesPassed": 4,
         "stagesTotal": 9
       }
     },
