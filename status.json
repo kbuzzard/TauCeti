@@ -3,12 +3,12 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-31T09:36:17Z",
+  "generatedAt": "2026-12-31T10:06:55Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
   "goal": "State Conjecture 3.2.1 in Formal Conjectures with one import and every definition on Tau Ceti main.",
-  "main": "27ba1c4f01c2a84d4bc04dd21a7fd3d6e0176c4d",
+  "main": "38ecd6e11b535a4ee1ec5b05e4ee2c1908dacd99",
   "mainOnlyVerified": false,
   "review": {
     "branch": "bg321",
@@ -287,7 +287,12 @@
       },
       "status": "revision",
       "dependentDrafts": 16,
-      "waitingFor": []
+      "waitingFor": [],
+      "localCheck": {
+        "revision": "proposed",
+        "stagesPassed": 2,
+        "stagesTotal": 9
+      }
     },
     {
       "number": 76312,
@@ -308,7 +313,7 @@
       "waitingFor": [],
       "localCheck": {
         "revision": "proposed",
-        "stagesPassed": 2,
+        "stagesPassed": 3,
         "stagesTotal": 9
       }
     },
@@ -334,24 +339,19 @@
       "number": 72374,
       "title": "evaluate sums and products over the embeddings at an infinite place",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/72374",
-      "head": "5c259a391b88ba1bb7f05f47abfcf08b88d1e953",
+      "head": "1b7128a82682c81e1d4f59641d79a6f2f0280723",
       "selfTested": {
-        "head": "5c259a391b88ba1bb7f05f47abfcf08b88d1e953",
-        "base": "addc90d241877d5c6b91cbe09b4d502bc85bd91c",
+        "head": "1b7128a82682c81e1d4f59641d79a6f2f0280723",
+        "base": "571c0ae0966a4886be692407840c9d911769ec27",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/72374#issuecomment-8240478074"
       },
       "localCI": {
-        "base": "addc90d241877d5c6b91cbe09b4d502bc85bd91c",
-        "head": "5c259a391b88ba1bb7f05f47abfcf08b88d1e953"
+        "base": "571c0ae0966a4886be692407840c9d911769ec27",
+        "head": "1b7128a82682c81e1d4f59641d79a6f2f0280723"
       },
       "status": "revision",
       "dependentDrafts": 9,
-      "waitingFor": [],
-      "localCheck": {
-        "revision": "proposed",
-        "stagesPassed": 4,
-        "stagesTotal": 9
-      }
+      "waitingFor": []
     },
     {
       "number": 76331,

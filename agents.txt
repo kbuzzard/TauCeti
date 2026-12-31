@@ -1,6 +1,6 @@
 Algebraic reciprocity for number fields · Buzzard–Gee Conjecture 3.2.1
 LanglandsConjectures.LAlgebraicReciprocity
-Snapshot 2026-12-31T09:36:17Z
+Snapshot 2026-12-31T10:06:55Z
 https://kbuzzard.github.io/TauCeti/
 
 All the code for the statement is written. We need reviewers for existing PRs.
@@ -27,7 +27,7 @@ PRs in scope at the snapshot time
 #76678  https://github.com/TauCetiProject/TauCeti/pull/76678  13da03dbb86596108284425cd71a080c490bc887  transport an infinitesimal weight between positive systems
 
 Progress from Tau Ceti main
-27ba1c4f01c2a84d4bc04dd21a7fd3d6e0176c4d
+38ecd6e11b535a4ee1ec5b05e4ee2c1908dacd99
 82 merged, 29 open, 32 draft changes.
 The arrays open, merged and drafts in status.json describe existing work.
 A draft is a planned submission. It is not an invitation to reimplement it.
