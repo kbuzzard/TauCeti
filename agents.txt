@@ -1,6 +1,6 @@
 Algebraic reciprocity for number fields · Buzzard–Gee Conjecture 3.2.1
 LanglandsConjectures.LAlgebraicReciprocity
-Snapshot 2026-12-31T11:21:49Z
+Snapshot 2026-12-31T11:28:43Z
 https://kbuzzard.github.io/TauCeti/
 
 All the code for the statement is written. We need reviewers for existing PRs.
@@ -14,14 +14,14 @@ For members of the Tau Ceti GitHub review team only
 These PRs are ready for review. Each passed hosted CI or the full checks locally.
 The following single-round dry run restricts work to listed PRs and to review.
 It does not post a review. Run with your own authorised reviewer account.
-tauceti work --github --no-forgejo --only review --pr 68924 --dry-run
+tauceti work --github --no-forgejo --only review --pr 70140 --dry-run
 For an actual review, inspect the choice, then remove only --dry-run. This can
 post a review. A worker may skip any PR, including one claimed by a peer.
 Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
 Do not replace them with --roadmap-only or run a general worker.
 
 PRs in scope at the snapshot time
-#68924  https://github.com/TauCetiProject/TauCeti/pull/68924  76141a5f9299411a5da34dcfa36860987ebab848  construct the algebraic determinant character of a finite free comodule
+#70140  https://github.com/TauCetiProject/TauCeti/pull/70140  e456e093438c75cf76ba050ecf2a41e14d433ecd  extend cocharacter conjugacy classes along a scalar algebra
 
 Progress from Tau Ceti main
 38ecd6e11b535a4ee1ec5b05e4ee2c1908dacd99

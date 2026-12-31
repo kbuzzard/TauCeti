@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-31T11:21:49Z",
+  "generatedAt": "2026-12-31T11:28:43Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -30,12 +30,12 @@
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
     "reviewCandidates": [
-      68924
+      70140
     ],
     "workerScope": [
-      68924
+      70140
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 68924 --dry-run"
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 70140 --dry-run"
   },
   "counts": {
     "merged": 82,
@@ -65,12 +65,12 @@
   ],
   "open": [
     {
-      "number": 68924,
-      "title": "construct the algebraic determinant character of a finite free comodule",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/68924",
-      "head": "76141a5f9299411a5da34dcfa36860987ebab848",
+      "number": 70140,
+      "title": "extend cocharacter conjugacy classes along a scalar algebra",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/70140",
+      "head": "e456e093438c75cf76ba050ecf2a41e14d433ecd",
       "status": "review",
-      "dependentDrafts": 0,
+      "dependentDrafts": 7,
       "waitingFor": []
     },
     {
@@ -89,15 +89,6 @@
       },
       "status": "staging",
       "dependentDrafts": 5,
-      "waitingFor": []
-    },
-    {
-      "number": 70140,
-      "title": "extend cocharacter conjugacy classes along a scalar algebra",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/70140",
-      "head": "e456e093438c75cf76ba050ecf2a41e14d433ecd",
-      "status": "building",
-      "dependentDrafts": 7,
       "waitingFor": []
     },
     {
@@ -140,7 +131,7 @@
       "number": 70280,
       "title": "transport characters of conjugate diagonalizable subgroups",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/70280",
-      "head": "2e3fd8111d6f9af365e9d6a05d387439f3209ee6",
+      "head": "62fcb211c626adee9020da9453e7de286fccad4b",
       "status": "queued",
       "dependentDrafts": 5,
       "waitingFor": []
@@ -435,6 +426,15 @@
       },
       "status": "revision",
       "dependentDrafts": 3,
+      "waitingFor": []
+    },
+    {
+      "number": 68924,
+      "title": "construct the algebraic determinant character of a finite free comodule",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/68924",
+      "head": "76141a5f9299411a5da34dcfa36860987ebab848",
+      "status": "revision",
+      "dependentDrafts": 0,
       "waitingFor": []
     }
   ],
