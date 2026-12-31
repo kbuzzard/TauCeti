@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-31T15:44:02Z",
+  "generatedAt": "2026-12-31T15:47:13Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -43,7 +43,7 @@
     "open": 29,
     "drafted": 32,
     "draftFiles": 40,
-    "staging": 1,
+    "staging": 2,
     "review": 0
   },
   "mostDependedOn": [
@@ -81,6 +81,15 @@
       },
       "status": "staging",
       "dependentDrafts": 5,
+      "waitingFor": []
+    },
+    {
+      "number": 73173,
+      "title": "the half modulus of a real parabolic from its adjoint action",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/73173",
+      "head": "95a5f7ffe5ca4038387abe8b0046e350b73473b2",
+      "status": "staging",
+      "dependentDrafts": 3,
       "waitingFor": []
     },
     {
@@ -158,15 +167,6 @@
       "head": "4b8a32faef03de2cfa826722321e540d43f25cf4",
       "status": "pending",
       "dependentDrafts": 4,
-      "waitingFor": []
-    },
-    {
-      "number": 73173,
-      "title": "the half modulus of a real parabolic from its adjoint action",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/73173",
-      "head": "95a5f7ffe5ca4038387abe8b0046e350b73473b2",
-      "status": "pending",
-      "dependentDrafts": 3,
       "waitingFor": []
     },
     {
@@ -442,6 +442,22 @@
   ],
   "drafts": [
     {
+      "name": "RealInduction",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "RealInduction",
+          "section": "4.2",
+          "description": "Normalize real parabolic induction by the adjoint determinant on the unipotent radical",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/RealInduction.lean"
+        }
+      ],
+      "waitingFor": [
+        73173
+      ],
+      "outstandingDependencies": 1
+    },
+    {
       "name": "SatakeData",
       "status": "draft",
       "modules": [
@@ -486,22 +502,6 @@
       ],
       "waitingFor": [
         67893
-      ],
-      "outstandingDependencies": 1
-    },
-    {
-      "name": "RealInduction",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "RealInduction",
-          "section": "4.2",
-          "description": "Normalize real parabolic induction by the adjoint determinant on the unipotent radical",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/RealInduction.lean"
-        }
-      ],
-      "waitingFor": [
-        73173
       ],
       "outstandingDependencies": 1
     },
