@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-31T00:47:12Z",
+  "generatedAt": "2026-12-31T00:51:02Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -47,12 +47,12 @@
   },
   "mostDependedOn": [
     {
-      "number": 69650,
-      "dependentDrafts": 19
-    },
-    {
       "number": 67893,
       "dependentDrafts": 16
+    },
+    {
+      "number": 69650,
+      "dependentDrafts": 14
     },
     {
       "number": 76312,
@@ -267,7 +267,7 @@
         "head": "d04d5f48d20fa699a8457f266a101cb31f4da8e1"
       },
       "status": "revision",
-      "dependentDrafts": 19,
+      "dependentDrafts": 14,
       "waitingFor": []
     },
     {
@@ -381,6 +381,20 @@
   ],
   "drafts": [
     {
+      "name": "AbsoluteRootData",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "AbsoluteRootData",
+          "section": "1.1",
+          "description": "Realize the absolute based root datum and its Galois action",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/LanglandsDual/AbsoluteRootData.lean"
+        }
+      ],
+      "waitingFor": [],
+      "outstandingDependencies": 0
+    },
+    {
       "name": "PositiveSystem",
       "status": "draft",
       "modules": [
@@ -417,22 +431,6 @@
       "outstandingDependencies": 1
     },
     {
-      "name": "AbsoluteRootData",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "AbsoluteRootData",
-          "section": "1.1",
-          "description": "Realize the absolute based root datum and its Galois action",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/LanglandsDual/AbsoluteRootData.lean"
-        }
-      ],
-      "waitingFor": [
-        69650
-      ],
-      "outstandingDependencies": 1
-    },
-    {
       "name": "AdjointDeterminant",
       "status": "draft",
       "modules": [
@@ -451,6 +449,22 @@
       ],
       "waitingFor": [
         68924
+      ],
+      "outstandingDependencies": 1
+    },
+    {
+      "name": "GeometricBorel",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "GeometricBorel",
+          "section": "3.2",
+          "description": "Transport the Borel subgroup with the torus under a change of embedding",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/LanglandsDual/AbsoluteRootData/Borel.lean"
+        }
+      ],
+      "waitingFor": [
+        "AbsoluteRootData"
       ],
       "outstandingDependencies": 1
     },
@@ -591,22 +605,6 @@
       "outstandingDependencies": 2
     },
     {
-      "name": "GeometricBorel",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "GeometricBorel",
-          "section": "3.2",
-          "description": "Transport the Borel subgroup with the torus under a change of embedding",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/LanglandsDual/AbsoluteRootData/Borel.lean"
-        }
-      ],
-      "waitingFor": [
-        "AbsoluteRootData"
-      ],
-      "outstandingDependencies": 2
-    },
-    {
       "name": "DualGroup",
       "status": "draft",
       "modules": [
@@ -631,7 +629,8 @@
       ],
       "waitingFor": [
         "AbsoluteRootData",
-        67893
+        67893,
+        69650
       ],
       "outstandingDependencies": 3
     },
@@ -683,7 +682,7 @@
         76389,
         76312
       ],
-      "outstandingDependencies": 5
+      "outstandingDependencies": 4
     },
     {
       "name": "ParameterTest",
@@ -878,7 +877,7 @@
         "TorusCoordinates",
         70280
       ],
-      "outstandingDependencies": 11
+      "outstandingDependencies": 10
     },
     {
       "name": "AbsoluteSatake",
@@ -895,7 +894,7 @@
         "GeometricTorus",
         "SatakeParameter"
       ],
-      "outstandingDependencies": 12
+      "outstandingDependencies": 11
     },
     {
       "name": "ParameterComparison",
