@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-31T07:33:16Z",
+  "generatedAt": "2026-12-31T08:16:29Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -29,14 +29,13 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [],
-    "workerScope": [
-      69029,
-      70140,
-      76451,
-      76678
+    "reviewCandidates": [
+      72412
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 69029,70140,76451,76678 --dry-run"
+    "workerScope": [
+      72412
+    ],
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 72412 --dry-run"
   },
   "counts": {
     "merged": 82,
@@ -44,7 +43,7 @@
     "drafted": 34,
     "draftFiles": 44,
     "staging": 0,
-    "review": 0
+    "review": 1
   },
   "mostDependedOn": [
     {
@@ -65,6 +64,24 @@
     }
   ],
   "open": [
+    {
+      "number": 72412,
+      "title": "Hecke triples for the integral points of smooth models",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/72412",
+      "head": "568ab99af404a1528ab54f826dbd9ad8147e211b",
+      "selfTested": {
+        "head": "568ab99af404a1528ab54f826dbd9ad8147e211b",
+        "base": "571c0ae0966a4886be692407840c9d911769ec27",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/72412#issuecomment-8248565346"
+      },
+      "localCI": {
+        "base": "571c0ae0966a4886be692407840c9d911769ec27",
+        "head": "568ab99af404a1528ab54f826dbd9ad8147e211b"
+      },
+      "status": "review",
+      "dependentDrafts": 5,
+      "waitingFor": []
+    },
     {
       "number": 69029,
       "title": "Zariski density of the real points of the Deligne torus",
@@ -136,20 +153,6 @@
       "status": "queued",
       "dependentDrafts": 5,
       "waitingFor": []
-    },
-    {
-      "number": 72412,
-      "title": "Hecke triples for the integral points of smooth models",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/72412",
-      "head": "568ab99af404a1528ab54f826dbd9ad8147e211b",
-      "status": "queued",
-      "dependentDrafts": 5,
-      "waitingFor": [],
-      "localCheck": {
-        "revision": "published",
-        "stagesPassed": 3,
-        "stagesTotal": 9
-      }
     },
     {
       "number": 73457,
@@ -1777,9 +1780,9 @@
     }
   ],
   "selfTested": {
-    "total": 21,
+    "total": 22,
     "merged": 10,
-    "open": 11,
+    "open": 12,
     "staging": 0
   }
 }
