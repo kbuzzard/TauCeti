@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-31T08:26:01Z",
+  "generatedAt": "2026-12-31T09:21:08Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -40,9 +40,9 @@
   },
   "counts": {
     "merged": 82,
-    "open": 27,
-    "drafted": 34,
-    "draftFiles": 44,
+    "open": 28,
+    "drafted": 33,
+    "draftFiles": 42,
     "staging": 1,
     "review": 0
   },
@@ -129,12 +129,12 @@
       "waitingFor": []
     },
     {
-      "number": 68924,
-      "title": "construct the algebraic determinant character of a finite free comodule",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/68924",
-      "head": "76141a5f9299411a5da34dcfa36860987ebab848",
+      "number": 76888,
+      "title": "deduce irreducibility and admissibility of the factors of a joint external tensor product",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76888",
+      "head": "3db142d8837f01990437fb58168a0b12b6fd0da8",
       "status": "queued",
-      "dependentDrafts": 5,
+      "dependentDrafts": 6,
       "waitingFor": []
     },
     {
@@ -198,6 +198,15 @@
       "head": "d53867e9acd0e77c42706e399980ae6e7b05e1e8",
       "status": "queued",
       "dependentDrafts": 3,
+      "waitingFor": []
+    },
+    {
+      "number": 68924,
+      "title": "construct the algebraic determinant character of a finite free comodule",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/68924",
+      "head": "76141a5f9299411a5da34dcfa36860987ebab848",
+      "status": "queued",
+      "dependentDrafts": 0,
       "waitingFor": []
     },
     {
@@ -287,7 +296,12 @@
       },
       "status": "revision",
       "dependentDrafts": 11,
-      "waitingFor": []
+      "waitingFor": [],
+      "localCheck": {
+        "revision": "proposed",
+        "stagesPassed": 2,
+        "stagesTotal": 9
+      }
     },
     {
       "number": 67937,
@@ -326,7 +340,7 @@
       "waitingFor": [],
       "localCheck": {
         "revision": "proposed",
-        "stagesPassed": 2,
+        "stagesPassed": 3,
         "stagesTotal": 9
       }
     },
@@ -423,20 +437,20 @@
   ],
   "drafts": [
     {
-      "name": "Irreducible",
+      "name": "AdjointDeterminant",
       "status": "draft",
       "modules": [
         {
-          "name": "Irreducible",
-          "section": "2.1",
-          "description": "Irreducibility of the finite and infinite factors",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/GKModule/ExternalTensor/Irreducible.lean"
+          "name": "AdjointDeterminant",
+          "section": "3.1",
+          "description": "Adjoint determinant on the kernel and its absolute value at finite places",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/Tangent/Adjoint/Determinant.lean"
         },
         {
-          "name": "Admissible",
-          "section": "2.1",
-          "description": "Admissibility of the factors of a joint action",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/GKModule/ExternalTensor/Admissible.lean"
+          "name": "AdjointModulus",
+          "section": "3.1",
+          "description": "The positive square root of the adjoint modulus",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/NumberTheory/LocalField/AdjointModulus.lean"
         }
       ],
       "waitingFor": [],
@@ -455,28 +469,6 @@
       ],
       "waitingFor": [
         72412
-      ],
-      "outstandingDependencies": 1
-    },
-    {
-      "name": "AdjointDeterminant",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "AdjointDeterminant",
-          "section": "3.1",
-          "description": "Adjoint determinant on the kernel and its absolute value at finite places",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/Tangent/Adjoint/Determinant.lean"
-        },
-        {
-          "name": "AdjointModulus",
-          "section": "3.1",
-          "description": "The positive square root of the adjoint modulus",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/NumberTheory/LocalField/AdjointModulus.lean"
-        }
-      ],
-      "waitingFor": [
-        68924
       ],
       "outstandingDependencies": 1
     },
@@ -663,6 +655,24 @@
       "outstandingDependencies": 3
     },
     {
+      "name": "SatakeParameter",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "SatakeParameter",
+          "section": "3.1",
+          "description": "Normalized Satake parameters of a local representation",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Satake/Parameter.lean"
+        }
+      ],
+      "waitingFor": [
+        "SatakeData",
+        73843,
+        "AdjointDeterminant"
+      ],
+      "outstandingDependencies": 4
+    },
+    {
       "name": "BasedLevi",
       "status": "draft",
       "modules": [
@@ -695,24 +705,6 @@
         76312
       ],
       "outstandingDependencies": 4
-    },
-    {
-      "name": "SatakeParameter",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "SatakeParameter",
-          "section": "3.1",
-          "description": "Normalized Satake parameters of a local representation",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Satake/Parameter.lean"
-        }
-      ],
-      "waitingFor": [
-        "SatakeData",
-        73843,
-        "AdjointDeterminant"
-      ],
-      "outstandingDependencies": 5
     },
     {
       "name": "ParameterTest",
@@ -774,7 +766,7 @@
       ],
       "waitingFor": [
         76436,
-        "Irreducible",
+        76888,
         66963,
         "RestrictedIrreducible",
         76331,
@@ -868,6 +860,23 @@
       "outstandingDependencies": 9
     },
     {
+      "name": "AbsoluteSatake",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "AbsoluteSatake",
+          "section": "3.2",
+          "description": "Identify the local Borel pair and transport the Satake point",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Satake/Absolute.lean"
+        }
+      ],
+      "waitingFor": [
+        "GeometricTorus",
+        "SatakeParameter"
+      ],
+      "outstandingDependencies": 10
+    },
+    {
       "name": "InfinitesimalTransport",
       "status": "draft",
       "modules": [
@@ -890,23 +899,6 @@
         70280
       ],
       "outstandingDependencies": 10
-    },
-    {
-      "name": "AbsoluteSatake",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "AbsoluteSatake",
-          "section": "3.2",
-          "description": "Identify the local Borel pair and transport the Satake point",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Satake/Absolute.lean"
-        }
-      ],
-      "waitingFor": [
-        "GeometricTorus",
-        "SatakeParameter"
-      ],
-      "outstandingDependencies": 11
     },
     {
       "name": "ParameterComparison",
@@ -988,7 +980,7 @@
         "AbsoluteSatake",
         "UnramifiedAtPoint"
       ],
-      "outstandingDependencies": 23
+      "outstandingDependencies": 22
     },
     {
       "name": "RelativeDiscreteSeries",
@@ -1069,7 +1061,7 @@
         "UnramifiedComparison",
         "LocalAtPrime"
       ],
-      "outstandingDependencies": 60
+      "outstandingDependencies": 59
     }
   ],
   "merged": [
