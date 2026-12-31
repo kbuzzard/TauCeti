@@ -1,6 +1,6 @@
 Algebraic reciprocity for number fields · Buzzard–Gee Conjecture 3.2.1
 LanglandsConjectures.LAlgebraicReciprocity
-Snapshot 2026-12-31T01:41:21Z
+Snapshot 2026-12-31T02:33:54Z
 https://kbuzzard.github.io/TauCeti/
 
 All the code for the statement is written. We need reviewers for existing PRs.
@@ -14,21 +14,21 @@ For members of the Tau Ceti GitHub review team only
 No PR is flagged as ready for review. These targets are still waiting for CI.
 The following single-round dry run restricts work to listed PRs and to review.
 It does not post a review. Run with your own authorised reviewer account.
-tauceti work --github --no-forgejo --only review --pr 69029,70140,76451,76678 --dry-run
+tauceti work --github --no-forgejo --only review --pr 76705,69029,70140,76451 --dry-run
 For an actual review, inspect the choice, then remove only --dry-run. This can
 post a review. A worker may skip any PR, including one claimed by a peer.
 Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
 Do not replace them with --roadmap-only or run a general worker.
 
 PRs in scope at the snapshot time
+#76705  https://github.com/TauCetiProject/TauCeti/pull/76705  160f61e4180985e71348f77a15011541a1c1291f  Realize the absolute based root datum and its Galois action
 #69029  https://github.com/TauCetiProject/TauCeti/pull/69029  86ccbda9b4c88e8cf5e7f5508ed76bb58ec0c1dc  Zariski density of the real points of the Deligne torus
 #70140  https://github.com/TauCetiProject/TauCeti/pull/70140  e456e093438c75cf76ba050ecf2a41e14d433ecd  extend cocharacter conjugacy classes along a scalar algebra
 #76451  https://github.com/TauCetiProject/TauCeti/pull/76451  0f925262149022b97c9f8857ed7682a1ec02dd96  evaluate regular functions on differentiable families at an infinite place
-#76678  https://github.com/TauCetiProject/TauCeti/pull/76678  13da03dbb86596108284425cd71a080c490bc887  transport an infinitesimal weight between positive systems
 
 Progress from Tau Ceti main
 9a5cc9ccf8e5dc29d6fd1e212de824ac8db53632
-81 merged, 27 open, 35 draft changes.
+81 merged, 28 open, 34 draft changes.
 The arrays open, merged and drafts in status.json describe existing work.
 A draft is a planned submission. It is not an invitation to reimplement it.
 https://kbuzzard.github.io/TauCeti/status.json
