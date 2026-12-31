@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-31T00:39:56Z",
+  "generatedAt": "2026-12-31T00:47:12Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -29,14 +29,13 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [],
-    "workerScope": [
-      72374,
-      76389,
-      69029,
-      70140
+    "reviewCandidates": [
+      76389
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 72374,76389,69029,70140 --dry-run"
+    "workerScope": [
+      76389
+    ],
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 76389 --dry-run"
   },
   "counts": {
     "merged": 81,
@@ -44,7 +43,7 @@
     "drafted": 36,
     "draftFiles": 46,
     "staging": 1,
-    "review": 0
+    "review": 1
   },
   "mostDependedOn": [
     {
@@ -65,6 +64,24 @@
     }
   ],
   "open": [
+    {
+      "number": 76389,
+      "title": "test semilinear identities on points of a split maximal torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76389",
+      "head": "b33a8091951584abad39c7f3e264576ed4d74f28",
+      "selfTested": {
+        "head": "b33a8091951584abad39c7f3e264576ed4d74f28",
+        "base": "301569e5a4701de7424ab19826b61b2d1971270b",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76389#issuecomment-8239555215"
+      },
+      "localCI": {
+        "base": "301569e5a4701de7424ab19826b61b2d1971270b",
+        "head": "b33a8091951584abad39c7f3e264576ed4d74f28"
+      },
+      "status": "review",
+      "dependentDrafts": 8,
+      "waitingFor": []
+    },
     {
       "number": 76161,
       "title": "combine a Harish-Chandra module with a commuting representation on a tensor factor",
@@ -90,21 +107,6 @@
       "head": "5c259a391b88ba1bb7f05f47abfcf08b88d1e953",
       "status": "queued",
       "dependentDrafts": 9,
-      "waitingFor": []
-    },
-    {
-      "number": 76389,
-      "title": "test semilinear identities on points of a split maximal torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76389",
-      "head": "b33a8091951584abad39c7f3e264576ed4d74f28",
-      "localRequest": {
-        "head": "b33a8091951584abad39c7f3e264576ed4d74f28",
-        "base": "301569e5a4701de7424ab19826b61b2d1971270b",
-        "request": "https://github.com/TauCetiProject/TauCeti/pull/76389#issuecomment-8239555215",
-        "job": "https://github.com/TauCetiProject/TauCeti/actions/runs/52872148121/job/163680000035"
-      },
-      "status": "queued",
-      "dependentDrafts": 8,
       "waitingFor": []
     },
     {
@@ -1755,9 +1757,9 @@
     }
   ],
   "selfTested": {
-    "total": 17,
+    "total": 18,
     "merged": 9,
-    "open": 8,
+    "open": 9,
     "staging": 1
   }
 }
