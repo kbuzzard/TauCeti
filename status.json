@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-31T07:15:59Z",
+  "generatedAt": "2026-12-31T07:33:16Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -29,13 +29,14 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [
-      76705
-    ],
+    "reviewCandidates": [],
     "workerScope": [
-      76705
+      69029,
+      70140,
+      76451,
+      76678
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 76705 --dry-run"
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 69029,70140,76451,76678 --dry-run"
   },
   "counts": {
     "merged": 82,
@@ -43,7 +44,7 @@
     "drafted": 34,
     "draftFiles": 44,
     "staging": 0,
-    "review": 1
+    "review": 0
   },
   "mostDependedOn": [
     {
@@ -64,24 +65,6 @@
     }
   ],
   "open": [
-    {
-      "number": 76705,
-      "title": "Realize the absolute based root datum and its Galois action",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76705",
-      "head": "160f61e4180985e71348f77a15011541a1c1291f",
-      "selfTested": {
-        "head": "160f61e4180985e71348f77a15011541a1c1291f",
-        "base": "9a5cc9ccf8e5dc29d6fd1e212de824ac8db53632",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76705#issuecomment-8247329230"
-      },
-      "localCI": {
-        "base": "9a5cc9ccf8e5dc29d6fd1e212de824ac8db53632",
-        "head": "160f61e4180985e71348f77a15011541a1c1291f"
-      },
-      "status": "review",
-      "dependentDrafts": 18,
-      "waitingFor": []
-    },
     {
       "number": 69029,
       "title": "Zariski density of the real points of the Deligne torus",
@@ -164,7 +147,7 @@
       "waitingFor": [],
       "localCheck": {
         "revision": "published",
-        "stagesPassed": 2,
+        "stagesPassed": 3,
         "stagesTotal": 9
       }
     },
@@ -249,6 +232,24 @@
       ]
     },
     {
+      "number": 76705,
+      "title": "Realize the absolute based root datum and its Galois action",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76705",
+      "head": "160f61e4180985e71348f77a15011541a1c1291f",
+      "selfTested": {
+        "head": "160f61e4180985e71348f77a15011541a1c1291f",
+        "base": "9a5cc9ccf8e5dc29d6fd1e212de824ac8db53632",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76705#issuecomment-8247329230"
+      },
+      "localCI": {
+        "base": "9a5cc9ccf8e5dc29d6fd1e212de824ac8db53632",
+        "head": "160f61e4180985e71348f77a15011541a1c1291f"
+      },
+      "status": "revision",
+      "dependentDrafts": 18,
+      "waitingFor": []
+    },
+    {
       "number": 67893,
       "title": "continuous sections of semidirect products up to conjugacy",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/67893",
@@ -300,12 +301,7 @@
       },
       "status": "revision",
       "dependentDrafts": 9,
-      "waitingFor": [],
-      "localCheck": {
-        "revision": "proposed",
-        "stagesPassed": 2,
-        "stagesTotal": 9
-      }
+      "waitingFor": []
     },
     {
       "number": 72374,
@@ -323,7 +319,12 @@
       },
       "status": "revision",
       "dependentDrafts": 9,
-      "waitingFor": []
+      "waitingFor": [],
+      "localCheck": {
+        "revision": "proposed",
+        "stagesPassed": 2,
+        "stagesTotal": 9
+      }
     },
     {
       "number": 76331,
