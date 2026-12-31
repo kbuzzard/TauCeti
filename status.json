@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-31T02:45:39Z",
+  "generatedAt": "2026-12-31T02:55:24Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -224,6 +224,24 @@
       "waitingFor": []
     },
     {
+      "number": 69650,
+      "title": "characterize actions factoring through a finite Galois level",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/69650",
+      "head": "92cdd96e4a6b6156b9447c3f3f9c0d084a2f988e",
+      "selfTested": {
+        "head": "92cdd96e4a6b6156b9447c3f3f9c0d084a2f988e",
+        "base": "9a5cc9ccf8e5dc29d6fd1e212de824ac8db53632",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/69650#issuecomment-8192044462"
+      },
+      "localCI": {
+        "base": "9a5cc9ccf8e5dc29d6fd1e212de824ac8db53632",
+        "head": "92cdd96e4a6b6156b9447c3f3f9c0d084a2f988e"
+      },
+      "status": "pending",
+      "dependentDrafts": 14,
+      "waitingFor": []
+    },
+    {
       "number": 72155,
       "title": "choose maximal tori at infinity and count both embedding labels",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/72155",
@@ -252,29 +270,6 @@
       "status": "revision",
       "dependentDrafts": 16,
       "waitingFor": []
-    },
-    {
-      "number": 69650,
-      "title": "characterize actions factoring through a finite Galois level",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/69650",
-      "head": "d04d5f48d20fa699a8457f266a101cb31f4da8e1",
-      "selfTested": {
-        "head": "d04d5f48d20fa699a8457f266a101cb31f4da8e1",
-        "base": "addc90d241877d5c6b91cbe09b4d502bc85bd91c",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/69650#issuecomment-8192044462"
-      },
-      "localCI": {
-        "base": "addc90d241877d5c6b91cbe09b4d502bc85bd91c",
-        "head": "d04d5f48d20fa699a8457f266a101cb31f4da8e1"
-      },
-      "status": "revision",
-      "dependentDrafts": 14,
-      "waitingFor": [],
-      "localCheck": {
-        "revision": "proposed",
-        "stagesPassed": 4,
-        "stagesTotal": 9
-      }
     },
     {
       "number": 76312,
