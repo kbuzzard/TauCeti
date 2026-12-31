@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-31T08:16:29Z",
+  "generatedAt": "2026-12-31T08:26:01Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -29,21 +29,22 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [
-      72412
-    ],
+    "reviewCandidates": [],
     "workerScope": [
-      72412
+      69029,
+      70140,
+      76451,
+      76678
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 72412 --dry-run"
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 69029,70140,76451,76678 --dry-run"
   },
   "counts": {
     "merged": 82,
     "open": 27,
     "drafted": 34,
     "draftFiles": 44,
-    "staging": 0,
-    "review": 1
+    "staging": 1,
+    "review": 0
   },
   "mostDependedOn": [
     {
@@ -78,7 +79,7 @@
         "base": "571c0ae0966a4886be692407840c9d911769ec27",
         "head": "568ab99af404a1528ab54f826dbd9ad8147e211b"
       },
-      "status": "review",
+      "status": "staging",
       "dependentDrafts": 5,
       "waitingFor": []
     },
@@ -442,6 +443,22 @@
       "outstandingDependencies": 0
     },
     {
+      "name": "SatakeData",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "SatakeData",
+          "section": "3.1",
+          "description": "A Borel pair and a compatible hyperspecial subgroup",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Satake/Data.lean"
+        }
+      ],
+      "waitingFor": [
+        72412
+      ],
+      "outstandingDependencies": 1
+    },
+    {
       "name": "AdjointDeterminant",
       "status": "draft",
       "modules": [
@@ -546,22 +563,6 @@
       ],
       "waitingFor": [
         66963
-      ],
-      "outstandingDependencies": 1
-    },
-    {
-      "name": "SatakeData",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "SatakeData",
-          "section": "3.1",
-          "description": "A Borel pair and a compatible hyperspecial subgroup",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Satake/Data.lean"
-        }
-      ],
-      "waitingFor": [
-        72412
       ],
       "outstandingDependencies": 1
     },
@@ -696,23 +697,6 @@
       "outstandingDependencies": 4
     },
     {
-      "name": "ParameterTest",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "ParameterTest",
-          "section": "5.1",
-          "description": "Faithful linear tests and finite models for a Galois section",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/LinearTest.lean"
-        }
-      ],
-      "waitingFor": [
-        "LinearLift",
-        "DualGroup"
-      ],
-      "outstandingDependencies": 5
-    },
-    {
       "name": "SatakeParameter",
       "status": "draft",
       "modules": [
@@ -727,6 +711,23 @@
         "SatakeData",
         73843,
         "AdjointDeterminant"
+      ],
+      "outstandingDependencies": 5
+    },
+    {
+      "name": "ParameterTest",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "ParameterTest",
+          "section": "5.1",
+          "description": "Faithful linear tests and finite models for a Galois section",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/LinearTest.lean"
+        }
+      ],
+      "waitingFor": [
+        "LinearLift",
+        "DualGroup"
       ],
       "outstandingDependencies": 5
     },
@@ -1783,6 +1784,6 @@
     "total": 22,
     "merged": 10,
     "open": 12,
-    "staging": 0
+    "staging": 1
   }
 }
