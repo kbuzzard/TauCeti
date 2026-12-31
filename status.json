@@ -3,7 +3,7 @@
   "project": "Algebraic reciprocity for number fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-31T06:17:56Z",
+  "generatedAt": "2026-12-31T06:36:00Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -93,7 +93,7 @@
       "waitingFor": [],
       "localCheck": {
         "revision": "published",
-        "stagesPassed": 2,
+        "stagesPassed": 3,
         "stagesTotal": 9
       }
     },
@@ -379,24 +379,19 @@
       "number": 66963,
       "title": "intertwiners and changes of reference for restricted tensor products",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/66963",
-      "head": "fbb7b2499e576f63e594345bafd6e17564f57586",
+      "head": "3e9e7ee64c4220efce0cdb847213b082f9d4018f",
       "selfTested": {
-        "head": "fbb7b2499e576f63e594345bafd6e17564f57586",
-        "base": "301569e5a4701de7424ab19826b61b2d1971270b",
+        "head": "3e9e7ee64c4220efce0cdb847213b082f9d4018f",
+        "base": "9a5cc9ccf8e5dc29d6fd1e212de824ac8db53632",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/66963#issuecomment-8238027129"
       },
       "localCI": {
-        "base": "301569e5a4701de7424ab19826b61b2d1971270b",
-        "head": "fbb7b2499e576f63e594345bafd6e17564f57586"
+        "base": "9a5cc9ccf8e5dc29d6fd1e212de824ac8db53632",
+        "head": "3e9e7ee64c4220efce0cdb847213b082f9d4018f"
       },
       "status": "revision",
       "dependentDrafts": 7,
-      "waitingFor": [],
-      "localCheck": {
-        "revision": "proposed",
-        "stagesPassed": 4,
-        "stagesTotal": 9
-      }
+      "waitingFor": []
     },
     {
       "number": 76436,
