@@ -3,7 +3,7 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2027-01-01T19:19:02Z",
+  "generatedAt": "2027-01-01T19:42:07Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -30,12 +30,14 @@
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
     "reviewCandidates": [
-      77428
+      76705,
+      72374
     ],
     "workerScope": [
-      77428
+      76705,
+      72374
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 77428 --dry-run",
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 76705,72374 --dry-run",
     "scope": "reciprocity"
   },
   "counts": {
@@ -44,7 +46,7 @@
     "drafted": 30,
     "draftFiles": 38,
     "staging": 5,
-    "review": 1
+    "review": 2
   },
   "mostDependedOn": [
     {
@@ -56,31 +58,49 @@
       "dependentDrafts": 16
     },
     {
-      "number": 69650,
-      "dependentDrafts": 14
-    },
-    {
       "number": 76312,
       "dependentDrafts": 11
+    },
+    {
+      "number": 67937,
+      "dependentDrafts": 9
     }
   ],
   "open": [
     {
-      "number": 77428,
-      "title": "choose Borel representatives for the unramified Satake test",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/77428",
-      "head": "840a861de3255e0f2fd7e7709248c0af495ac0cc",
+      "number": 76705,
+      "title": "Realize the absolute based root datum and its Galois action",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76705",
+      "head": "58e4880cdb192127cd5df687479ab8208db595ce",
       "selfTested": {
-        "head": "840a861de3255e0f2fd7e7709248c0af495ac0cc",
+        "head": "58e4880cdb192127cd5df687479ab8208db595ce",
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/77428#issuecomment-8287787278"
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76705#issuecomment-8247329230"
       },
       "localCI": {
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "840a861de3255e0f2fd7e7709248c0af495ac0cc"
+        "head": "58e4880cdb192127cd5df687479ab8208db595ce"
       },
       "status": "review",
-      "dependentDrafts": 4,
+      "dependentDrafts": 18,
+      "waitingFor": []
+    },
+    {
+      "number": 72374,
+      "title": "evaluate sums and products over the embeddings at an infinite place",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/72374",
+      "head": "3b67121c8c82618bf3f01944defb57adc4a3f6c8",
+      "selfTested": {
+        "head": "3b67121c8c82618bf3f01944defb57adc4a3f6c8",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/72374#issuecomment-8240478074"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "3b67121c8c82618bf3f01944defb57adc4a3f6c8"
+      },
+      "status": "review",
+      "dependentDrafts": 9,
       "waitingFor": []
     },
     {
@@ -156,6 +176,24 @@
       "waitingFor": []
     },
     {
+      "number": 78241,
+      "title": "Normalize real parabolic induction by the adjoint determinant on the unipotent radical",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/78241",
+      "head": "a6de2e729c36b91d7c6e5457b386732f84ba598e",
+      "selfTested": {
+        "head": "a6de2e729c36b91d7c6e5457b386732f84ba598e",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/78241#issuecomment-8286887393"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "a6de2e729c36b91d7c6e5457b386732f84ba598e"
+      },
+      "status": "pending",
+      "dependentDrafts": 2,
+      "waitingFor": []
+    },
+    {
       "number": 67937,
       "title": "differentiate the character lattice of a split torus",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/67937",
@@ -198,60 +236,6 @@
         72374,
         67937
       ]
-    },
-    {
-      "number": 76705,
-      "title": "Realize the absolute based root datum and its Galois action",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76705",
-      "head": "8924eb816e9fd21a496663ec5247b700fce4f15c",
-      "selfTested": {
-        "head": "8924eb816e9fd21a496663ec5247b700fce4f15c",
-        "base": "13666476219fa64669236471f7eee9801bf018c9",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76705#issuecomment-8247329230"
-      },
-      "localCI": {
-        "base": "13666476219fa64669236471f7eee9801bf018c9",
-        "head": "8924eb816e9fd21a496663ec5247b700fce4f15c"
-      },
-      "status": "revision",
-      "dependentDrafts": 18,
-      "waitingFor": []
-    },
-    {
-      "number": 69650,
-      "title": "characterize actions factoring through a finite Galois level",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/69650",
-      "head": "72b2c5286a6574c8d1a56e162f651440b8cc2814",
-      "selfTested": {
-        "head": "72b2c5286a6574c8d1a56e162f651440b8cc2814",
-        "base": "13666476219fa64669236471f7eee9801bf018c9",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/69650#issuecomment-8192044462"
-      },
-      "localCI": {
-        "base": "13666476219fa64669236471f7eee9801bf018c9",
-        "head": "72b2c5286a6574c8d1a56e162f651440b8cc2814"
-      },
-      "status": "revision",
-      "dependentDrafts": 14,
-      "waitingFor": []
-    },
-    {
-      "number": 72374,
-      "title": "evaluate sums and products over the embeddings at an infinite place",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/72374",
-      "head": "1b7128a82682c81e1d4f59641d79a6f2f0280723",
-      "selfTested": {
-        "head": "1b7128a82682c81e1d4f59641d79a6f2f0280723",
-        "base": "571c0ae0966a4886be692407840c9d911769ec27",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/72374#issuecomment-8240478074"
-      },
-      "localCI": {
-        "base": "571c0ae0966a4886be692407840c9d911769ec27",
-        "head": "1b7128a82682c81e1d4f59641d79a6f2f0280723"
-      },
-      "status": "revision",
-      "dependentDrafts": 9,
-      "waitingFor": []
     },
     {
       "number": 76312,
@@ -434,6 +418,24 @@
       "waitingFor": []
     },
     {
+      "number": 77428,
+      "title": "choose Borel representatives for the unramified Satake test",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/77428",
+      "head": "840a861de3255e0f2fd7e7709248c0af495ac0cc",
+      "selfTested": {
+        "head": "840a861de3255e0f2fd7e7709248c0af495ac0cc",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/77428#issuecomment-8287787278"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "840a861de3255e0f2fd7e7709248c0af495ac0cc"
+      },
+      "status": "revision",
+      "dependentDrafts": 4,
+      "waitingFor": []
+    },
+    {
       "number": 68195,
       "title": "real radical characters and the action of central signs",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/68195",
@@ -461,24 +463,6 @@
       "waitingFor": []
     },
     {
-      "number": 78241,
-      "title": "Normalize real parabolic induction by the adjoint determinant on the unipotent radical",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/78241",
-      "head": "b0df685153b7626becf8f03f12726e3c03a324fb",
-      "selfTested": {
-        "head": "b0df685153b7626becf8f03f12726e3c03a324fb",
-        "base": "13666476219fa64669236471f7eee9801bf018c9",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/78241#issuecomment-8286887393"
-      },
-      "localCI": {
-        "base": "13666476219fa64669236471f7eee9801bf018c9",
-        "head": "b0df685153b7626becf8f03f12726e3c03a324fb"
-      },
-      "status": "revision",
-      "dependentDrafts": 2,
-      "waitingFor": []
-    },
-    {
       "number": 68924,
       "title": "construct the algebraic determinant character of a finite free comodule",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/68924",
@@ -491,6 +475,24 @@
       "localCI": {
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
         "head": "45b6a4cf934d8892b1f954e208510cf5a53f9b22"
+      },
+      "status": "revision",
+      "dependentDrafts": 0,
+      "waitingFor": []
+    },
+    {
+      "number": 69650,
+      "title": "characterize actions factoring through a finite Galois level",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/69650",
+      "head": "72b2c5286a6574c8d1a56e162f651440b8cc2814",
+      "selfTested": {
+        "head": "72b2c5286a6574c8d1a56e162f651440b8cc2814",
+        "base": "13666476219fa64669236471f7eee9801bf018c9",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/69650#issuecomment-8192044462"
+      },
+      "localCI": {
+        "base": "13666476219fa64669236471f7eee9801bf018c9",
+        "head": "72b2c5286a6574c8d1a56e162f651440b8cc2814"
       },
       "status": "revision",
       "dependentDrafts": 0,
@@ -602,23 +604,6 @@
       "outstandingDependencies": 2
     },
     {
-      "name": "ComplexTangent",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "ComplexTangent",
-          "section": "2.2",
-          "description": "Compare tangent vectors in each embedding at infinity",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Automorphic/ComplexTangent.lean"
-        }
-      ],
-      "waitingFor": [
-        76451,
-        76331
-      ],
-      "outstandingDependencies": 2
-    },
-    {
       "name": "DualGroup",
       "status": "draft",
       "modules": [
@@ -643,8 +628,40 @@
       ],
       "waitingFor": [
         76705,
-        67893,
-        69650
+        67893
+      ],
+      "outstandingDependencies": 2
+    },
+    {
+      "name": "ComplexTangent",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "ComplexTangent",
+          "section": "2.2",
+          "description": "Compare tangent vectors in each embedding at infinity",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Automorphic/ComplexTangent.lean"
+        }
+      ],
+      "waitingFor": [
+        76451,
+        76331
+      ],
+      "outstandingDependencies": 2
+    },
+    {
+      "name": "BasedLevi",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "BasedLevi",
+          "section": "4.2",
+          "description": "Identify based Levis and project inducing exponents to the split centre",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/Algebra/AlgebraicGroup/LanglandsDual/BasedLevi.lean"
+        }
+      ],
+      "waitingFor": [
+        "DualGroup"
       ],
       "outstandingDependencies": 3
     },
@@ -683,17 +700,18 @@
       "outstandingDependencies": 3
     },
     {
-      "name": "BasedLevi",
+      "name": "ParameterTest",
       "status": "draft",
       "modules": [
         {
-          "name": "BasedLevi",
-          "section": "4.2",
-          "description": "Identify based Levis and project inducing exponents to the split centre",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/Algebra/AlgebraicGroup/LanglandsDual/BasedLevi.lean"
+          "name": "ParameterTest",
+          "section": "5.1",
+          "description": "Faithful linear tests and finite models for a Galois section",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/LinearTest.lean"
         }
       ],
       "waitingFor": [
+        "LinearLift",
         "DualGroup"
       ],
       "outstandingDependencies": 4
@@ -717,23 +735,6 @@
       "outstandingDependencies": 4
     },
     {
-      "name": "ParameterTest",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "ParameterTest",
-          "section": "5.1",
-          "description": "Faithful linear tests and finite models for a Galois section",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/LinearTest.lean"
-        }
-      ],
-      "waitingFor": [
-        "LinearLift",
-        "DualGroup"
-      ],
-      "outstandingDependencies": 5
-    },
-    {
       "name": "RealParameter",
       "status": "draft",
       "modules": [
@@ -748,7 +749,7 @@
         "RealRestrictionConjugation",
         "DualGroup"
       ],
-      "outstandingDependencies": 6
+      "outstandingDependencies": 5
     },
     {
       "name": "DualCocharacter",
@@ -765,6 +766,22 @@
         "DualGroup",
         76312,
         70140
+      ],
+      "outstandingDependencies": 5
+    },
+    {
+      "name": "RealComparison",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "RealComparison",
+          "section": "4.2",
+          "description": "Compare real Weil involutions with Galois sections",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/RealComparison.lean"
+        }
+      ],
+      "waitingFor": [
+        "RealParameter"
       ],
       "outstandingDependencies": 6
     },
@@ -819,22 +836,6 @@
       "outstandingDependencies": 6
     },
     {
-      "name": "RealComparison",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "RealComparison",
-          "section": "4.2",
-          "description": "Compare real Weil involutions with Galois sections",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/RealComparison.lean"
-        }
-      ],
-      "waitingFor": [
-        "RealParameter"
-      ],
-      "outstandingDependencies": 7
-    },
-    {
       "name": "RealLevi",
       "status": "draft",
       "modules": [
@@ -849,7 +850,7 @@
         73180,
         "RealParameter"
       ],
-      "outstandingDependencies": 8
+      "outstandingDependencies": 7
     },
     {
       "name": "CartanTorus",
@@ -931,7 +932,7 @@
         "FramedLabelledWeight",
         "DualCocharacter"
       ],
-      "outstandingDependencies": 12
+      "outstandingDependencies": 11
     },
     {
       "name": "LocalAtPrime",
@@ -953,7 +954,7 @@
       "waitingFor": [
         "ParameterComparison"
       ],
-      "outstandingDependencies": 13
+      "outstandingDependencies": 12
     },
     {
       "name": "LAlgebraic",
@@ -989,7 +990,7 @@
         "AbsoluteSatake",
         "UnramifiedAtPoint"
       ],
-      "outstandingDependencies": 21
+      "outstandingDependencies": 20
     },
     {
       "name": "RelativeDiscreteSeries",
@@ -1011,7 +1012,7 @@
         74331,
         67937
       ],
-      "outstandingDependencies": 24
+      "outstandingDependencies": 23
     },
     {
       "name": "AbovePrime",
@@ -1030,7 +1031,7 @@
         "LocalAtPrime",
         "InfinitesimalTransport"
       ],
-      "outstandingDependencies": 35
+      "outstandingDependencies": 34
     },
     {
       "name": "RealPacket",
@@ -1050,7 +1051,7 @@
         78241,
         "RelativeDiscreteSeries"
       ],
-      "outstandingDependencies": 39
+      "outstandingDependencies": 38
     },
     {
       "name": "Association",
@@ -1069,7 +1070,7 @@
         "UnramifiedComparison",
         "LocalAtPrime"
       ],
-      "outstandingDependencies": 56
+      "outstandingDependencies": 55
     }
   ],
   "merged": [
@@ -1839,7 +1840,8 @@
         "kind": "review",
         "policy": "All the code is written. We need reviewers of existing Tau Ceti PRs. Do not start new implementations.",
         "workerScope": [
-          77428
+          76705,
+          72374
         ],
         "guide": "https://kbuzzard.github.io/TauCeti/#worker"
       },

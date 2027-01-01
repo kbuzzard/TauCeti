@@ -1,6 +1,6 @@
 Stating reciprocity and functoriality for global fields
 https://kbuzzard.github.io/TauCeti/
-Snapshot 2027-01-01T19:19:02Z · Tau Ceti main 390dc8c59edece4d42cf9ae8e2f84dad640013c3
+Snapshot 2027-01-01T19:42:07Z · Tau Ceti main 390dc8c59edece4d42cf9ae8e2f84dad640013c3
 
 Three accepted roadmap contributions. Choose one of the three routes below.
 The PR counts, dependencies, statement and review command refer only to route 1.
@@ -22,14 +22,15 @@ For members of the Tau Ceti GitHub review team only
 These PRs are ready for review. Each passed hosted CI or the full checks locally.
 The following single-round dry run restricts work to listed PRs and to review.
 It does not post a review. Run with your own authorised reviewer account.
-tauceti work --github --no-forgejo --only review --pr 77428 --dry-run
+tauceti work --github --no-forgejo --only review --pr 76705,72374 --dry-run
 For an actual review, inspect the choice, then remove only --dry-run. This can
 post a review. A worker may skip any PR, including one claimed by a peer.
 Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
 Do not replace them with --roadmap-only or run a general worker.
 
 PRs in scope at the snapshot time
-#77428  https://github.com/TauCetiProject/TauCeti/pull/77428  840a861de3255e0f2fd7e7709248c0af495ac0cc  choose Borel representatives for the unramified Satake test
+#76705  https://github.com/TauCetiProject/TauCeti/pull/76705  58e4880cdb192127cd5df687479ab8208db595ce  Realize the absolute based root datum and its Galois action
+#72374  https://github.com/TauCetiProject/TauCeti/pull/72374  3b67121c8c82618bf3f01944defb57adc4a3f6c8  evaluate sums and products over the embeddings at an infinite place
 
 Progress from Tau Ceti main
 390dc8c59edece4d42cf9ae8e2f84dad640013c3
