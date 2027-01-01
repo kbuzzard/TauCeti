@@ -3,7 +3,7 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2027-01-01T21:47:46Z",
+  "generatedAt": "2027-01-01T22:05:41Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -170,21 +170,21 @@
       "waitingFor": []
     },
     {
-      "number": 67937,
-      "title": "differentiate the character lattice of a split torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/67937",
-      "head": "4a863d746c1137932cbae26f0f8cee916c82a719",
+      "number": 66963,
+      "title": "intertwiners and changes of reference for restricted tensor products",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/66963",
+      "head": "d3547e1ab2fed2a640bc5cb2094b0b96acf9e106",
       "selfTested": {
-        "head": "4a863d746c1137932cbae26f0f8cee916c82a719",
+        "head": "d3547e1ab2fed2a640bc5cb2094b0b96acf9e106",
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/67937#issuecomment-8238014695"
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/66963#issuecomment-8238027129"
       },
       "localCI": {
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "4a863d746c1137932cbae26f0f8cee916c82a719"
+        "head": "d3547e1ab2fed2a640bc5cb2094b0b96acf9e106"
       },
       "status": "pending",
-      "dependentDrafts": 9,
+      "dependentDrafts": 7,
       "waitingFor": []
     },
     {
@@ -221,18 +221,36 @@
       "number": 76705,
       "title": "Realize the absolute based root datum and its Galois action",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76705",
-      "head": "db2a0146b936cc8596f64282978a57182a4f3196",
+      "head": "3c4f8513bdf3f9d6e88f4f5ce6f5b15bf2eb4605",
       "selfTested": {
-        "head": "db2a0146b936cc8596f64282978a57182a4f3196",
+        "head": "3c4f8513bdf3f9d6e88f4f5ce6f5b15bf2eb4605",
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76705#issuecomment-8247329230"
       },
       "localCI": {
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "db2a0146b936cc8596f64282978a57182a4f3196"
+        "head": "3c4f8513bdf3f9d6e88f4f5ce6f5b15bf2eb4605"
       },
       "status": "revision",
       "dependentDrafts": 18,
+      "waitingFor": []
+    },
+    {
+      "number": 67937,
+      "title": "differentiate the character lattice of a split torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/67937",
+      "head": "4a863d746c1137932cbae26f0f8cee916c82a719",
+      "selfTested": {
+        "head": "4a863d746c1137932cbae26f0f8cee916c82a719",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/67937#issuecomment-8238014695"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "4a863d746c1137932cbae26f0f8cee916c82a719"
+      },
+      "status": "revision",
+      "dependentDrafts": 9,
       "waitingFor": []
     },
     {
@@ -275,15 +293,15 @@
       "number": 76389,
       "title": "test semilinear identities on points of a split maximal torus",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76389",
-      "head": "e0a7bf0e1d359b7eff134a2b982c758a9d112008",
+      "head": "7a4ff84a8963baaf80926638f90b39f38f38aac2",
       "selfTested": {
-        "head": "e0a7bf0e1d359b7eff134a2b982c758a9d112008",
+        "head": "7a4ff84a8963baaf80926638f90b39f38f38aac2",
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76389#issuecomment-8239555215"
       },
       "localCI": {
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "e0a7bf0e1d359b7eff134a2b982c758a9d112008"
+        "head": "7a4ff84a8963baaf80926638f90b39f38f38aac2"
       },
       "status": "revision",
       "dependentDrafts": 8,
@@ -302,24 +320,6 @@
       "localCI": {
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
         "head": "4149aec92c331f1543cb49eb218662329ec7bef3"
-      },
-      "status": "revision",
-      "dependentDrafts": 7,
-      "waitingFor": []
-    },
-    {
-      "number": 66963,
-      "title": "intertwiners and changes of reference for restricted tensor products",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/66963",
-      "head": "5ac25bd3a1311fcf4061ffead0106b021d515642",
-      "selfTested": {
-        "head": "5ac25bd3a1311fcf4061ffead0106b021d515642",
-        "base": "13666476219fa64669236471f7eee9801bf018c9",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/66963#issuecomment-8238027129"
-      },
-      "localCI": {
-        "base": "13666476219fa64669236471f7eee9801bf018c9",
-        "head": "5ac25bd3a1311fcf4061ffead0106b021d515642"
       },
       "status": "revision",
       "dependentDrafts": 7,
