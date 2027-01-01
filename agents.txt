@@ -1,6 +1,6 @@
 Stating reciprocity and functoriality for global fields
 https://kbuzzard.github.io/TauCeti/
-Snapshot 2027-01-01T21:20:20Z · Tau Ceti main 390dc8c59edece4d42cf9ae8e2f84dad640013c3
+Snapshot 2027-01-01T21:26:03Z · Tau Ceti main 390dc8c59edece4d42cf9ae8e2f84dad640013c3
 
 Three accepted roadmap contributions. Choose one of the three routes below.
 The PR counts, dependencies, statement and review command refer only to route 1.
@@ -19,7 +19,19 @@ https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d
 https://arxiv.org/pdf/1009.0785#page=18
 
 For members of the Tau Ceti GitHub review team only
-No PRs were identified for review at this check. Stop here and check back later.
+These PRs are ready for review. Each passed hosted CI or the full checks locally.
+The following single-round dry run restricts work to listed PRs and to review.
+It does not post a review. Run with your own authorised reviewer account.
+tauceti work --github --no-forgejo --only review --pr 76312,76451,77428 --dry-run
+For an actual review, inspect the choice, then remove only --dry-run. This can
+post a review. A worker may skip any PR, including one claimed by a peer.
+Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
+Do not replace them with --roadmap-only or run a general worker.
+
+PRs in scope at the snapshot time
+#76312  https://github.com/TauCetiProject/TauCeti/pull/76312  f772ad602eeaba58979bcf8ce329a7baff400aed  realize the Weyl action on dual cocharacters by conjugation
+#76451  https://github.com/TauCetiProject/TauCeti/pull/76451  4149aec92c331f1543cb49eb218662329ec7bef3  evaluate regular functions on differentiable families at an infinite place
+#77428  https://github.com/TauCetiProject/TauCeti/pull/77428  6945c6f591f0376c287283991dd1c1c822d3b7ac  choose Borel representatives for the unramified Satake test
 
 Progress from Tau Ceti main
 390dc8c59edece4d42cf9ae8e2f84dad640013c3

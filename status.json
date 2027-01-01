@@ -3,7 +3,7 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2027-01-01T21:20:20Z",
+  "generatedAt": "2027-01-01T21:26:03Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -29,9 +29,17 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [],
-    "workerScope": [],
-    "dryRun": null,
+    "reviewCandidates": [
+      76312,
+      76451,
+      77428
+    ],
+    "workerScope": [
+      76312,
+      76451,
+      77428
+    ],
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 76312,76451,77428 --dry-run",
     "scope": "reciprocity"
   },
   "counts": {
@@ -40,7 +48,7 @@
     "drafted": 30,
     "draftFiles": 38,
     "staging": 7,
-    "review": 0
+    "review": 3
   },
   "mostDependedOn": [
     {
@@ -61,6 +69,60 @@
     }
   ],
   "open": [
+    {
+      "number": 76312,
+      "title": "realize the Weyl action on dual cocharacters by conjugation",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76312",
+      "head": "f772ad602eeaba58979bcf8ce329a7baff400aed",
+      "selfTested": {
+        "head": "f772ad602eeaba58979bcf8ce329a7baff400aed",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76312#issuecomment-8231081273"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "f772ad602eeaba58979bcf8ce329a7baff400aed"
+      },
+      "status": "review",
+      "dependentDrafts": 11,
+      "waitingFor": []
+    },
+    {
+      "number": 76451,
+      "title": "evaluate regular functions on differentiable families at an infinite place",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76451",
+      "head": "4149aec92c331f1543cb49eb218662329ec7bef3",
+      "selfTested": {
+        "head": "4149aec92c331f1543cb49eb218662329ec7bef3",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76451#issuecomment-8287489278"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "4149aec92c331f1543cb49eb218662329ec7bef3"
+      },
+      "status": "review",
+      "dependentDrafts": 7,
+      "waitingFor": []
+    },
+    {
+      "number": 77428,
+      "title": "choose Borel representatives for the unramified Satake test",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/77428",
+      "head": "6945c6f591f0376c287283991dd1c1c822d3b7ac",
+      "selfTested": {
+        "head": "6945c6f591f0376c287283991dd1c1c822d3b7ac",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/77428#issuecomment-8287787278"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "6945c6f591f0376c287283991dd1c1c822d3b7ac"
+      },
+      "status": "review",
+      "dependentDrafts": 4,
+      "waitingFor": []
+    },
     {
       "number": 67893,
       "title": "continuous sections of semidirect products up to conjugacy",
@@ -170,60 +232,6 @@
       "waitingFor": []
     },
     {
-      "number": 76705,
-      "title": "Realize the absolute based root datum and its Galois action",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76705",
-      "head": "db2a0146b936cc8596f64282978a57182a4f3196",
-      "selfTested": {
-        "head": "db2a0146b936cc8596f64282978a57182a4f3196",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76705#issuecomment-8247329230"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "db2a0146b936cc8596f64282978a57182a4f3196"
-      },
-      "status": "pending",
-      "dependentDrafts": 18,
-      "waitingFor": []
-    },
-    {
-      "number": 76451,
-      "title": "evaluate regular functions on differentiable families at an infinite place",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76451",
-      "head": "4149aec92c331f1543cb49eb218662329ec7bef3",
-      "selfTested": {
-        "head": "4149aec92c331f1543cb49eb218662329ec7bef3",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76451#issuecomment-8287489278"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "4149aec92c331f1543cb49eb218662329ec7bef3"
-      },
-      "status": "pending",
-      "dependentDrafts": 7,
-      "waitingFor": []
-    },
-    {
-      "number": 77428,
-      "title": "choose Borel representatives for the unramified Satake test",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/77428",
-      "head": "6945c6f591f0376c287283991dd1c1c822d3b7ac",
-      "selfTested": {
-        "head": "6945c6f591f0376c287283991dd1c1c822d3b7ac",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/77428#issuecomment-8287787278"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "6945c6f591f0376c287283991dd1c1c822d3b7ac"
-      },
-      "status": "pending",
-      "dependentDrafts": 4,
-      "waitingFor": []
-    },
-    {
       "number": 73843,
       "title": "the valuation cocharacter of an unramified torus",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
@@ -254,6 +262,24 @@
       ]
     },
     {
+      "number": 76705,
+      "title": "Realize the absolute based root datum and its Galois action",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76705",
+      "head": "db2a0146b936cc8596f64282978a57182a4f3196",
+      "selfTested": {
+        "head": "db2a0146b936cc8596f64282978a57182a4f3196",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76705#issuecomment-8247329230"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "db2a0146b936cc8596f64282978a57182a4f3196"
+      },
+      "status": "revision",
+      "dependentDrafts": 18,
+      "waitingFor": []
+    },
+    {
       "number": 67937,
       "title": "differentiate the character lattice of a split torus",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/67937",
@@ -269,24 +295,6 @@
       },
       "status": "revision",
       "dependentDrafts": 9,
-      "waitingFor": []
-    },
-    {
-      "number": 76312,
-      "title": "realize the Weyl action on dual cocharacters by conjugation",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76312",
-      "head": "c7a21cb988e0cad1c4ad9a41d55807bf2a5a22c5",
-      "selfTested": {
-        "head": "c7a21cb988e0cad1c4ad9a41d55807bf2a5a22c5",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76312#issuecomment-8231081273"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "c7a21cb988e0cad1c4ad9a41d55807bf2a5a22c5"
-      },
-      "status": "revision",
-      "dependentDrafts": 11,
       "waitingFor": []
     },
     {
@@ -1837,7 +1845,11 @@
       "contribution": {
         "kind": "review",
         "policy": "All the code is written. We need reviewers of existing Tau Ceti PRs. Do not start new implementations.",
-        "workerScope": [],
+        "workerScope": [
+          76312,
+          76451,
+          77428
+        ],
         "guide": "https://kbuzzard.github.io/TauCeti/#worker"
       },
       "statement": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/LanglandsConjectures/LAlgebraicReciprocity.lean#L25-L30"
