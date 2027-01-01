@@ -3,7 +3,7 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2027-01-01T15:08:48Z",
+  "generatedAt": "2027-01-01T15:32:10Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -30,16 +30,18 @@
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
     "reviewCandidates": [],
-    "workerScope": [],
-    "dryRun": null,
+    "workerScope": [
+      78241
+    ],
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 78241 --dry-run",
     "scope": "reciprocity"
   },
   "counts": {
     "merged": 85,
-    "open": 27,
-    "drafted": 31,
-    "draftFiles": 39,
-    "staging": 2,
+    "open": 28,
+    "drafted": 30,
+    "draftFiles": 38,
+    "staging": 3,
     "review": 0
   },
   "mostDependedOn": [
@@ -62,6 +64,24 @@
   ],
   "open": [
     {
+      "number": 67893,
+      "title": "continuous sections of semidirect products up to conjugacy",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/67893",
+      "head": "746bbb2e0fd65372609fa2fa5800cce25fb6f94a",
+      "selfTested": {
+        "head": "746bbb2e0fd65372609fa2fa5800cce25fb6f94a",
+        "base": "20ae8a5501ee5723520886dcce0052971b6901a7",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/67893#issuecomment-8230999976"
+      },
+      "localCI": {
+        "base": "20ae8a5501ee5723520886dcce0052971b6901a7",
+        "head": "746bbb2e0fd65372609fa2fa5800cce25fb6f94a"
+      },
+      "status": "staging",
+      "dependentDrafts": 16,
+      "waitingFor": []
+    },
+    {
       "number": 72250,
       "title": "Compare cyclotomic eigenspaces of the period action with Hodge–Tate vectors",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/72250",
@@ -80,21 +100,12 @@
       "waitingFor": []
     },
     {
-      "number": 67893,
-      "title": "continuous sections of semidirect products up to conjugacy",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/67893",
-      "head": "746bbb2e0fd65372609fa2fa5800cce25fb6f94a",
-      "selfTested": {
-        "head": "746bbb2e0fd65372609fa2fa5800cce25fb6f94a",
-        "base": "20ae8a5501ee5723520886dcce0052971b6901a7",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/67893#issuecomment-8230999976"
-      },
-      "localCI": {
-        "base": "20ae8a5501ee5723520886dcce0052971b6901a7",
-        "head": "746bbb2e0fd65372609fa2fa5800cce25fb6f94a"
-      },
-      "status": "pending",
-      "dependentDrafts": 16,
+      "number": 78241,
+      "title": "Normalize real parabolic induction by the adjoint determinant on the unipotent radical",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/78241",
+      "head": "b0df685153b7626becf8f03f12726e3c03a324fb",
+      "status": "queued",
+      "dependentDrafts": 2,
       "waitingFor": []
     },
     {
@@ -420,18 +431,36 @@
   ],
   "drafts": [
     {
-      "name": "RealInduction",
+      "name": "LinearLift",
       "status": "draft",
       "modules": [
         {
-          "name": "RealInduction",
-          "section": "4.2",
-          "description": "Normalize real parabolic induction by the adjoint determinant on the unipotent radical",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/RealInduction.lean"
+          "name": "LinearLift",
+          "section": "5.1",
+          "description": "Detect lifts and their conjugacy classes by a faithful matrix representation",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/ConstantGroup/SemidirectProduct/Lift.lean"
         }
       ],
-      "waitingFor": [],
-      "outstandingDependencies": 0
+      "waitingFor": [
+        67893
+      ],
+      "outstandingDependencies": 1
+    },
+    {
+      "name": "UnramifiedAtPoint",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "UnramifiedAtPoint",
+          "section": "3.2",
+          "description": "Match a Galois cocycle with a dual point on the whole Weil group",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/UnramifiedAtPoint.lean"
+        }
+      ],
+      "waitingFor": [
+        67893
+      ],
+      "outstandingDependencies": 1
     },
     {
       "name": "GeometricBorel",
@@ -446,22 +475,6 @@
       ],
       "waitingFor": [
         76705
-      ],
-      "outstandingDependencies": 1
-    },
-    {
-      "name": "LinearLift",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "LinearLift",
-          "section": "5.1",
-          "description": "Detect lifts and their conjugacy classes by a faithful matrix representation",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/ConstantGroup/SemidirectProduct/Lift.lean"
-        }
-      ],
-      "waitingFor": [
-        67893
       ],
       "outstandingDependencies": 1
     },
@@ -500,22 +513,6 @@
       ],
       "waitingFor": [
         66963
-      ],
-      "outstandingDependencies": 1
-    },
-    {
-      "name": "UnramifiedAtPoint",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "UnramifiedAtPoint",
-          "section": "3.2",
-          "description": "Match a Galois cocycle with a dual point on the whole Weil group",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/UnramifiedAtPoint.lean"
-        }
-      ],
-      "waitingFor": [
-        67893
       ],
       "outstandingDependencies": 1
     },
@@ -687,6 +684,23 @@
       "outstandingDependencies": 6
     },
     {
+      "name": "RealParameter",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "RealParameter",
+          "section": "4.2",
+          "description": "Real Weil parameters with prescribed Galois projection",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/RealParameter.lean"
+        }
+      ],
+      "waitingFor": [
+        "RealRestrictionConjugation",
+        "DualGroup"
+      ],
+      "outstandingDependencies": 6
+    },
+    {
       "name": "Factors",
       "status": "draft",
       "modules": [
@@ -737,23 +751,6 @@
       "outstandingDependencies": 6
     },
     {
-      "name": "RealParameter",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "RealParameter",
-          "section": "4.2",
-          "description": "Real Weil parameters with prescribed Galois projection",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/RealParameter.lean"
-        }
-      ],
-      "waitingFor": [
-        "RealRestrictionConjugation",
-        "DualGroup"
-      ],
-      "outstandingDependencies": 6
-    },
-    {
       "name": "RealComparison",
       "status": "draft",
       "modules": [
@@ -770,23 +767,6 @@
       "outstandingDependencies": 7
     },
     {
-      "name": "CartanTorus",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "CartanTorus",
-          "section": "2.2",
-          "description": "Compare weight classes and the integrality test for a fixed Cartan",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Automorphic/CartanTorus.lean"
-        }
-      ],
-      "waitingFor": [
-        "TorusCoordinates",
-        "InfinitesimalWeight"
-      ],
-      "outstandingDependencies": 8
-    },
-    {
       "name": "RealLevi",
       "status": "draft",
       "modules": [
@@ -800,6 +780,23 @@
       "waitingFor": [
         73180,
         "RealParameter"
+      ],
+      "outstandingDependencies": 8
+    },
+    {
+      "name": "CartanTorus",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "CartanTorus",
+          "section": "2.2",
+          "description": "Compare weight classes and the integrality test for a fixed Cartan",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Automorphic/CartanTorus.lean"
+        }
+      ],
+      "waitingFor": [
+        "TorusCoordinates",
+        "InfinitesimalWeight"
       ],
       "outstandingDependencies": 8
     },
@@ -982,7 +979,7 @@
         "BasedLevi",
         "LAlgebraic",
         "RealComparison",
-        "RealInduction",
+        78241,
         "RelativeDiscreteSeries"
       ],
       "outstandingDependencies": 39
@@ -1753,7 +1750,7 @@
     "total": 24,
     "merged": 12,
     "open": 12,
-    "staging": 0
+    "staging": 1
   },
   "trackerScope": "reciprocity",
   "roadmaps": [
@@ -1773,7 +1770,9 @@
       "contribution": {
         "kind": "review",
         "policy": "All the code is written. We need reviewers of existing Tau Ceti PRs. Do not start new implementations.",
-        "workerScope": [],
+        "workerScope": [
+          78241
+        ],
         "guide": "https://kbuzzard.github.io/TauCeti/#worker"
       },
       "statement": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/LanglandsConjectures/LAlgebraicReciprocity.lean#L25-L29"

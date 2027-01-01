@@ -1,6 +1,6 @@
 Stating reciprocity and functoriality for global fields
 https://kbuzzard.github.io/TauCeti/
-Snapshot 2027-01-01T15:08:48Z · Tau Ceti main 13666476219fa64669236471f7eee9801bf018c9
+Snapshot 2027-01-01T15:32:10Z · Tau Ceti main 13666476219fa64669236471f7eee9801bf018c9
 
 Three accepted roadmap contributions. Choose one of the three routes below.
 The PR counts, dependencies, statement and review command refer only to route 1.
@@ -19,11 +19,21 @@ https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd
 https://arxiv.org/pdf/1009.0785#page=18
 
 For members of the Tau Ceti GitHub review team only
-No PRs were identified for review at this check. Stop here and check back later.
+No PR is flagged as ready for review. These targets are still waiting for CI.
+The following single-round dry run restricts work to listed PRs and to review.
+It does not post a review. Run with your own authorised reviewer account.
+tauceti work --github --no-forgejo --only review --pr 78241 --dry-run
+For an actual review, inspect the choice, then remove only --dry-run. This can
+post a review. A worker may skip any PR, including one claimed by a peer.
+Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
+Do not replace them with --roadmap-only or run a general worker.
+
+PRs in scope at the snapshot time
+#78241  https://github.com/TauCetiProject/TauCeti/pull/78241  b0df685153b7626becf8f03f12726e3c03a324fb  Normalize real parabolic induction by the adjoint determinant on the unipotent radical
 
 Progress from Tau Ceti main
 13666476219fa64669236471f7eee9801bf018c9
-85 merged, 27 open, 31 draft changes.
+85 merged, 28 open, 30 draft changes.
 The arrays open, merged and drafts in status.json describe existing work.
 A draft is a planned submission. It is not an invitation to reimplement it.
 https://kbuzzard.github.io/TauCeti/status.json
