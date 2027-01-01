@@ -29,8 +29,10 @@ open Field.absoluteGaloisGroup WithConv
 
 namespace TauCeti.LanglandsDual.Satake
 
+universe v w z
+
 variable {K L : Type} [Field K] [Field L] [Algebra K L]
-  {G : ReductiveCommHopfAlgCat.{0} K} (A : AbsoluteRootData G)
+  {G : ReductiveCommHopfAlgCat.{0} K} (A : AbsoluteRootData.{0, v, w, z} G)
   (e : AlgebraicClosure K →ₐ[K] AlgebraicClosure L)
 
 local notation "C" => AlgebraicClosure L
@@ -210,11 +212,11 @@ lattices and the global point by the same Galois element. -/
 theorem exists_identification_localPoint_eq (j : AlgebraicClosure K →ₐ[K] C)
     (σ : absoluteGaloisGroup K) (h : j.comp (toAlgEquiv σ).toAlgHom = e) :
     ∃ I : Identification A j d.satake.pair,
+      let a := (A.pairing.flip.weightRepresentation
+        (A.base.flip.basedAut.subtype.comp A.dualGaloisAction)).toMulAut
+      let d' : UnramifiedData A j := ⟨d.satake, I⟩
       ∀ t : Multiplicative A.cocharacter →* ℂˣ,
-        (UnramifiedData.mk d.satake I).localPoint
-          ((A.pairing.flip.weightRepresentation
-            (A.base.flip.basedAut.subtype.comp A.dualGaloisAction)).toMulAut.dualAction ℂˣ σ t) =
-        d.localPoint t := by
+        d'.localPoint (a.dualAction ℂˣ σ t) = d.localPoint t := by
   obtain ⟨I, _, hv⟩ := d.identify.exists_relabel j σ h
   refine ⟨I, fun t ↦ MonoidHom.ext fun y ↦ ?_⟩
   rw [localPoint_apply, localPoint_apply, MonoidHom.dualAction_apply,

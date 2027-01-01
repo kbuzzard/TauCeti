@@ -58,10 +58,10 @@ variable {K : Type u} [Field K] {G : ReductiveCommHopfAlgCat.{u} K} (D : Present
 /-- Map a dual torus point into the dual group after changing the
 coefficient ring. This uses the abstract homomorphism on units. -/
 def satakePoint : (Multiplicative D.absolute.cocharacter →* Rˣ) →* D.Points S :=
-  D.model.torus.comp (MonoidHom.compHom (Units.map ι.toMonoidHom))
+  D.model.torusPoints.comp (MonoidHom.compHom (Units.map ι.toMonoidHom))
 
 theorem satakePoint_apply (t : Multiplicative D.absolute.cocharacter →* Rˣ) :
-    D.satakePoint ι t = D.model.torus ((Units.map ι.toMonoidHom).comp t) :=
+    D.satakePoint ι t = D.model.torusPoints ((Units.map ι.toMonoidHom).comp t) :=
   (rfl)
 
 /-- The ring map changes coefficients only. The action stays
@@ -75,8 +75,8 @@ theorem galoisActionOnPoints_satakePoint (σ : Field.absoluteGaloisGroup K)
   let a := (D.absolute.pairing.flip.weightRepresentation
     (D.absolute.base.flip.basedAut.subtype.comp D.absolute.dualGaloisAction)).toMulAut
   let f := Units.map ι.toMonoidHom
-  change D.galoisActionOnPoints _ σ (D.model.torus (f.comp t)) =
-    D.model.torus (f.comp (a.dualAction Rˣ σ t))
+  change D.galoisActionOnPoints _ σ (D.model.torusPoints (f.comp t)) =
+    D.model.torusPoints (f.comp (a.dualAction Rˣ σ t))
   refine (D.galoisActionOnPoints_torus σ (f.comp t)).trans ?_
   apply congrArg
   refine MonoidHom.ext fun y ↦ ?_

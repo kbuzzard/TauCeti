@@ -43,11 +43,21 @@ abbrev parabolicGroup :=
 abbrev leviGroup :=
   CommHopfAlgCat.quotient (_root_.CommHopfAlgCat.of R A) (leviDefiningHopfIdeal l)
 
+/-- The Levi is closed in the parabolic, so its cotangent space is a quotient
+of that of the parabolic. -/
+theorem finite_cotangentSpace_leviGroup
+    [Module.Finite R (Bialgebra.CotangentSpace R (parabolicGroup l))] :
+    Module.Finite R (Bialgebra.CotangentSpace R (leviGroup l)) :=
+  Module.Finite.of_surjective _
+    (Bialgebra.cotangentSpaceMap_surjective (CommHopfAlgCat.quotientMapOfLe_surjective
+      (_root_.CommHopfAlgCat.of R A) (parabolicDefiningHopfIdeal_le_leviDefiningHopfIdeal l)))
+
 end
+
+attribute [local instance] finite_cotangentSpace_leviGroup
 
 variable {A : Type} [CommRing A] [HopfAlgebra ℝ A] (l : A →ₐc[ℝ] LaurentPolynomial ℝ)
   [Module.Finite ℝ (Bialgebra.CotangentSpace ℝ (parabolicGroup l))]
-  [Module.Finite ℝ (Bialgebra.CotangentSpace ℝ (leviGroup l))]
 
 local notation "φ" => _root_.CommHopfAlgCat.Hom.hom (parabolicLimitToLeviCoordinateMap l)
 

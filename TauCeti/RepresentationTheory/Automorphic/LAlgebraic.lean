@@ -47,10 +47,10 @@ decidable equality on the finite places. Its body is available for computing the
 carrier and action of an explicit factor. -/
 @[expose] def infiniteFactor (w : InfinitePlace K) :
     TauCeti.GKModule.IrreducibleAdmissible
-      ((Lie.complexAd 𝓘(ℝ, (d.models w).E) (InfiniteLocalPoints K H w)).comp
+      ((Lie.complexAd 𝓘(ℝ, (d.lieModels w).E) (InfiniteLocalPoints K H w)).comp
         (d.compactSubgroup w).subtype)
-      (adelicSmoothFunctions.compactDifferential 𝓘(ℝ, (d.models w).E)
-        (d.compactSubgroup w) 𝓘(ℝ, (d.models w).F)) :=
+      ((d.compactSubgroup w).complexifiedSubtypeDifferential
+        𝓘(ℝ, (d.lieModels w).F) 𝓘(ℝ, (d.lieModels w).E)) :=
   open Classical in π.infinity w
 
 /-- A particular labelled integral infinitesimal weight of the factor at `w`. -/

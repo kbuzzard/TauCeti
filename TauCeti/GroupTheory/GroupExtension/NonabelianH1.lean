@@ -28,7 +28,7 @@ classifies `GroupExtension.ContinuousConjClasses` when a splitting is continuous
 when its difference with `s` is continuous. This holds for a semidirect product with
 the product topology and its canonical splitting, even for a discontinuous action.
 Indeed, the difference is the first coordinate
-(`SemidirectProduct.sectionDiff_inr_splitting_apply`), and the second is the identity.
+(`GroupExtension.Section.sectionDiff_inr_splitting_apply`), and the second is the identity.
 
 For an extension of topological groups with `S.inl` inducing and `s` continuous, the
 criterion holds by continuity of multiplication and inversion
@@ -80,20 +80,6 @@ nonsplit extension does not provide an action of the quotient on its kernel.
 -/
 
 public section
-
-namespace SemidirectProduct
-
-variable {Γ H : Type*} [Group Γ] [Group H] {μ : Γ →* MulAut H}
-
-/-- The difference with the canonical splitting reads off the first coordinate. -/
-@[simp] theorem sectionDiff_inr_splitting_apply (t : (toGroupExtension μ).Splitting) (g : Γ) :
-    TauCeti.GroupExtension.sectionDiff t.toSection (inr_splitting μ).toSection g = (t g).left := by
-  have h := TauCeti.GroupExtension.inl_sectionDiff t.toSection (inr_splitting μ).toSection g
-  rw [toGroupExtension_inl] at h
-  simpa only [left_inl, mul_left, GroupExtension.Splitting.toSection_apply, inr_splitting_apply,
-    ← map_inv, left_inr, map_one, mul_one] using congrArg SemidirectProduct.left h
-
-end SemidirectProduct
 
 namespace GroupExtension.Splitting
 
@@ -403,8 +389,8 @@ theorem continuous_ofCocycle [ContinuousMul E] (hinl : Continuous S.inl) (hs : C
   ((hinl.comp f.continuous).mul hs).congr fun g ↦ (s.ofCocycle_apply hact f g).symm
 
 /-- Classify continuous splittings by their difference with a reference splitting whenever
-continuity can be tested on this difference. For a semidirect product this uses the product
-topology alone, even if the action is discontinuous. -/
+continuity can be tested on this difference. For the canonical splitting of a semidirect
+product the product topology suffices, even if the action is discontinuous. -/
 noncomputable def continuousNonabelianH1EquivOf
     (hp : ∀ t : S.Splitting, Continuous t ↔ Continuous (sectionDiff t.toSection s.toSection)) :
     S.ContinuousConjClasses ≃ NonabelianH1 G N :=

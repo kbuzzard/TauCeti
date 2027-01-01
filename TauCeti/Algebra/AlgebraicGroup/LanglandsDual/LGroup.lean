@@ -90,7 +90,8 @@ abbrev toFiniteLGroup : D.LGroup R →* D.FiniteLGroup R :=
   D.projectTo R (η := D.absolute.splittingMap.toMonoidHom) (α := D.lift.coordinate) rfl
 
 theorem toFiniteLGroup_surjective : Function.Surjective (D.toFiniteLGroup R) :=
-  D.projectTo_surjective R _ D.absolute.splittingField.restrictNormalContinuousMonoidHom_surjective
+  D.projectTo_surjective R _
+    D.absolute.splittingField.toIntermediateField.val.restrictNormalContinuousMonoidHom_surjective
 
 /-- Passing to the group scheme at finite level gives the same point as first projecting
 to the abstract finite form, even for a disconnected coefficient ring. -/

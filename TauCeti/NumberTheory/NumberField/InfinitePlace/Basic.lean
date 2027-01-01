@@ -51,6 +51,9 @@ absolute value on `ℚ`.
 An infinite place `w` is induced by exactly `w.mult` complex embeddings, its embedding and the
 conjugate one, so the norms of their values at `x` multiply to `w x ^ w.mult`.
 
+Real ring homomorphisms `K →+* ℝ` correspond bijectively to the real complex embeddings of `K`,
+and hence count the real infinite places of a number field.
+
 ## Main results
 
 * `NumberField.IsTotallyReal.of_isUnramifiedAtInfinitePlaces`: an everywhere-unramified
@@ -60,6 +63,8 @@ conjugate one, so the norms of their values at `x` multiply to `w x ^ w.mult`.
   complex extension of a totally real field is ramified.
 * `NumberField.InfinitePlace.realEmbedding`: the real embedding at a place of a totally real
   field.
+* `NumberField.InfinitePlace.apply_eq_embedding_of_isReal_of_nonneg`: at a real place, the absolute
+  value of an element with nonnegative real embedding is that embedding.
 * `NumberField.InfinitePlace.exists_embedding_of_isReal_eq`: every ring homomorphism to `ℝ` is the
   real embedding of a real place.
 * `NumberField.InfinitePlace.isRamified_maximalRealSubfield_iff`: a place ramifies over the
@@ -130,7 +135,8 @@ conjugate one, so the norms of their values at `x` multiply to `w x ^ w.mult`.
 * `NumberField.InfinitePlace.mk_eq_mk_iff_of_isUnramified`: embeddings with a common restriction
   and the same unramified infinite place are equal.
 * `NumberField.InfinitePlace.setOf_mk_eq`: the complex embeddings inducing an infinite place are
-  its embedding and the conjugate one.
+  its embedding and the conjugate one. The set is finite and its cardinality is the
+  multiplicity of the place (`NumberField.InfinitePlace.ncard_setOf_mk_eq`).
 * `NumberField.InfinitePlace.EmbeddingAt` is the type of embeddings inducing a given place.
   `EmbeddingAt.continuousAlgEquiv` takes the chosen embedding to the given one.
 * `NumberField.InfinitePlace.IsComplex.finsum_embeddingAt` evaluates a sum over the two
@@ -152,6 +158,9 @@ conjugate one, so the norms of their values at `x` multiply to `w x ^ w.mult`.
 * `NumberField.InfinitePlace.IsReal.isFormallyReal`: a field with a real place is formally real.
 * `NumberField.IsTotallyReal.isFormallyReal`: a totally real field with an infinite place, such as
   a totally real number field, is formally real.
+* `NumberField.ComplexEmbedding.realRingHomEquiv`: bijection between `K →+* ℝ` and the real
+  complex embeddings of `K`.
+* `NumberField.InfinitePlace.natCard_ringHom_real`: `Nat.card (K →+* ℝ) = nrRealPlaces K`.
 -/
 
 public section
@@ -167,6 +176,12 @@ variable {K : Type*} [Field K]
 noncomputable abbrev InfinitePlace.realEmbedding [IsTotallyReal K] (w : InfinitePlace K) :
     K →+* ℝ :=
   embedding_of_isReal (IsTotallyReal.isReal w)
+
+/-- At a real place `w`, an element whose real embedding is nonnegative has that embedding as its
+absolute value. -/
+theorem InfinitePlace.apply_eq_embedding_of_isReal_of_nonneg {w : InfinitePlace K} (hw : w.IsReal)
+    {x : K} (hx : 0 ≤ embedding_of_isReal hw x) : w x = embedding_of_isReal hw x := by
+  rw [← norm_embedding_of_isReal hw, Real.norm_of_nonneg hx]
 
 /-- Every ring homomorphism `σ : K →+* ℝ` is the real embedding of a real infinite place: the
 place of `σ` followed by `ℝ → ℂ`. -/
@@ -590,6 +605,22 @@ theorem InfinitePlace.setOf_mk_eq (w : InfinitePlace K) :
   rw [mk_embedding, ComplexEmbedding.conjugate, star_involutive.eq_iff] at h
   simpa [eq_comm (b := star _)] using h
 
+/-- Only finitely many complex embeddings induce a given infinite place. -/
+theorem InfinitePlace.finite_setOf_mk_eq (w : InfinitePlace K) :
+    {σ : K →+* ℂ | mk σ = w}.Finite := by
+  rw [setOf_mk_eq]
+  exact Set.toFinite _
+
+/-- The set of complex embeddings inducing `w` has cardinality `w.mult`. -/
+theorem InfinitePlace.ncard_setOf_mk_eq (w : InfinitePlace K) :
+    {σ : K →+* ℂ | mk σ = w}.ncard = w.mult := by
+  rw [setOf_mk_eq]
+  rcases w.isReal_or_isComplex with hw | hw
+  · rw [conjugate_embedding_eq_of_isReal hw, Set.pair_eq_singleton, Set.ncard_singleton,
+      hw.mult_eq_one]
+  · rw [Set.ncard_pair fun h ↦ isComplex_iff.mp hw (ComplexEmbedding.isReal_iff.mpr h.symm),
+      hw.mult_eq_two]
+
 /-- At a real place `v`, the distinguished embedding `v.embedding` is the only complex embedding
 inducing `v`. -/
 theorem InfinitePlace.IsReal.eq_embedding {v : InfinitePlace K} (hv : v.IsReal)
@@ -612,16 +643,11 @@ abbrev EmbeddingAt := {σ : K →+* ℂ // mk σ = w}
 
 /-- One embedding for a real place and two for a complex place. -/
 theorem natCard_embeddingAt : Nat.card w.EmbeddingAt = w.mult := by
-  refine (Nat.card_coe_set_eq {σ : K →+* ℂ | mk σ = w}).trans ?_
-  rw [setOf_mk_eq]
-  rcases w.isReal_or_isComplex with hw | hw
-  · rw [conjugate_embedding_eq_of_isReal hw, Set.pair_eq_singleton, Set.ncard_singleton,
-      hw.mult_eq_one]
-  · rw [Set.ncard_pair fun h ↦ isComplex_iff.mp hw (ComplexEmbedding.isReal_iff.mpr h.symm),
-      hw.mult_eq_two]
+  rw [EmbeddingAt, ← Set.coe_ofPred, Nat.card_coe_set_eq, ncard_setOf_mk_eq]
 
-instance instFiniteEmbeddingAt : Finite w.EmbeddingAt :=
-  Nat.finite_of_card_ne_zero (by rw [natCard_embeddingAt]; exact mult_ne_zero)
+instance instFiniteEmbeddingAt : Finite w.EmbeddingAt := by
+  rw [EmbeddingAt, ← Set.coe_ofPred]
+  exact w.finite_setOf_mk_eq.to_subtype
 
 /-- A copy of a free module at each complex embedding above an infinite place
 contributes its rank once at a real place and twice at a complex place. -/
@@ -737,10 +763,8 @@ theorem InfinitePlace.finprod_mem_setOf_mk_eq_norm_apply (w : InfinitePlace K) (
     ∏ᶠ τ ∈ {τ : K →+* ℂ | mk τ = w}, ‖τ x‖ = w x ^ w.mult := by
   calc
     _ = ∏ᶠ _τ ∈ {τ : K →+* ℂ | mk τ = w}, w x :=
-      finprod_mem_congr rfl fun τ hτ ↦ by rw [← InfinitePlace.apply, show mk τ = w from hτ]
-    _ = _ := by
-      rw [Set.finprod_mem_const, ← Nat.card_coe_set_eq]
-      exact congrArg (w x ^ ·) w.natCard_embeddingAt
+      finprod_mem_congr rfl fun τ hτ ↦ by rw [← InfinitePlace.apply, hτ.out]
+    _ = _ := by rw [Set.finprod_mem_const, ncard_setOf_mk_eq]
 
 /-- Every infinite place takes the value `n` at the numeral `n`. -/
 @[simp]
@@ -783,6 +807,30 @@ theorem InfinitePlace.apply_eq_sqrt_of_sq_eq_neg_natCast {E : Type*} [Field E]
 
 end NumberField
 
+namespace NumberField.ComplexEmbedding
+
+/-- Real ring homomorphisms `K →+* ℝ` correspond bijectively to the real complex embeddings of `K`,
+by composing with the inclusion `ℝ →+* ℂ` and taking the real part as inverse. -/
+def realRingHomEquiv (K : Type*) [Field K] :
+    (K →+* ℝ) ≃ {φ : K →+* ℂ // IsReal φ} where
+  toFun σ := ⟨Complex.ofRealHom.comp σ, isReal_iff.mpr (RingHom.ext fun x ↦ by simp)⟩
+  invFun φ := φ.property.embedding
+  left_inv σ := RingHom.ext fun x ↦ by simp [IsReal.embedding]
+  right_inv φ := Subtype.ext (RingHom.ext fun x ↦ φ.property.coe_embedding_apply x)
+
+@[simp]
+theorem coe_realRingHomEquiv {K : Type*} [Field K] (σ : K →+* ℝ) :
+    (realRingHomEquiv K σ : K →+* ℂ) = Complex.ofRealHom.comp σ :=
+  (rfl)
+
+@[simp]
+theorem realRingHomEquiv_symm_apply {K : Type*} [Field K]
+    (φ : {φ : K →+* ℂ // IsReal φ}) :
+    (realRingHomEquiv K).symm φ = φ.property.embedding :=
+  (rfl)
+
+end NumberField.ComplexEmbedding
+
 namespace NumberField.InfinitePlace
 
 /-- Every complex embedding is the chosen embedding of an infinite place or its conjugate. -/
@@ -790,5 +838,13 @@ theorem exists_eq_embedding_or_conjugate {E : Type*} [Field E] (τ : E →+* ℂ
     ∃ w : InfinitePlace E, τ = w.embedding ∨ τ = ComplexEmbedding.conjugate w.embedding :=
   ⟨mk τ, (embedding_mk_eq τ).imp Eq.symm fun h ↦ by
     rw [h, ComplexEmbedding.involutive_conjugate E τ]⟩
+
+/-- The number of ring homomorphisms from a number field `K` to `ℝ` equals the number of real
+infinite places of `K`. -/
+theorem natCard_ringHom_real (K : Type*) [Field K] [NumberField K] :
+    Nat.card (K →+* ℝ) = nrRealPlaces K := by
+  classical
+  rw [← card_real_embeddings, ← Nat.card_eq_fintype_card]
+  exact Nat.card_congr (ComplexEmbedding.realRingHomEquiv K)
 
 end NumberField.InfinitePlace

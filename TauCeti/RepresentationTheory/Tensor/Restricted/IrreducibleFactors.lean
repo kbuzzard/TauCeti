@@ -39,10 +39,7 @@ theorem IsIrreducible.of_restrictedTensor (h : (restrictedTensor ρ w hw).IsIrre
   have := h.nontrivial
   obtain ⟨f, hf, hne⟩ := exists_forall_ne_zero k (w := w)
   have : Nontrivial (W j) := ⟨f j, 0, hne j⟩
-  refine ⟨fun U ↦ or_iff_not_imp_right.mpr fun hu ↦ ?_⟩
-  obtain ⟨b, hb⟩ : ∃ b, b ∉ U := by
-    by_contra! e
-    exact hu (top_le_iff.mp fun v _ ↦ e v)
+  refine ⟨fun U ↦ ?_⟩
   let P : ∀ i, Subrepresentation (ρ i) := Function.update (fun _ ↦ ⊥) j U
   have hj : P j = U := Function.update_self ..
   let q := IntertwiningMap.restrictedTensor (w' := fun i ↦ (P i).mkQ (w i)) hw
@@ -57,12 +54,13 @@ theorem IsIrreducible.of_restrictedTensor (h : (restrictedTensor ρ w hw).IsIrre
     · subst i
       rwa [hj, Function.update_self] at hi
     · exact (hne i (by simpa [P, Function.update_of_ne hij] using hi)).elim
-  have hq : q ≠ 0 := fun e ↦ hb ((hmem b).mp (DFunLike.congr_fun e _))
-  have hinj := (IsIrreducible.injective_or_eq_zero q).resolve_right hq
-  refine le_bot_iff.mp fun x hx ↦ ?_
-  rw [Subrepresentation.mem_bot]
-  apply tprodUpdate_injective (R := k) f hf j (fun i _ ↦ hne i)
-  rw [map_zero]
-  exact hinj (((hmem x).mpr hx).trans (map_zero q).symm)
+  rcases IsIrreducible.injective_or_eq_zero q with hinj | hzero
+  · left
+    refine le_bot_iff.mp fun x hx ↦ ?_
+    rw [Subrepresentation.mem_bot]
+    apply tprodUpdate_injective (R := k) f hf j (fun i _ ↦ hne i)
+    rw [map_zero]
+    exact hinj (((hmem x).mpr hx).trans (map_zero q).symm)
+  · exact Or.inr (top_le_iff.mp fun x _ ↦ (hmem x).mp (DFunLike.congr_fun hzero _))
 
 end Representation

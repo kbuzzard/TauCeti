@@ -66,10 +66,11 @@ structure PinnedEmbedding where
   surjective : Function.Surjective comap
   torus : ∀ (R : Type) [CommRing R]
       (t : Multiplicative L.absolute.cocharacter →* Rˣ),
-    comap.mapDomain (L.model.torus t) =
-      D.model.torus (t.comp (AddEquiv.toMultiplicative b.cocharacter.symm.toAddEquiv).toMonoidHom)
-  vectors : ∀ i, Derivation.dualCotangentMap comap (L.model.simpleVector i) =
-    D.model.simpleVector (b.onSimple i)
+    comap.mapDomain (L.model.torusPoints t) =
+      D.model.torusPoints
+        (t.comp (AddEquiv.toMultiplicative b.cocharacter.symm.toAddEquiv).toMonoidHom)
+  vectors : ∀ i, Derivation.dualCotangentMap comap (L.model.simpleRootVector i) =
+    D.model.simpleRootVector (b.onSimple i)
 
 /-- Project the integral first exponent to the split centre, extending it
 by zero on the derived and anti-invariant directions. -/
@@ -77,14 +78,16 @@ def SplitExponent (L : Presentation S) (κ : absoluteGaloisGroup F)
     (μ : L.absolute.character) (ν : L.absolute.cocharacter →+ ℝ) : Prop :=
   L.absolute.pairing.flip.IsExtensionFromFixedCorootKer (L.absolute.dualGaloisAction κ).val
     (((Int.castAddHom ℝ).comp (L.absolute.pairing.toLinearMap μ).toAddMonoidHom).comp
-      (L.absolute.pairing.flip.fixedCorootKer (L.absolute.dualGaloisAction κ).val).subtype) ν
+      (L.absolute.pairing.flip.fixedCorootKer
+            (L.absolute.dualGaloisAction κ).val).subtype.toAddMonoidHom) ν
 
 theorem splitExponent_iff (L : Presentation S) (κ : absoluteGaloisGroup F)
     (μ : L.absolute.character) (ν : L.absolute.cocharacter →+ ℝ) :
     SplitExponent L κ μ ν ↔
       L.absolute.pairing.flip.IsExtensionFromFixedCorootKer (L.absolute.dualGaloisAction κ).val
         (((Int.castAddHom ℝ).comp (L.absolute.pairing.toLinearMap μ).toAddMonoidHom).comp
-          (L.absolute.pairing.flip.fixedCorootKer (L.absolute.dualGaloisAction κ).val).subtype) ν :=
+          (L.absolute.pairing.flip.fixedCorootKer
+            (L.absolute.dualGaloisAction κ).val).subtype.toAddMonoidHom) ν :=
   Iff.rfl
 
 /-- The exponent on the split centre has just one extension vanishing on
@@ -222,7 +225,8 @@ def PinnedEmbedding.translate (e : b.PinnedEmbedding) :
     intro R _ t
     rw [BialgHom.mapDomain_comp, MonoidHom.comp_apply, e.torus,
       ← TauCeti.CommHopfAlgCat.pointsAction_apply]
-    change ((D.finiteAction R).comp D.absolute.splittingMap.toMonoidHom) σ (D.model.torus _) = _
+    change ((D.finiteAction R).comp D.absolute.splittingMap.toMonoidHom) σ
+      (D.model.torusPoints _) = _
     rw [← D.galoisActionOnPoints_factor, D.galoisActionOnPoints_torus]
     apply congrArg
     refine MonoidHom.ext fun y ↦ ?_
@@ -234,7 +238,9 @@ def PinnedEmbedding.translate (e : b.PinnedEmbedding) :
     rfl
   vectors := by
     intro i
-    rw [Derivation.dualCotangentMap_comp, LinearMap.comp_apply, e.vectors, D.lift.vectors]
+    rw [Derivation.dualCotangentMap_comp, LinearMap.comp_apply, e.vectors,
+      CategoryTheory.Aut.inv_asIso, CategoryTheory.Iso.symm_hom,
+      D.lift.dualCotangentMap_simpleRootVector]
     apply congrArg
     apply Subtype.ext
     rw [RootPairing.Base.coe_basedAutSupportPerm_apply]
@@ -243,7 +249,11 @@ def PinnedEmbedding.translate (e : b.PinnedEmbedding) :
         (D.absolute.galoisAction σ).val.indexEquiv (b.index i)
     rw [RootPairing.Base.dualGaloisAction_apply, RootPairing.Base.coe_basedAutFlip_apply,
       RootPairing.Equiv.indexEquiv_autFlip, AbsoluteRootData.galoisAction_def]
-    rfl
+    let : Normal K D.absolute.splittingField.toIntermediateField :=
+      D.absolute.splittingField.isGalois.to_normal
+    exact congrArg (fun τ ↦ (D.absolute.splittingAction τ).val.indexEquiv (b.index i))
+      (IntermediateField.restrictNormalContinuousMonoidHom_val_apply
+        D.absolute.splittingField.toIntermediateField σ)
 
 theorem PinnedEmbedding.translate_comap (e : b.PinnedEmbedding) :
     (e.translate σ).comap =

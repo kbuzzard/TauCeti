@@ -8,6 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.ConstantGroup.SemidirectProduct.Lift
 public import TauCeti.RepresentationTheory.Langlands.Parameter
 public import TauCeti.RepresentationTheory.Continuous.FiniteModel
+import TauCeti.FieldTheory.Galois.AbsoluteGaloisGroup.Basic
 
 /-!
 # Faithful tests of a Galois parameter
@@ -30,7 +31,10 @@ open scoped MatrixGroups
 
 namespace TauCeti.LanglandsDual.Presentation
 
-variable {k : Type} [Field k] {G : ReductiveCommHopfAlgCat.{0} k} (D : Presentation G)
+universe v w z
+
+variable {k : Type} [Field k] {G : ReductiveCommHopfAlgCat.{0} k}
+  (D : Presentation.{0, v, w, z} G)
 
 /-- A closed immersion over ℚ of the finite form fixed by the presentation. -/
 abbrev Test := ConstantGroup.LinearTest D.lift.coordinate ℚ

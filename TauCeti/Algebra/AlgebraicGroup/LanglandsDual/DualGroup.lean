@@ -5,8 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.LanglandsDual.AbsoluteRootData
+public import TauCeti.Algebra.AlgebraicGroup.Reductive.AbsoluteRootData.Geometric
 public import TauCeti.Algebra.AlgebraicGroup.Pinning.RootModel.PinnedAction
+public import TauCeti.FieldTheory.Galois.Restriction
 
 /-!
 # The Galois action on a pinned Langlands dual
@@ -27,16 +28,24 @@ noncomputable section
 
 namespace TauCeti.LanglandsDual
 
-universe u
+universe u v w z
 
 variable {k : Type u} [Field k]
+
+/-- The projection from the absolute Galois group to the group acting on the
+based root datum. Giving the source as the absolute Galois group permits composition
+with a parameter without unfolding the definition of the absolute Galois group. -/
+abbrev AbsoluteRootData.splittingMap {G : ReductiveCommHopfAlgCat.{u} k}
+    (A : AbsoluteRootData.{u, v, w, z} G) :
+    Field.absoluteGaloisGroup k →ₜ* Gal(A.splittingField/k) :=
+  A.splittingField.toIntermediateField.val.restrictNormalContinuousMonoidHom
 
 /-- An absolute root datum for G and a pinned split integral dual realizing
 its flip. The action on the dual is a lift through pinning-preserving
 automorphisms of the finite Galois action of the absolute datum. -/
 structure Presentation (G : ReductiveCommHopfAlgCat.{u} k) where
   /-- The absolute based root datum and its realization for the original group. -/
-  absolute : AbsoluteRootData G
+  absolute : AbsoluteRootData.{u, v, w, z} G
   /-- The integral coordinate algebra of the split connected dual group. -/
   dualGroup : _root_.CommHopfAlgCat.{0} ℤ
   /-- Smoothness over ℤ, also giving finite presentation. -/
@@ -52,7 +61,7 @@ namespace Presentation
 
 attribute [instance] smooth
 
-variable {G : ReductiveCommHopfAlgCat.{u} k} (D : Presentation G)
+variable {G : ReductiveCommHopfAlgCat.{u} k} (D : Presentation.{u, v, w, z} G)
   (R : Type*) [CommRing R]
 
 /-- Points of the connected dual in the given coefficient ring. -/
@@ -111,30 +120,42 @@ theorem isOpen_ker_galoisActionOnPoints :
     (CommHopfAlgCat.ker_le_ker_pointsAction D.coordinateAction R)
     D.isOpen_ker_coordinateAction
 
+-- Keep the source of restriction in the absolute Galois group when composing actions.
+private theorem basedAction_factor :
+    D.absolute.galoisAction =
+      D.absolute.splittingAction.comp D.absolute.splittingMap.toMonoidHom := by
+  refine MonoidHom.ext fun σ ↦ ?_
+  refine (DFunLike.congr_fun D.absolute.galoisAction_def σ).trans ?_
+  exact congrArg D.absolute.splittingAction
+    (IntermediateField.restrictNormalContinuousMonoidHom_val_apply
+      D.absolute.splittingField.toIntermediateField σ).symm
+
 /-- The action on the dual torus is contragredient to that on the original
 cocharacter lattice. The values in the unit group are fixed. -/
 theorem galoisActionOnPoints_torus {S : Type*} [CommRing S]
     (σ : Field.absoluteGaloisGroup k) (t : Multiplicative D.absolute.cocharacter →* Sˣ) :
-    D.galoisActionOnPoints S σ (D.model.torus t) =
-      D.model.torus
+    D.galoisActionOnPoints S σ (D.model.torusPoints t) =
+      D.model.torusPoints
         ((D.absolute.pairing.flip.weightRepresentation (D.absolute.base.flip.basedAut.subtype.comp
           D.absolute.dualGaloisAction)).toMulAut.dualAction
           Sˣ σ t) := by
-  rw [galoisActionOnPoints_factor, MonoidHom.comp_apply, finiteAction, D.lift.torus]
+  rw [galoisActionOnPoints_factor, MonoidHom.comp_apply, finiteAction,
+    D.lift.pointsAction_torusPoints]
   apply congrArg
   refine MonoidHom.ext fun y ↦ ?_
-  simp [AbsoluteRootData.dualGaloisAction_factor]
+  simp [D.absolute.dualGaloisAction_def, D.basedAction_factor,
+    RootPairing.Base.dualGaloisAction_comp]
 
 /-- Under duality it is the action on the original characters that acts
 on cocharacters of the dual torus. -/
 theorem galoisActionOnPoints_cocharacter {S : Type*} [CommRing S]
     (σ : Field.absoluteGaloisGroup k) (x : D.absolute.character) (u : Sˣ) :
-    D.galoisActionOnPoints S σ (D.model.cocharacterMap x u) =
-      D.model.cocharacterMap (D.absolute.pairing.weightRepresentation
+    D.galoisActionOnPoints S σ (D.model.cocharacterPoints x u) =
+      D.model.cocharacterPoints (D.absolute.pairing.weightRepresentation
         (D.absolute.base.basedAut.subtype.comp D.absolute.galoisAction) σ x) u := by
-  rw [galoisActionOnPoints_factor, AbsoluteRootData.galoisAction_def, ← MonoidHom.comp_assoc,
+  rw [galoisActionOnPoints_factor, D.basedAction_factor, ← MonoidHom.comp_assoc,
     RootPairing.weightRepresentation_comp]
-  exact D.lift.cocharacterMap (D.absolute.splittingMap σ) x u
+  exact D.lift.pointsAction_cocharacterPoints (D.absolute.splittingMap σ) x u
 
 end Presentation
 

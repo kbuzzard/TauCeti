@@ -24,7 +24,8 @@ namespace LanglandsConjectures
 /-- A Galois representation associated to each L-algebraic automorphic representation. -/
 def LAlgebraicReciprocity : Prop :=
   ∀ {F : Type} [Field F] [NumberField F] {G : ReductiveCommHopfAlgCat.{0} F}
-    (L : Presentation G) {d : AutomorphicData F G.obj.obj} (π : AutomorphicRepresentation.{0, 0} d),
+    (L : Presentation.{0, 0, 0, 0} G) {d : AutomorphicData F G.obj.obj}
+    (π : AutomorphicRepresentation.{0, 0} d),
     π.IsLAlgebraic → ∀ (p : ℕ) [Fact p.Prime] (ι : ℂ ≃+* PadicAlgCl p),
       ∃ ρ : L.Parameter (PadicAlgCl p), L.IsAssociated π ι ρ
 

@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Tangent.Evaluation
 public import TauCeti.Geometry.Lie.Tangent.ComplexDerivation
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.RegularFunction
-public import TauCeti.RepresentationTheory.Automorphic.LieModels
+public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Automorphic.LieModels
 
 /-!
 # The complexified analytic tangent space and the algebraic tangent space
@@ -39,7 +39,7 @@ variable {K H : Type u} [Field K] [NumberField K] [CommRing H] [HopfAlgebra K H]
   (d : AutomorphicData K H) {w : InfinitePlace K} (σ : w.EmbeddingAt)
   [Algebra K ℂ]
 
-local notation "I" => 𝓘(ℝ, LieModels.E (d.models w))
+local notation "I" => 𝓘(ℝ, LieModels.E (d.lieModels w))
 local notation "G" => InfiniteLocalPoints K H w
 local notation "S" => C^∞⟮I, G; 𝓘(ℝ, ℂ), ℂ⟯
 local notation "A" => ℂ ⊗[K] H
@@ -49,7 +49,7 @@ def complexEval (hσ : algebraMap K ℂ = σ.val) : A →ₐ[ℂ] S := by
   letI := Algebra.compHom S (algebraMap K ℂ)
   letI : IsScalarTower K ℂ S := IsScalarTower.of_algebraMap_eq' rfl
   refine Algebra.TensorProduct.liftEquivRight K ℂ H S ?_
-  let ev := d.embedding.smoothEval σ (fun x : G ↦ x) (d.models w).atlas.contMDiff
+  let ev := d.embedding.smoothEval σ (fun x : G ↦ x) (d.lieModels w).isLieGroupAtlas.contMDiff
   refine { ev with commutes' := ?_ }
   intro a
   apply ContMDiffMap.ext
@@ -70,7 +70,7 @@ theorem complexEval_tmul (z : ℂ) (a : H) (x : G) :
   rw [complexEval, Algebra.TensorProduct.liftEquivRight_apply, Algebra.TensorProduct.lift_tmul,
     Algebra.ofId_apply, algebraMap_eq_complexSmoothConstants]
   change complexSmoothConstants z x *
-    d.embedding.smoothEval σ (fun x : G ↦ x) (d.models w).atlas.contMDiff a x = _
+    d.embedding.smoothEval σ (fun x : G ↦ x) (d.lieModels w).isLieGroupAtlas.contMDiff a x = _
   rw [smoothEval_apply, complexSmoothConstants_apply]
 
 @[simp]

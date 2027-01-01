@@ -44,6 +44,8 @@ inverse to `MonoidAlgebra.mapDomainBialgHom` on the corresponding hom-sets.
   an equivalence of monoid bialgebras.
 * `TauCeti.MonoidAlgebra.mapDomainBialgHom_surjective`: every bialgebra morphism between monoid
   algebras over a connected base is induced by a monoid homomorphism.
+* `TauCeti.MonoidAlgebra.domCongrBialgEquiv_surjective`: every bialgebra equivalence between monoid
+  algebras over a connected base is induced by an equivalence of monoids.
 * `TauCeti.MonoidAlgebra.toConv_mapDomainBialgHom_mul` and
   `TauCeti.MonoidAlgebra.toConv_mapDomainBialgHom_pow`: products and powers of homomorphisms into a
   commutative monoid induce convolution products and powers.
@@ -311,6 +313,23 @@ theorem single_mapDomainBialgEquivPreimage (g : G) (r : R) :
   rw [← MulEquiv.coe_toMonoidHom, MulEquiv.toMonoidHom_eq_coe,
     coe_mapDomainBialgEquivPreimage, single_mapDomainBialgHomPreimage, BialgEquiv.coe_toBialgHom]
 
+/-- The identity on the bialgebra induces the identity on the exponent monoid. -/
+@[simp]
+theorem mapDomainBialgEquivPreimage_refl :
+    mapDomainBialgEquivPreimage R (BialgEquiv.refl R (MonoidAlgebra R G)) = MulEquiv.refl G := by
+  ext g
+  rw [mapDomainBialgEquivPreimage_apply_eq_iff, BialgEquiv.refl_apply, MulEquiv.refl_apply]
+
+/-- Recovering the exponent map commutes with composition of bialgebra equivalences. -/
+@[simp]
+theorem mapDomainBialgEquivPreimage_trans {L : Type t} [Monoid L]
+    (f : MonoidAlgebra R H ≃ₐc[R] MonoidAlgebra R L) :
+    mapDomainBialgEquivPreimage R (e.trans f) =
+      (mapDomainBialgEquivPreimage R e).trans (mapDomainBialgEquivPreimage R f) := by
+  ext g
+  rw [MulEquiv.trans_apply, mapDomainBialgEquivPreimage_apply_eq_iff, BialgEquiv.trans_apply,
+    single_mapDomainBialgEquivPreimage, single_mapDomainBialgEquivPreimage]
+
 /-- Recovering the exponent map commutes with inverting a bialgebra equivalence. -/
 @[simp]
 theorem mapDomainBialgEquivPreimage_symm :
@@ -393,6 +412,15 @@ theorem mapDomainBialgHom_surjective [CommRing R]
       (G →* H) → (MonoidAlgebra R G →ₐc[R] MonoidAlgebra R H)) := by
   intro F
   exact ⟨mapDomainBialgHomPreimage R F, mapDomainBialgHom_mapDomainBialgHomPreimage R F⟩
+
+/-- Every bialgebra equivalence between monoid algebras over a base with connected prime
+spectrum is induced by an equivalence of monoids. -/
+theorem domCongrBialgEquiv_surjective [CommRing R]
+    [ConnectedSpace (PrimeSpectrum R)] {G : Type v} {H : Type w}
+    [Monoid G] [Monoid H] :
+    Function.Surjective (domCongrBialgEquiv R R :
+      (G ≃* H) → (MonoidAlgebra R G ≃ₐc[R] MonoidAlgebra R H)) :=
+  fun e ↦ ⟨mapDomainBialgEquivPreimage R e, domCongrBialgEquiv_mapDomainBialgEquivPreimage R e⟩
 
 /-! ### Convolution of the induced morphisms -/
 

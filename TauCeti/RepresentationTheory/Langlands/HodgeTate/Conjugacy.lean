@@ -31,7 +31,10 @@ namespace TauCeti.LanglandsDual.Presentation.Model
 
 attribute [local instance 2000] Ring.toIntAlgebra
 
-variable {k : Type} [Field k] {G : ReductiveCommHopfAlgCat.{0} k} {D : Presentation G}
+universe v w z
+
+variable {k : Type} [Field k] {G : ReductiveCommHopfAlgCat.{0} k}
+  {D : Presentation.{0, v, w, z} G}
   {s : D.Test} {p : ℕ} [Fact p.Prime] {ρ σ : D.Parameter (PadicAlgCl p)}
   {M : D.Model s p ρ} {N : D.Model s p σ} {Γ : Type*} [Monoid Γ] [TopologicalSpace Γ]
   {d : Γ →ₜ* Field.absoluteGaloisGroup k}

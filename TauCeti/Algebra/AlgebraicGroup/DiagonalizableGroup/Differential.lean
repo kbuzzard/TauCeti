@@ -5,7 +5,7 @@ Authors: Codex
 -/
 module
 
-public import Mathlib.RingTheory.Bialgebra.MonoidAlgebra
+public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Tangent
 public import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Weight
 public import TauCeti.Algebra.AlgebraicGroup.Representation.Differential
 public import TauCeti.LinearAlgebra.Eigenspace.Semisimple
@@ -83,15 +83,6 @@ theorem iSup_eigenspace_differential_eq_top (π : H →ₐc[R] MonoidAlgebra R X
   rw [← (isInternal_weightSpace V π.toCoalgHom).submodule_iSup_eq_top]
   refine iSup_le fun x ↦ (weightSpace_le_eigenspace_differential V π d x).trans ?_
   exact le_iSup _ _
-
-/-- The differential of the trivial character is zero. -/
-@[simp↓]
-theorem _root_.Derivation.algEquivSelf_apply_single_one {R B X : Type*} [CommSemiring R]
-    [Ring B] [Algebra R B] [CommMonoid X]
-    (d : Derivation R (MonoidAlgebra R X) (Bialgebra.CounitAlgebra R (MonoidAlgebra R X) B)) :
-    Bialgebra.CounitAlgebra.algEquivSelf R (MonoidAlgebra R X) B
-      (d (MonoidAlgebra.single 1 1)) = 0 := by
-  rw [← MonoidAlgebra.one_def, d.map_one_eq_zero, map_zero]
 
 /-- When a tangent vector of `D(X)` separates the characters of a set `s` in a domain `R`, `V` is
 torsion-free, and every character outside `s` has zero character space in `V`, the character space

@@ -7,10 +7,12 @@ module
 
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Algebra.Category.CommHopfAlgCat
-public import TauCeti.Algebra.AlgebraicGroup.BaseChange.ScalarConjugation
+public import TauCeti.Algebra.AlgebraicGroup.BaseChange.Point.Action
+public import TauCeti.Algebra.TensorProduct.BaseChange
 public import TauCeti.Topology.Algebra.PointTopology.Group
 import Mathlib.Analysis.Complex.Polynomial.Basic
 import Mathlib.RingTheory.Finiteness.Descent
+import TauCeti.Algebra.AlgebraicGroup.IntegralModel.GenericFiber
 import TauCeti.Algebra.Bialgebra.GaloisDescent
 import TauCeti.FieldTheory.Galois.Basic
 import TauCeti.FieldTheory.Galois.Complex
@@ -145,9 +147,8 @@ theorem conjugation_involutive : Function.Involutive F.conjugation := F.conjugat
 
 /-- The coordinate ring of a real form embeds in `H` by `a ↦ F.equiv (1 ⊗ₜ a)`. -/
 theorem equiv_one_tmul_injective :
-    Function.Injective fun a : F.coordinateRing ↦ F.equiv (1 ⊗ₜ a) := fun _ _ h ↦
-  Algebra.TensorProduct.includeRight_injective (A := ℂ) (algebraMap ℝ ℂ).injective
-    (EmbeddingLike.injective F.equiv h)
+    Function.Injective fun a : F.coordinateRing ↦ F.equiv (1 ⊗ₜ a) :=
+  IntegralModel.apply_one_tmul_injective F.equiv
 
 /-- The conjugate-linear involution of the coordinate ring `H` attached to a real form: complex
 conjugation of the scalars in `ℂ ⊗[ℝ] A`. On functions it is `h ↦ conj ∘ h ∘ τ`, where `τ` is the

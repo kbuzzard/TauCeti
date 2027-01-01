@@ -8,7 +8,7 @@ module
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.InfinitePlacesFinite
 public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.CompactLevel
 public import TauCeti.RepresentationTheory.Automorphic.Factored
-public import TauCeti.RepresentationTheory.Automorphic.LieModels
+public import TauCeti.NumberTheory.NumberField.Global.AdelicPoints.Automorphic.LieModels
 public import TauCeti.RepresentationTheory.GKModule.ProductLieGroup
 public import TauCeti.RingTheory.DedekindDomain.AdicValuation.ValuativeRel
 public import TauCeti.RingTheory.DedekindDomain.FiniteAdeleRing.LocallyCompact
@@ -48,10 +48,11 @@ variable {K H : Type u} [Field K] [NumberField K] [CommRing H] [HopfAlgebra K H]
 Their tensor is required to occur as a subquotient of automorphic forms. -/
 abbrev AutomorphicRepresentation := open Classical in
   FactoredRepresentation.{a, a} (rationalSubgroupOfInfinitePlacesFinite (𝓞 K) K H) d.height
-    (GKModule.ProductHom.ofLieGroups (fun w ↦ 𝓘(ℝ, (d.models w).E))
+    (GKModule.ProductHom.ofLieGroups (fun w ↦ 𝓘(ℝ, (d.lieModels w).E))
       (InfiniteLocalPoints K H) d.compactSubgroup)
     (d.integralModel.restrictedProductContinuousMulEquiv Set.finite_empty)
-    (fun w ↦ compactDifferential 𝓘(ℝ, (d.models w).E) (d.compactSubgroup w) 𝓘(ℝ, (d.models w).F))
+    (fun w ↦ (d.compactSubgroup w).complexifiedSubtypeDifferential
+      𝓘(ℝ, (d.lieModels w).F) 𝓘(ℝ, (d.lieModels w).E))
 
 open Classical in
 /-- At every finite place the local representation is smooth and admissible.

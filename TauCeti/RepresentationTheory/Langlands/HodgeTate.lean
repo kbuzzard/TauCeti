@@ -36,7 +36,10 @@ namespace TauCeti.LanglandsDual.Presentation
 -- representation of the normal subgroup of the semidirect product.
 attribute [local instance 2000] Ring.toIntAlgebra
 
-variable {k : Type} [Field k] {G : ReductiveCommHopfAlgCat.{0} k} (D : Presentation G)
+universe v w z
+
+variable {k : Type} [Field k] {G : ReductiveCommHopfAlgCat.{0} k}
+  (D : Presentation.{0, v, w, z} G)
 
 variable (s : D.Test) (p : ℕ) [Fact p.Prime] (ρ : D.Parameter (PadicAlgCl p))
 
@@ -107,7 +110,7 @@ theorem compares_iff_exists_conj (x : D.absolute.character) :
         ((ContinuousRep.ofFramed (M.matrices.comp d)).toRepresentation.restrictScalars ℚ_[p]) ∧
         ∃ g : D.Points ℂ_[p], ∀ m v,
           v ∈ j.framedHodgeTateSpace (M.matrices.comp d).toMonoidHom m ↔
-            ∀ t : ℂ_[p]ˣ, s.normalRep ℂ_[p] (g * D.model.cocharacterMap x t * g⁻¹) v =
+            ∀ t : ℂ_[p]ˣ, s.normalRep ℂ_[p] (g * D.model.cocharacterPoints x t * g⁻¹) v =
               ((t ^ m : ℂ_[p]ˣ) : ℂ_[p]) • v := by
   unfold Compares
   apply and_congr_right

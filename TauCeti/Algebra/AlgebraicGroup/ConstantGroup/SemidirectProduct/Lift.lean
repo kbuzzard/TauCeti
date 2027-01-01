@@ -36,28 +36,30 @@ variable {k : Type u} [CommRing k] {H : _root_.CommHopfAlgCat.{u} k}
   [TopologicalSpace R] [ContinuousAdd R] [ContinuousConstSMul K R]
   {Γ : Type*} [Monoid Γ] [TopologicalSpace Γ] {η : Γ →ₜ* Q}
 
-local notation "Lifts" => ContinuousLift (CommHopfAlgCat.pointsAction a R) η
-
 /-- Compose a continuous lift of a fixed homomorphism with the chosen faithful action. -/
-def onLift (ρ : Lifts) : Γ →ₜ* GL (Fin s.dim) R where
+def onLift (ρ : ContinuousLift (CommHopfAlgCat.pointsAction a R) η) :
+    Γ →ₜ* GL (Fin s.dim) R where
   toMonoidHom := (s.realize R).comp ρ.val.toMonoidHom
   continuous_toFun := (s.continuous_realize R).comp ρ.val.continuous
 
-theorem onLift_apply (ρ : Lifts) (g : Γ) : s.onLift ρ g = s.realize R (ρ.val g) := (rfl)
+theorem onLift_apply (ρ : ContinuousLift (CommHopfAlgCat.pointsAction a R) η) (g : Γ) :
+    s.onLift ρ g = s.realize R (ρ.val g) := (rfl)
 
 /-- Restricting the source of the lift restricts the matrix action by the same map. -/
 @[simp] theorem onLift_restrict {Δ : Type*} [Monoid Δ] [TopologicalSpace Δ]
-    (f : Δ →ₜ* Γ) (ρ : Lifts) :
+    (f : Δ →ₜ* Γ) (ρ : ContinuousLift (CommHopfAlgCat.pointsAction a R) η) :
     s.onLift (ContinuousLift.restrict f ρ) = (s.onLift ρ).comp f := by
   refine ContinuousMonoidHom.ext fun g ↦ ?_
-  rw [onLift_apply, ContinuousLift.restrict_val]
-  exact (s.onLift_apply ρ (f g)).symm
+  simp only [onLift_apply, ContinuousLift.restrict_val, ContinuousMonoidHom.coe_comp,
+    Function.comp_apply]
 
 /-- A single faithful representation detects equality of lifts of a fixed map. -/
 theorem onLift_injective : Function.Injective (s.onLift (R := R) (η := η)) := by
   intro ρ σ h
-  exact ContinuousLift.ext fun g ↦
-    left_eq_of_semidirectPoint_eq a ((s.realize_eq_iff R).mp (DFunLike.congr_fun h g))
+  refine ContinuousLift.ext fun g ↦ left_eq_of_semidirectPoint_eq a ?_
+  have hg := DFunLike.congr_fun h g
+  rw [onLift_apply, onLift_apply] at hg
+  exact (s.realize_eq_iff R).mp hg
 
 section Conjugacy
 

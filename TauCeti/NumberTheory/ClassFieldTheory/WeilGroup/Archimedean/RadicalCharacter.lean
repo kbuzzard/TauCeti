@@ -33,7 +33,9 @@ public section
 
 noncomputable section
 
-namespace TauCeti.ClassFieldTheory.WeilGroupReal
+namespace MonoidHom
+
+open TauCeti.ClassFieldTheory TauCeti.ClassFieldTheory.WeilGroupReal
 
 variable {N Γ A : Type*} [Group N] [Group Γ] [CommGroup A] {φ : Γ →* MulAut N}
   (r : WeilGroupReal →* N ⋊[φ] Γ) (χ : N →* A)
@@ -66,8 +68,8 @@ theorem continuous_radicalCharacter_iff [TopologicalSpace A] :
 
 variable {r} {s : WeilGroupReal →* N ⋊[φ] Γ}
 
-/-- For a single norm value only the conjugacy class of the corresponding
-Weil element matters. -/
+/-- If the parameters `r` and `s` send `w` to conjugate elements of `N ⋊[φ] Γ`,
+their radical characters agree at `norm w`. -/
 theorem radicalCharacter_norm_eq_of_isConj {w : WeilGroupReal} (h : IsConj (r w) (s w)) :
     radicalCharacter r χ hχ (norm w) = radicalCharacter s χ hχ (norm w) := by
   rw [radicalCharacter_norm, radicalCharacter_norm]
@@ -81,4 +83,4 @@ theorem radicalCharacter_eq_of_isConj (h : ∀ w, IsConj (r w) (s w)) :
   obtain ⟨w, rfl⟩ := norm_surjective x
   exact radicalCharacter_norm_eq_of_isConj χ hχ (h w)
 
-end TauCeti.ClassFieldTheory.WeilGroupReal
+end MonoidHom

@@ -7,7 +7,7 @@ module
 
 public import TauCeti.RepresentationTheory.Automorphic.Compatible
 public import TauCeti.RepresentationTheory.GKModule.Compatible.TensorTrivial
-public import TauCeti.RepresentationTheory.GKModule.ExternalTensor.Admissible
+public import TauCeti.RepresentationTheory.GKModule.CommutingAction.ExternalTensor.Admissible
 public import TauCeti.RepresentationTheory.Tensor.Restricted.IrreducibleFactors
 public import TauCeti.RepresentationTheory.Tensor.Restricted.Local
 
@@ -72,7 +72,7 @@ theorem isAutomorphicRepresentation_restrictedTensor_iff_of_equiv
   intro hw'
   rw [isAutomorphicRepresentation_iff, isAutomorphicRepresentation_iff]
   exact exists_congr fun A ↦
-    GKModule.externalTensor_isIrreducibleAdmissibleSubquotientOf_iff A.joint q hq
+    GKModule.isIrreducibleAdmissibleSubquotientOf_externalTensor_iff_of_bijective A.joint q hq
       ((Representation.Equiv.restrictedTensor hw hw' (fun i ↦ (e i).smulOfUnit (c i))
         (eventually_cofinite.mp (by
           simpa only [Representation.Equiv.smulOfUnit_apply] using hc))).res p)
@@ -99,20 +99,19 @@ variable {p : D ≃ₜ* Πʳ i, [F i, J i]}
 
 /-- The factor at infinity is irreducible because the full tensor is. -/
 theorem isIrreducible (h : IsAutomorphicTensor Γ height p M σ w) : M.IsIrreducible :=
-  GKModule.isIrreducible_left_of_externalTensor h.occurs.isIrreducible
+  h.occurs.isIrreducible.of_externalTensor_left
 
 /-- The joint occurrence condition implies the Harish-Chandra condition at infinity. -/
 theorem isHarishChandraModule (h : IsAutomorphicTensor Γ height p M σ w)
     (hD : IsCoinitial {B : OpenSubgroup D | IsCompact (B : Set D)}) :
     M.IsHarishChandraModule :=
-  GKModule.isHarishChandraModule_of_externalTensor hD h.occurs.isIrreducible
-    h.occurs.isAdmissible
+  h.occurs.isIrreducible.isHarishChandraModule_of_externalTensor h.occurs.isAdmissible hD
 
 /-- The restricted tensor of the finite local representations is irreducible. -/
 theorem isIrreducible_restrictedTensor (h : IsAutomorphicTensor Γ height p M σ w) :
     Representation.IsIrreducible
       ((Representation.restrictedTensor σ w h.eventually_fixed).comp p.toMonoidHom) :=
-  GKModule.isIrreducible_right_of_externalTensor h.occurs.isIrreducible
+  h.occurs.isIrreducible.of_externalTensor_right
 
 /-- Admissibility of the finite action follows directly from joint admissibility,
 without separate assumptions on the dimensions of the spherical spaces. -/
@@ -120,7 +119,7 @@ theorem isAdmissible_restrictedTensor (h : IsAutomorphicTensor Γ height p M σ 
     Representation.IsAdmissible
       ((Representation.restrictedTensor σ w h.eventually_fixed).comp p.toMonoidHom) := by
   have := h.isIrreducible.nontrivial
-  exact GKModule.isAdmissible_right_of_externalTensor h.occurs.isAdmissible
+  exact h.occurs.isAdmissible.of_externalTensor_right
 
 /-- Zero reference vectors can only occur at finitely many exceptional places. -/
 theorem eventually_ref_ne_zero (h : IsAutomorphicTensor Γ height p M σ w) :
@@ -145,15 +144,15 @@ theorem isAdmissible_factor (h : IsAutomorphicTensor Γ height p M σ w)
   exact Representation.IsAdmissible.of_restrictedTensor_comp (hw := h.eventually_fixed)
     (p := p.toMonoidHom) p.toHomeomorph.isQuotientMap.isCoinducing hD i
 
-/-- Occurrence forces the factor at infinity to be compatible with the
-differential of the chosen compact subgroup inclusion. -/
+/-- When the compact subgroup inclusion is smooth, occurrence forces the factor
+at infinity to be compatible with its differential. -/
 theorem isCompatible (h : IsAutomorphicTensor Γ height p M σ w)
     {E' H' : Type*} [NormedAddCommGroup E'] [NormedSpace ℝ E'] [TopologicalSpace H']
     {I' : ModelWithCorners ℝ E' H'} [ChartedSpace H' K]
     (hK : ContMDiff I' I ∞ (K.subtype : K → G)) :
-    M.IsCompatible (compactDifferential I K I') := by
+    M.IsCompatible (K.complexifiedSubtypeDifferential I' I) := by
   have := h.isIrreducible_restrictedTensor.nontrivial
-  exact GKModule.isCompatible_tensorTrivial_iff.mp (h.occurs.isCompatible hK)
+  exact GKModule.isCompatible_tensor_trivial_iff.mp (h.occurs.isCompatible hK)
 
 /-- Local equivalences may carry the reference lines to one another with
 different scalars at each place. The exceptional set can also be changed. -/

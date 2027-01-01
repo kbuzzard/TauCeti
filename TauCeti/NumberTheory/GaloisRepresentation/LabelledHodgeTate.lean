@@ -5,10 +5,9 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import Mathlib.Algebra.Module.Projective
 public import TauCeti.NumberTheory.Padics.Complex.HodgeTate.Weight.Period
 public import TauCeti.RepresentationTheory.OfGL
-public import TauCeti.RepresentationTheory.PeriodRing.Labelled
+public import TauCeti.RepresentationTheory.PeriodRing.Labelled.Basic
 import TauCeti.LinearAlgebra.Matrix.BaseChange
 import TauCeti.RepresentationTheory.BaseChange.OfGL
 import TauCeti.RepresentationTheory.PeriodRing.Labelled.BaseChange
@@ -31,7 +30,7 @@ public section
 
 noncomputable section
 
-open TauCeti TensorProduct
+open TauCeti TauCeti.GaloisRep TensorProduct
 open scoped Matrix
 
 variable {p : ℕ} [Fact p.Prime] {Γ : Type*} [Monoid Γ]
@@ -49,7 +48,8 @@ twisting by −m. The filtration index is −m. -/
 def labeledHodgeTateSpace (m : ℤ) : Submodule ℂ_[p] (ℂ_[p] ⊗[E] V) :=
   letI := MulSemiringAction.compHom ℂ_[p] j
   letI := SMul.comp.smulCommClass (α := ℂ_[p]) (β := ℚ_[p]) j
-  ρ.labeledPeriodSpace ℂ_[p] ((Units.coeHom ℚ_[p]).comp (j.rationalCyclotomicCharacter ^ m))
+  ρ.labeledPeriodSpace ℂ_[p] ((Units.coeHom ℚ_[p]).comp
+    ((padicIntUnitsInclusion p).toMonoidHom.comp (cyclotomicCharacterComp j) ^ m))
 
 /-- Project the common eigenspace for the full group before taking the span.
 A condition only near the identity would give a different source space. -/
@@ -67,21 +67,25 @@ theorem labeledHodgeTateSpace_eq_span_periodInvariants (m : ℤ) :
     ρ.labeledHodgeTateSpace j m = Submodule.span ℂ_[p]
       (mapOfCompatibleSMul E ℚ_[p] ℂ_[p] ℂ_[p] V ''
         (((ρ.restrictScalars ℚ_[p]).charTwist
-          (j.rationalCyclotomicCharacter ^ (-m))).periodInvariants ℂ_[p] ℚ_[p] :
+          ((padicIntUnitsInclusion p).toMonoidHom.comp (cyclotomicCharacterComp j) ^
+            (-m))).periodInvariants ℂ_[p] ℚ_[p] :
             Set (ℂ_[p] ⊗[ℚ_[p]] V))) := by
-  have h : j.rationalCyclotomicCharacter ^ (-m) = (j.rationalCyclotomicCharacter ^ m)⁻¹ := by
+  let χ := (padicIntUnitsInclusion p).toMonoidHom.comp (cyclotomicCharacterComp j)
+  have h : χ ^ (-m) = (χ ^ m)⁻¹ := by
     refine MonoidHom.ext fun g ↦ ?_
     rw [pow_apply, inv_apply, pow_apply, zpow_neg]
   rw [labeledHodgeTateSpace, labeledPeriodSpace_eq_span_periodInvariants_charTwist_inv, h]
 
 /-- A scalar action through χ_cyc^m contributes the whole space at weight m. -/
 theorem labeledHodgeTateSpace_eq_top_of_scalar (m : ℤ)
-    (h : ∀ g v, ρ g v = ((j.rationalCyclotomicCharacter g ^ m : ℚ_[p]ˣ) : ℚ_[p]) • v) :
+    (h : ∀ g v, ρ g v =
+      ((padicIntUnitsInclusion p (cyclotomicCharacterComp j g) ^ m : ℚ_[p]ˣ) : ℚ_[p]) • v) :
     ρ.labeledHodgeTateSpace j m = ⊤ := by
   let := MulSemiringAction.compHom ℂ_[p] j
   have := SMul.comp.smulCommClass (α := ℂ_[p]) (β := ℚ_[p]) j
   exact ρ.labeledPeriodSpace_eq_top_of_scalar ℂ_[p]
-    ((Units.coeHom ℚ_[p]).comp (j.rationalCyclotomicCharacter ^ m)) h
+    ((Units.coeHom ℚ_[p]).comp
+      ((padicIntUnitsInclusion p).toMonoidHom.comp (cyclotomicCharacterComp j) ^ m)) h
 
 end Representation
 
@@ -113,12 +117,12 @@ theorem framedHodgeTateSpace_le_iff (m : ℤ) (U : Submodule ℂ_[p] (ι → ℂ
     letI := SMul.comp.smulCommClass (α := ℂ_[p]) (β := ℚ_[p]) j
     j.framedHodgeTateSpace r m ≤ U ↔ ∀ x : ℂ_[p] ⊗[ℚ_[p]] (ι → E),
       (∀ g, ((ofGL r).restrictScalars ℚ_[p]).periodAction ℂ_[p] g x =
-        ((j.rationalCyclotomicCharacter g ^ m : ℚ_[p]ˣ) : ℚ_[p]) • x) →
+        ((padicIntUnitsInclusion p (cyclotomicCharacterComp j g) ^ m : ℚ_[p]ˣ) : ℚ_[p]) • x) →
       piScalarRight E ℂ_[p] ℂ_[p] ι (mapOfCompatibleSMul E ℚ_[p] ℂ_[p] ℂ_[p] (ι → E) x) ∈ U := by
   rw [framedHodgeTateSpace_eq_map, Submodule.map_le_iff_le_comap, labeledHodgeTateSpace,
     labeledPeriodSpace_le_iff]
-  simp only [comp_apply, pow_apply, Units.coeHom_apply, Submodule.mem_comap,
-    LinearEquiv.coe_toLinearMap]
+  simp only [comp_apply, pow_apply, Units.coeHom_apply, ContinuousMonoidHom.coe_toMonoidHom,
+    MonoidHom.coe_ofClass, Submodule.mem_comap, LinearEquiv.coe_toLinearMap]
 
 variable {r} {r' : Γ →* GL ι E}
 
@@ -134,7 +138,8 @@ theorem map_framedHodgeTateSpace (a : GL ι E) (ha : ∀ g, a * r g = r' g * a) 
   rw [framedHodgeTateSpace_eq_map, framedHodgeTateSpace_eq_map, ← Submodule.map_comp,
     ← Matrix.piScalarRight_comp_baseChange_mulVecLin, Submodule.map_comp]
   have h := (a.ofGLIntertwiner ha).map_labeledPeriodSpace ℂ_[p]
-    ((Units.coeHom ℚ_[p]).comp (j.rationalCyclotomicCharacter ^ m))
+    ((Units.coeHom ℚ_[p]).comp
+      ((padicIntUnitsInclusion p).toMonoidHom.comp (cyclotomicCharacterComp j) ^ m))
   rw [Equiv.toLinearEquiv_toLinearMap, Matrix.GeneralLinearGroup.ofGLIntertwiner_toLinearMap] at h
   exact congrArg (Submodule.map _) h
 
@@ -170,8 +175,9 @@ theorem framedHodgeTateSpace_baseChange (u : Γ →* GL ι R) (m : ℤ) :
   have := SMul.comp.smulCommClass (α := ℂ_[p]) (β := ℚ_[p]) j
   rw [framedHodgeTateSpace_eq_map, framedHodgeTateSpace_eq_map, labeledHodgeTateSpace,
     labeledHodgeTateSpace, ← e.map_labeledPeriodSpace ℂ_[p]
-      ((Units.coeHom ℚ_[p]).comp (j.rationalCyclotomicCharacter ^ m)), ← Submodule.map_comp, h,
-    Submodule.map_comp, map_labeledPeriodSpace_baseChange]
+      ((Units.coeHom ℚ_[p]).comp
+        ((padicIntUnitsInclusion p).toMonoidHom.comp (cyclotomicCharacterComp j) ^ m)),
+    ← Submodule.map_comp, h, Submodule.map_comp, map_labeledPeriodSpace_baseChange]
 
 end Extension
 

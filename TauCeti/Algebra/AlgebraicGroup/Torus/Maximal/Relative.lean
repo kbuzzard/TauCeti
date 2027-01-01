@@ -95,11 +95,11 @@ theorem IsMaximalTorus.isMaximalTorusIn (h : IsMaximalTorus k H.obj I)
   (isMaximalTorusIn_univ_iff.mpr h).mono (Set.subset_univ _) hS
 
 open CategoryTheory in
-/-- Inverse image along the coordinate Hopf algebra isomorphism `e : H ≃ₐc[k] K`
-preserves and reflects maximality among tori subject to a condition on rational points.
-The condition on the source is the preimage under the induced point map.
-This is the relative analogue of `IsMaximalTorus.comapOfIso_iff`, using quotient
-isomorphisms as in `FiniteTypeCommHopfAlgCat.minimal_quotientProperty_comapOfIso`. -/
+/-- The isomorphism `e : H ≃ₐc[k] K` induces a map from rational points of `K` to those of
+`H`. The inverse image of `I` in `H` defines a torus maximal among those with rational points
+in `T` if and only if `I` defines a torus in `K` maximal among those whose rational points
+belong to the preimage of `T` under this map.
+This is the relative analogue of `IsMaximalTorus.comapOfIso_iff`. -/
 @[simp]
 theorem _root_.BialgEquiv.isMaximalTorusIn_comapOfSurjective_iff
     {K : FiniteTypeCommHopfAlgCat.{u, u} k} {I : HopfIdeal k K} (e : H ≃ₐc[k] K) :
@@ -113,13 +113,11 @@ theorem _root_.BialgEquiv.isMaximalTorusIn_comapOfSurjective_iff
       ↑(quotientPointsSubgroup H.obj J (CommAlgCat.of k k)) ⊆ T}
   have hsurj : P ⊆ Set.range c := fun J _ ↦
     ⟨_, comapOfSurjective_bialgEquiv_symm_apply J e⟩
-  change Minimal (· ∈ P) (c I) ↔ _
-  rw [c.minimal_apply_mem_iff hsurj, IsMaximalTorusIn]
+  have key := c.minimal_apply_mem_iff hsurj (x := I)
+  simp only [P, c, OrderEmbedding.coe_ofMapLEIff, Set.mem_ofPred_eq] at key
+  unfold IsMaximalTorusIn
+  rw [key]
   refine iff_of_eq (congrArg (fun p ↦ Minimal p I) (funext fun J ↦ propext ?_))
-  change torusCommHopfAlgProperty k (FiniteTypeCommHopfAlgCat.quotient H
-    (J.comapOfSurjective e.toBialgHom e.surjective)) ∧
-    ↑(quotientPointsSubgroup H.obj (J.comapOfSurjective e.toBialgHom e.surjective)
-      (CommAlgCat.of k k)) ⊆ T ↔ _
   refine and_congr ?_ ?_
   · let φ : H ≅ K := ObjectProperty.isoMk _ (_root_.CommHopfAlgCat.isoMk e)
     have hφ : FiniteTypeCommHopfAlgCat.toBialgHom φ.hom = e.toBialgHom := by
@@ -134,7 +132,9 @@ theorem _root_.BialgEquiv.isMaximalTorusIn_comapOfSurjective_iff
       BialgHom.quotientPointsSubgroup_comapOfSurjective_eq_map e.toBialgHom e.surjective J _
     rw [himage, Subgroup.coe_map, Set.image_subset_iff]
 
-/-- Conjugating a torus pulls the test on its points back by the same conjugation. -/
+/-- The conjugate of `I` by `g` defines a torus maximal among those with rational points in
+`T` if and only if `I` defines a torus maximal among those whose rational points are carried
+into `T` by conjugation by `g`. -/
 @[simp]
 theorem isMaximalTorusIn_conjugate_iff (g : WithConv (H →ₐ[k] k)) :
     IsMaximalTorusIn H T (I.conjugate g) ↔ IsMaximalTorusIn H (MulAut.conj g ⁻¹' T) I := by
@@ -144,9 +144,10 @@ theorem isMaximalTorusIn_conjugate_iff (g : WithConv (H →ₐ[k] k)) :
   rw [Set.mem_preimage, Set.mem_preimage, HopfAlgebra.mapDomain_pointConjugationBialgEquiv_self,
     MulAut.conj_apply]
 
-/-- Transport relative maximality when the point condition after conjugation is given
-by a membership test. In particular, this applies to conjugation by a member of a subgroup
-when the condition is membership in that subgroup. -/
+/-- Suppose `I` defines a torus maximal among those whose rational points lie in `S`.
+If conjugation by `g` carries `S` onto `T`, meaning `g * x * g⁻¹ ∈ T ↔ x ∈ S` for every `x`,
+then `I.conjugate g` defines a torus maximal among those whose rational points lie in `T`.
+For example, `S` and `T` can be the same subgroup containing `g`. -/
 theorem IsMaximalTorusIn.conjugate (h : IsMaximalTorusIn H S I) (g : WithConv (H →ₐ[k] k))
     (hST : ∀ x : WithConv (H →ₐ[k] k), g * x * g⁻¹ ∈ T ↔ x ∈ S) :
     IsMaximalTorusIn H T (I.conjugate g) := by

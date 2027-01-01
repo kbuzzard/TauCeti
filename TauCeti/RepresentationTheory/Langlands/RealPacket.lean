@@ -371,16 +371,18 @@ attribute [local instance] LieGroup.minSmoothness_of_isRCLikeNormedField
   ContMDiffMul.boundarylessManifold
 attribute [local instance 2000] Ring.toIntAlgebra
 
+universe v₁ v₂ v₃
+
 variable {K : Type} [Field K] [NumberField K] {G : ReductiveCommHopfAlgCat.{0} K}
   {aux : AutomorphicData K G.obj.obj} (π : AutomorphicRepresentation.{0, 0} aux)
-  (D : Presentation G) {w : InfinitePlace K} {c : absoluteGaloisGroup K}
+  (D : Presentation.{0, v₁, v₂, v₃} G) {w : InfinitePlace K} {c : absoluteGaloisGroup K}
   {hc : IsComplexConjugation w c}
 
 section
 
 variable [Algebra K ℝ] (h : RealPlaceEmbedding hc) {l : realRing G →ₐc[ℝ] LaurentPolynomial ℝ}
   (M : Levi l) {W : Type} [NormedAddCommGroup W] [InnerProductSpace ℂ W]
-  (σ : ContRepresentation ℂ (RealSeries.points M.group.obj.obj) W)
+  (σ : ContRepresentation ℂ (RealPoints.points M.group.obj.obj) W)
 
 /-- The quotient of normalized induction for the actual infinite factor.
 Right translation acts on functions on the given completion. -/
@@ -409,12 +411,12 @@ induction criterion for the infinite factor. The exponent and the chamber
 condition use the same weight. -/
 structure Induces (L : Presentation M.group) (b : BasedLevi D L)
     (κ : absoluteGaloisGroup ℝ) (s : L.RealParameter κ)
-    (m : RealSeries.Model.{0} M.group.obj.obj) (N : m.ModuleData.{0})
+    (m : RealPoints.Model.{0} M.group.obj.obj) (N : m.IrreducibleAdmissible.{0})
     (μ : L.absolute.character) : Prop where
   conjugation : ComplexEmbedding.IsConj (Labels.prolong (algebraMap ℝ ℂ)) κ
   hasType : HasType h M b
   transport : Nonempty (Transport b r s)
-  discrete : RealSeries.RelativeDiscrete L s m N σ μ
+  discrete : RealPoints.RelativeDiscrete L s m N σ μ
   chamber : b.InChamber κ μ
   quotient : IsLanglandsQuotient π h M σ
 
@@ -425,23 +427,24 @@ induction has its infinite factor as a quotient. No packet is supplied
 as an input. -/
 def InPacket (hc : IsComplexConjugation w c) (r : D.RealParameter c) : Prop :=
     ∃ (_ : Algebra K ℝ) (h : RealPlaceEmbedding hc) (l : realRing G →ₐc[ℝ] LaurentPolynomial ℝ)
-      (M : Levi l) (L : Presentation M.group) (b : BasedLevi D L)
+      (M : Levi l) (L : Presentation.{0, v₁, v₂, v₃} M.group) (b : BasedLevi D L)
       (κ : absoluteGaloisGroup ℝ) (s : L.RealParameter κ)
-      (m : RealSeries.Model.{0} M.group.obj.obj) (N : m.ModuleData.{0}) (μ : L.absolute.character)
+      (m : RealPoints.Model.{0} M.group.obj.obj) (N : m.IrreducibleAdmissible.{0})
+      (μ : L.absolute.character)
       (W : Type) (_ : NormedAddCommGroup W) (_ : InnerProductSpace ℂ W)
-      (σ : ContRepresentation ℂ (RealSeries.points M.group.obj.obj) W),
+      (σ : ContRepresentation ℂ (RealPoints.points M.group.obj.obj) W),
         Induces π D h M σ r L b κ s m N μ
 
 theorem inPacket_iff (hc : IsComplexConjugation w c) (r : D.RealParameter c) :
     InPacket π D hc r ↔
       ∃ (_ : Algebra K ℝ) (h : RealPlaceEmbedding hc)
           (l : realRing G →ₐc[ℝ] LaurentPolynomial ℝ) (M : Levi l)
-          (L : Presentation M.group) (b : BasedLevi D L)
+          (L : Presentation.{0, v₁, v₂, v₃} M.group) (b : BasedLevi D L)
           (κ : absoluteGaloisGroup ℝ) (s : L.RealParameter κ)
-          (m : RealSeries.Model.{0} M.group.obj.obj) (N : m.ModuleData.{0})
+          (m : RealPoints.Model.{0} M.group.obj.obj) (N : m.IrreducibleAdmissible.{0})
           (μ : L.absolute.character)
           (W : Type) (_ : NormedAddCommGroup W) (_ : InnerProductSpace ℂ W)
-          (σ : ContRepresentation ℂ (RealSeries.points M.group.obj.obj) W),
+          (σ : ContRepresentation ℂ (RealPoints.points M.group.obj.obj) W),
             Induces π D h M σ r L b κ s m N μ :=
   Iff.rfl
 

@@ -11,7 +11,7 @@ public import TauCeti.Algebra.AlgebraicGroup.SplitTorus.Character.Lattice
 public import TauCeti.Algebra.AlgebraicGroup.Torus.Cocharacter.Basic
 public import Mathlib.Algebra.Group.Equiv.TypeTags
 public import Mathlib.LinearAlgebra.PerfectPairing.Basic
-import TauCeti.Algebra.Module.Submodule.Union
+import TauCeti.Algebra.Group.Hom.Avoidance
 
 /-!
 # The character–cocharacter perfect pairing of a split torus

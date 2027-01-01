@@ -7,13 +7,13 @@ module
 
 public import TauCeti.Algebra.AlgebraicGroup.Cocharacter.PositiveSplitCenter
 public import TauCeti.Geometry.Lie.Tangent.ComplexDerivation
-public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Reductive.PositiveSystem
+public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Reductive.Infinitesimal
 public import TauCeti.RepresentationTheory.GKModule.SquareIntegrable
 public import TauCeti.Algebra.AlgebraicGroup.LanglandsDual.Cocharacter
 public import TauCeti.RepresentationTheory.Automorphic.RadicalSign
 public import TauCeti.RepresentationTheory.Langlands.InfinitesimalWeight
 public import TauCeti.RepresentationTheory.Langlands.RealLevi
-public import TauCeti.RepresentationTheory.Langlands.RealSeries.Model
+public import TauCeti.RepresentationTheory.GKModule.RealPoints
 import TauCeti.Algebra.GroupWithZero.Units.Basic
 
 /-!
@@ -36,7 +36,7 @@ open TauCeti TauCeti.PointTopology
 open TauCeti.Lie TauCeti.Bialgebra TauCeti.Cocharacter WithConv Manifold
 open scoped Manifold ContDiff TensorProduct
 
-namespace TauCeti.Langlands.RealSeries
+namespace TauCeti.RealPoints
 
 attribute [local instance] LieGroup.minSmoothness_of_isRCLikeNormedField
   ContMDiffMul.boundarylessManifold
@@ -64,13 +64,13 @@ theorem sign_sq (a : H →ₐc[ℝ] LaurentPolynomial ℝ)
 
 end Model
 
-end TauCeti.Langlands.RealSeries
+end TauCeti.RealPoints
 
 open TauCeti TauCeti.LanglandsDual TauCeti.PointTopology
 open TauCeti.Lie TauCeti.Bialgebra WithConv Manifold LieAlgebra
 open scoped Manifold ContDiff TensorProduct
 
-namespace TauCeti.Langlands.RealSeries
+namespace TauCeti.RealPoints
 
 attribute [local instance] LieGroup.minSmoothness_of_isRCLikeNormedField
   ContMDiffMul.boundarylessManifold
@@ -120,9 +120,9 @@ theorem torusPoints_injective {n : ℕ} (T : GeometricTorus S n) :
 /-- Both the integral lattice and the Cartan coordinates must refer to this
 same torus. The ambient conjugation fixes its identification with the based datum. -/
 structure Coordinates where
-  [reductive : HasCentralRadical ℂ m.algebra]
+  [reductive : HasCentralRadical ℂ m.complexLieAlgebra]
   /-- A Cartan subalgebra of the derived Lie algebra. -/
-  cartan : LieSubalgebra ℂ (derivedSeries ℂ m.algebra 1)
+  cartan : LieSubalgebra ℂ (derivedSeries ℂ m.complexLieAlgebra 1)
   [isCartan : cartan.IsCartanSubalgebra]
   /-- A maximal torus of the complex group to which the Cartan coordinates refer. -/
   torus : GeometricTorus S L.absolute.rank
@@ -135,16 +135,16 @@ structure Coordinates where
     torusPoints torus (t.comp (AddEquiv.toMultiplicative identify.toAddEquiv).toMonoidHom) =
       conjugator * Labels.absoluteTorus L.absolute (algebraMap ℝ ℂ) t * conjugator⁻¹
   /-- Identify the centre and the Cartan subalgebra together with the Lie algebra of the torus. -/
-  tangent : (center ℂ m.algebra × cartan) ≃ₗ[ℂ] torusTangent L.absolute.rank
+  tangent : (center ℂ m.complexLieAlgebra × cartan) ≃ₗ[ℂ] torusTangent L.absolute.rank
   /-- Both descriptions act identically on regular functions at the identity. -/
-  commutes : ∀ (z : center ℂ m.algebra) (x : cartan) (a : ℂ ⊗[ℝ] S.obj.obj),
+  commutes : ∀ (z : center ℂ m.complexLieAlgebra) (x : cartan) (a : ℂ ⊗[ℝ] S.obj.obj),
     CounitAlgebra.algEquivSelf ℂ _ ℂ
       (derivationCompLieHom (B := ℂ) torus.coordinateMap.hom (tangent (z, x)) a) =
     complexLeftInvariantDerivation 𝓘(ℝ, m.E) (points S.obj.obj) (z.val + x.val.val) (m.eval a) 1
 
 attribute [instance] Coordinates.isCartan
 
-variable {L m} (c : Coordinates L m) (D : m.ModuleData.{0})
+variable {L m} (c : Coordinates L m) (D : m.IrreducibleAdmissible.{0})
 
 /-- The ordinary infinitesimal character, in the same normalization as
 the infinite factor of the automorphic representation. It suffices to test one
@@ -163,12 +163,12 @@ theorem Coordinates.hasWeight_iff (μ : L.absolute.character) :
       ∀ b, HasInfinitesimalWeight b D.V (χ.comp (.inl ℂ _ _)) (χ.comp (.inr ℂ _ _)) :=
   Iff.rfl
 
-end TauCeti.Langlands.RealSeries
+end TauCeti.RealPoints
 
 open TauCeti.LanglandsDual Field
 open scoped SemidirectProduct
 
-namespace TauCeti.Langlands.RealSeries
+namespace TauCeti.RealPoints
 
 attribute [local instance 2000] Ring.toIntAlgebra
 
@@ -194,7 +194,7 @@ theorem isFirstExponent_weyl_iff (μ : L.absolute.character) (w : L.absolute.pai
     IsFirstExponent L r (w.val.weightMap μ) ↔ IsFirstExponent L r μ := by
   rw [IsFirstExponent, IsFirstExponent, L.classOf_weightCocharacter_weyl]
 
-open TauCeti.Cocharacter TauCeti.LanglandsDual.Presentation in
+open TauCeti.Cocharacter TauCeti.Langlands TauCeti.LanglandsDual.Presentation in
 /-- Conjugating the Weil homomorphism by a dual point conjugates its first exponent
 by that same point. In particular, the test against an integral weight is unchanged. -/
 theorem isFirstExponent_iff_of_conjugate {s : L.RealParameter κ} (g : L.Points ℂ)
@@ -238,17 +238,17 @@ structure IsDualCharacter (y : L.absolute.cocharacter)
     (χ : GroupLike ℂ L.complexDual) : Prop where
   /-- The restriction to the dual torus is the character specified by `y`. -/
   torus : ∀ t : Multiplicative L.absolute.cocharacter →* ℂˣ,
-    evaluate L χ (L.model.torus t) = t (.ofAdd y)
+    evaluate L χ (L.model.torusPoints t) = t (.ofAdd y)
   /-- The character is invariant under the pinned action of the real Galois group. -/
   invariant : ∀ γ g, evaluate L χ (L.galoisActionOnPoints ℂ γ g) = evaluate L χ g
 
-end TauCeti.Langlands.RealSeries
+end TauCeti.RealPoints
 
 open TauCeti TauCeti.PointTopology TauCeti.LanglandsDual TauCeti.Cocharacter
 open TauCeti.ClassFieldTheory TauCeti.ClassFieldTheory.WeilGroupReal Field
 open scoped ContDiff Manifold SemidirectProduct
 
-namespace TauCeti.Langlands.RealSeries
+namespace TauCeti.RealPoints
 
 attribute [local instance] LieGroup.minSmoothness_of_isRCLikeNormedField
   ContMDiffMul.boundarylessManifold
@@ -256,7 +256,7 @@ attribute [local instance 2000] Ring.toIntAlgebra
 
 variable {S : ReductiveCommHopfAlgCat.{0} ℝ} (L : Presentation S)
   {κ : absoluteGaloisGroup ℝ} (r : L.RealParameter κ)
-  (m : Model.{0} S.obj.obj) (D : m.ModuleData.{0})
+  (m : Model.{0} S.obj.obj) (D : m.IrreducibleAdmissible.{0})
 
 /-- Test the sign in the given maximal compact by pushing the
 Weil parameter to the split GL₁ L-group. -/
@@ -304,7 +304,7 @@ structure RelativeDiscrete (μ : L.absolute.character) : Prop where
   after a positive twist. -/
   squareIntegrable : D.rep.IsEssentiallySquareIntegrableGlobalization
     (TauCeti.LieAlgebra.includeRight ℝ _ ℂ).toLinearMap
-    (positiveSplitCenter ℝ S.obj.obj) σ
+    (positiveSplitCenter ℝ S.obj.obj ℝ) σ
   /-- The integral weight represents the infinitesimal character on the module. -/
   weight : ∃ f : Coordinates L m, f.HasWeight D μ
   /-- The first exponent of the parameter gives precisely this dual cocharacter class. -/
@@ -326,4 +326,4 @@ theorem RelativeDiscrete.of_conjugate {r s : L.RealParameter κ} {μ : L.absolut
   signs := (radicalSigns_iff_of_isConj L r m D s
     (isConj_iff.mpr ⟨SemidirectProduct.inl g, hg j⟩)).mp h.signs
 
-end TauCeti.Langlands.RealSeries
+end TauCeti.RealPoints

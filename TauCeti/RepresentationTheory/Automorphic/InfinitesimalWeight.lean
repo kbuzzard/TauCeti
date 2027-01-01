@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Reductive.PositiveSystem
+public import TauCeti.Algebra.Lie.HighestWeight.CentralCharacter.Reductive.Infinitesimal
 public import TauCeti.NumberTheory.NumberField.InfinitePlace.MaximalTorus
 public import TauCeti.RepresentationTheory.Automorphic.ComplexTangent
 
@@ -43,7 +43,7 @@ namespace AutomorphicData
 
 /-- The complexified real Lie algebra of the points at `w`. -/
 abbrev LocalLie :=
-  ℂ ⊗[ℝ] GroupLieAlgebra 𝓘(ℝ, (d.models w).E) (InfiniteLocalPoints K H w)
+  ℂ ⊗[ℝ] GroupLieAlgebra 𝓘(ℝ, (d.lieModels w).E) (InfiniteLocalPoints K H w)
 
 variable {w} in
 /-- The differential into the labelled geometric Lie algebra. -/

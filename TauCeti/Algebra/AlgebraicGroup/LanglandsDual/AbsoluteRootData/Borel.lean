@@ -5,7 +5,7 @@ Authors: The Tau Ceti contributors
 -/
 module
 
-public import TauCeti.Algebra.AlgebraicGroup.LanglandsDual.AbsoluteRootData
+public import TauCeti.Algebra.AlgebraicGroup.Reductive.AbsoluteRootData.Geometric
 import TauCeti.Algebra.AlgebraicGroup.Pinning.UnipotentRadical
 
 /-!
@@ -22,10 +22,13 @@ nilpotents. No rational Borel is assumed.
 
 public noncomputable section
 
+open TauCeti.ReductiveCommHopfAlgCat
+open CategoryTheory.Iso (geometricAction geometricAction_apply)
+open TauCeti.Pinning (borelPoints)
 open WithConv Field
 open scoped TensorProduct
 
-namespace TauCeti.LanglandsDual
+namespace TauCeti
 
 section Transport
 
@@ -47,11 +50,12 @@ private theorem apply_coordChange (x y : H →+* R)
     y u = x (coordChange e σ u) := by
   obtain ⟨v, rfl⟩ := EquivLike.surjective e u
   induction v using TensorProduct.inductionOn with
-  | add v w hv hw => rw [map_add, map_add, map_add, map_add, hv, hw]
+  | add v w hv hw => simp only [map_add, hv, hw]
   | tmul c a =>
     rw [coordChange_tmul, TensorProduct.tmul_eq_smul_one_tmul,
-      TensorProduct.tmul_eq_smul_one_tmul (σ.symm c), map_smul e, map_smul e,
-      Algebra.smul_def, Algebra.smul_def, map_mul, map_mul, hc, ha]
+      TensorProduct.tmul_eq_smul_one_tmul (σ.symm c)]
+    simp only [map_smul]
+    simp only [Algebra.smul_def, map_mul, hc, ha]
 
 private theorem le_ker_iff_of_equiv [Algebra.FiniteType K H] [IsAlgClosed K]
     (I : Ideal H) (hI : I.IsRadical) (t : H ≃+* H) (q : (H →ₐ[K] K) ≃ (H →ₐ[K] K)) (σ : K ≃ₐ[k] K)
@@ -83,6 +87,7 @@ private def pointAt (i : K →ₐ[k] R) (x : WithConv (A →ₐ[k] R)) : H →+*
 private theorem pointAt_apply (i : K →ₐ[k] R) (x : WithConv (A →ₐ[k] R)) (a : A) :
     pointAt e i x (e (1 ⊗ₜ[k] a)) = x.ofConv a := by
   let : Algebra K R := i.toAlgebra
+  -- The underlying ring homomorphism evaluates the point over the scalar structure from i.
   change ((e.restrictPointsMulEquiv R).symm x).ofConv _ = _
   rw [BialgEquiv.restrictPointsMulEquiv_symm_apply_tmul, one_smul]
 
@@ -102,13 +107,13 @@ private theorem pointAt_coordChange (i j : K →ₐ[k] R)
 
 end Transport
 
-universe u
+universe u v w z
 
 variable {k : Type u} [Field k] {G : ReductiveCommHopfAlgCat.{u} k}
 
 local notation "C" => AlgebraicClosure k
 
-namespace GeometricModel
+namespace ReductiveCommHopfAlgCat.GeometricModel
 
 variable (M : GeometricModel G) (σ : absoluteGaloisGroup k)
 
@@ -128,6 +133,7 @@ private theorem apply_geometricAction (x : WithConv (M.obj →ₐ[C] C)) (u : M.
   refine apply_coordChange M.modelEquiv τ (τ.toRingHom.comp x.ofConv.toRingHom)
     (geometricAction M.identify σ x).ofConv.toRingHom ?_ ?_ u
   · intro c
+    -- Evaluate the composite ring homomorphism on the copy of the coefficient field.
     change (geometricAction M.identify σ x).ofConv _ = τ (x.ofConv _)
     rw [AlgHom.commutes, AlgHom.commutes]
     exact (τ.apply_symm_apply c).symm
@@ -157,8 +163,7 @@ geometric point first and embeds the value by `i`. -/
     (a : G.obj.obj) :
     (M.mapPointAt i x).ofConv a = i (x.ofConv (M.modelEquiv (1 ⊗ₜ[k] a))) := by
   let : Algebra C R := i.toAlgebra
-  change (M.modelEquiv.restrictPointsMulEquiv R
-    (AlgHom.mapValue (Algebra.ofId C R) x)).ofConv a = _
+  rw [mapPointAt_eq_restrict]
   rw [BialgEquiv.restrictPointsMulEquiv_apply, AlgHom.mapValue_apply, ofConv_toConv]
   rfl
 
@@ -170,11 +175,11 @@ theorem mapPointAt_geometricAction (i j : C →ₐ[k] R)
   refine WithConv.ofConv_injective (AlgHom.ext fun a ↦ ?_)
   rw [mapPointAt_apply, mapPointAt_apply, modelEquiv_apply, geometricAction_apply, hij]
 
-end GeometricModel
+end ReductiveCommHopfAlgCat.GeometricModel
 
-namespace AbsoluteRootData
+namespace LanglandsDual.AbsoluteRootData
 
-variable (A : AbsoluteRootData G) (σ : absoluteGaloisGroup k)
+variable (A : AbsoluteRootData.{u, v, w, z} G) (σ : absoluteGaloisGroup k)
 
 private def correctedAction (g : WithConv (A.fiber.obj →ₐ[C] C)) :
     (A.fiber.obj →ₐ[C] C) ≃ (A.fiber.obj →ₐ[C] C) :=
@@ -190,6 +195,7 @@ private theorem correctedAction_apply (g : WithConv (A.fiber.obj →ₐ[C] C))
     (z : A.fiber.obj →ₐ[C] C) (u : A.fiber.obj) :
     A.correctedAction σ g z u = absoluteGaloisGroup.toAlgEquiv σ
       (z (A.correctedCoordinates σ g u)) := by
+  -- Under WithConv the last equivalence in correctedAction is conjugation by g.
   change (g * geometricAction A.fiber.identify σ (toConv z) * g⁻¹).ofConv u = _
   rw [← HopfAlgebra.comp_pointConjugationAlgHom_self, ofConv_toConv, AlgHom.comp_apply,
     ← HopfAlgebra.pointConjugationBialgEquiv_toAlgHom]
@@ -233,9 +239,10 @@ private theorem pointAt_conjugate (i : C →ₐ[k] R) (g : WithConv (A.fiber.obj
   let : Algebra C R := i.toAlgebra
   let q := A.fiber.modelEquiv.restrictPointsMulEquiv R
   let u := AlgHom.mapValue (Algebra.ofId C R) g
+  -- Use the same equivalence q for both the extended point and the conjugated point.
   change (q.symm (q u * x * (q u)⁻¹)).ofConv a = (q.symm x).ofConv _
-  rw [map_mul, map_mul, map_inv, MulEquiv.symm_apply_apply,
-    ← HopfAlgebra.comp_pointConjugationAlgHom]
+  simp only [map_mul, map_inv, MulEquiv.symm_apply_apply]
+  rw [← HopfAlgebra.comp_pointConjugationAlgHom]
   rfl
 
 /-- The same element that corrects the Galois action on the geometric Borel
@@ -243,7 +250,7 @@ carries its points over the two embeddings into one another. -/
 theorem mem_borelAt_iff (i j : C →ₐ[k] R)
     (hij : ∀ c, j (absoluteGaloisGroup.toAlgEquiv σ c) = i c)
     (g : WithConv (A.fiber.obj →ₐ[C] C))
-    (hg : ∀ z, z ∈ borelPoints A.pinning ↔
+    (hg : ∀ z, z ∈ borelPoints (S := C) A.pinning ↔
       g * geometricAction A.fiber.identify σ z * g⁻¹ ∈ borelPoints A.pinning)
     (x : WithConv (G.obj.obj →ₐ[k] R)) :
     x ∈ A.borelAt i ↔ A.fiber.mapPointAt j g * x * (A.fiber.mapPointAt j g)⁻¹ ∈ A.borelAt j := by
@@ -262,6 +269,6 @@ theorem mem_borelAt_iff (i j : C →ₐ[k] R)
       ← HopfAlgebra.pointConjugationBialgEquiv_toAlgHom]
     rfl
 
-end AbsoluteRootData
+end LanglandsDual.AbsoluteRootData
 
-end TauCeti.LanglandsDual
+end TauCeti

@@ -8,7 +8,7 @@ module
 public import TauCeti.Algebra.AlgebraicGroup.Borel.Pair
 public import TauCeti.Algebra.AlgebraicGroup.IntegralModel.Hecke
 public import TauCeti.Algebra.AlgebraicGroup.IntegralModel.Reductive
-public import TauCeti.NumberTheory.LocalField.Unramified.Torus
+public import TauCeti.NumberTheory.LocalField.Unramified.Torus.Basic
 public import TauCeti.NumberTheory.HeckeRing.Commensurated
 public import TauCeti.NumberTheory.HeckeRing.CosetSystem.Basic
 public import TauCeti.Topology.Algebra.PointTopology.HopfIdeal

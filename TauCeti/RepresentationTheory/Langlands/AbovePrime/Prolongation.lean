@@ -49,8 +49,8 @@ private theorem transport_inl (b : D.FiniteLGroup ℂ_[p]) (σ : Field.absoluteG
     (hb : b.right = D.absolute.splittingMap σ) (g : D.Points ℂ_[p])
     (x : D.absolute.character) (t : ℂ_[p]ˣ) :
     let r := b.left * D.galoisActionOnPoints ℂ_[p] σ g
-    b * _root_.SemidirectProduct.inl (g * D.model.cocharacterMap x t * g⁻¹) * b⁻¹ =
-      _root_.SemidirectProduct.inl (r * D.model.cocharacterMap
+    b * _root_.SemidirectProduct.inl (g * D.model.cocharacterPoints x t * g⁻¹) * b⁻¹ =
+      _root_.SemidirectProduct.inl (r * D.model.cocharacterPoints
         (D.absolute.pairing.weightRepresentation
           (D.absolute.base.basedAut.subtype.comp D.absolute.galoisAction) σ x) t * r⁻¹) := by
   dsimp only

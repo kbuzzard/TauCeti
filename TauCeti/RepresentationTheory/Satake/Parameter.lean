@@ -8,8 +8,8 @@ module
 public import TauCeti.RepresentationTheory.Satake.Data
 public import TauCeti.RepresentationTheory.HeckeAlgebra.Spherical.Coinduced
 public import TauCeti.RepresentationTheory.Hyperspecial
-public import TauCeti.NumberTheory.LocalField.Unramified.TorusValuation
-public import TauCeti.NumberTheory.LocalField.AdjointModulus
+public import TauCeti.NumberTheory.LocalField.Unramified.Torus.Valuation
+public import TauCeti.NumberTheory.LocalField.AdjointModulus.Sqrt
 
 /-!
 # Normalized Satake parameters
@@ -26,6 +26,8 @@ public noncomputable section
 open WithConv ValuativeRel Representation
 
 namespace TauCeti.SatakeData
+
+open LocalIntegration
 
 open scoped PointTopology
 
@@ -63,14 +65,14 @@ theorem smul_valuation (b : D.pair.subgroup k) (σ : Field.absoluteGaloisGroup k
 
 /-- The positive square root of the modulus on the Borel. -/
 def modulusSqrt : D.pair.subgroup k →* ℂˣ :=
-  (adjointModulusSqrt k (CommHopfAlgCat.quotient H.obj D.pair.borel)).toMonoidHom.comp
+  (adjointModulusSqrt k (CommHopfAlgCat.quotient H.obj D.pair.borel) k).toMonoidHom.comp
     (D.pair.point k).toMulEquiv.toMonoidHom
 
 variable (b : D.pair.subgroup k) (hb : b.val ∈ D.model.integralPoints)
 
 /-- Compute the normalizing character using the Borel's adjoint representation. -/
 theorem modulusSqrt_apply :
-    D.modulusSqrt b = adjointModulusSqrt k (CommHopfAlgCat.quotient H.obj D.pair.borel)
+    D.modulusSqrt b = adjointModulusSqrt k (CommHopfAlgCat.quotient H.obj D.pair.borel) k
       (D.pair.point k b) :=
   (rfl)
 
@@ -100,7 +102,7 @@ theorem valuation_eq_one : D.valuation b = 1 := by
 include hb in
 /-- The modulus factor is trivial on the intersection of the Borel and level. -/
 theorem modulusSqrt_eq_one : D.modulusSqrt b = 1 := by
-  refine adjointModulusSqrt_eq_one_of_isCompact D.isCompact_borelLevel
+  refine adjointModulusSqrt_eq_one_of_mem_of_isCompact D.isCompact_borelLevel
     (g := D.pair.point k b) ?_
   exact (D.point_mem_borelLevel_iff b).mpr hb
 

@@ -101,14 +101,14 @@ private theorem atTorus_point (τ : K →+* ℂ)
   rw [TauCeti.AlgHom.baseChangePointsMulEquiv_symm_apply, BialgHom.mapDomain_apply_apply,
     atTorus_apply, DiagonalizableGroup.pointsMulEquiv_symm_apply, WithConv.ofConv_toConv,
     point_mapAlgHom]
-  rw [absoluteTorus_eq_torusAt, D.torusAt_apply, D.model.torus_apply]
-  have he : D.model.torusPoint t =
+  rw [absoluteTorus_eq_torusAt, D.torusAt_apply, D.model.torusPoints_apply]
+  have he : D.model.torusPointsMulEquiv t =
       (DiagonalizableGroup.pointsMulEquiv (R := C) (A := ℂ)).symm
       (t.comp (AddEquiv.toMultiplicative
         D.model.characterEquiv.symm.toAddEquiv).toMonoidHom) := by
     apply (DiagonalizableGroup.pointsMulEquiv (R := C) (A := ℂ)).injective
     rw [MulEquiv.apply_symm_apply]
-    exact MonoidHom.ext fun y ↦ D.model.eval_torusPoint t y.toAdd
+    exact MonoidHom.ext fun y ↦ D.model.pointsMulEquiv_torusPointsMulEquiv t y.toAdd
   rw [he, DiagonalizableGroup.pointsMulEquiv_symm_apply, WithConv.ofConv_toConv]
 
 universe u

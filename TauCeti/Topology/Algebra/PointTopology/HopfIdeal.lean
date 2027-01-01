@@ -23,8 +23,8 @@ zero sets of the continuous evaluations at the elements of `I`.
 
 * `TauCeti.PointTopology.isEmbedding_quotientPointsHom`: the point topology on a quotient
   coordinate algebra agrees with the subspace topology on its image.
-* `TauCeti.PointTopology.quotientPointsSubgroupContinuousMulEquiv` identifies the topological
-  group of points of the quotient with the subgroup of ambient points vanishing on the ideal.
+* `TauCeti.PointTopology.quotientPointsSubgroupContinuousMulEquiv` is a multiplicative
+  homeomorphism from the points of the quotient onto the subgroup vanishing on the ideal.
 * `TauCeti.PointTopology.isClosed_quotientPointsSubgroup` gives closedness over a T1 space.
 -/
 
@@ -51,8 +51,9 @@ section
 
 variable (H : _root_.CommHopfAlgCat.{u} R) (I : HopfIdeal R H)
 
-/-- The points of the quotient Hopf algebra identify as a topological group with the subgroup
-of ambient points vanishing on `I`. No separation axiom on `A` is needed. -/
+/-- A multiplicative homeomorphism from the points of the quotient Hopf algebra to the
+subgroup of ambient points vanishing on `I`. This works for any topology on `A`. If
+`[IsTopologicalSemiring A]`, both sides are topological groups. -/
 noncomputable def quotientPointsSubgroupContinuousMulEquiv :
     WithConv (CommHopfAlgCat.quotient H I →ₐ[R] A) ≃ₜ*
       quotientPointsSubgroup H I (CommAlgCat.of R A) :=
@@ -72,13 +73,18 @@ theorem coe_quotientPointsSubgroupContinuousMulEquiv_apply
       quotientPointsHom H I (CommAlgCat.of R A) x :=
   congrArg Subtype.val (ContinuousMonoidHom.equivRangeOfIsEmbedding_apply _ _ x)
 
+-- Index the coercion by the continuous equivalence, as for the evaluation rule above.
 /-- Forgetting the topology recovers the component of the algebraic isomorphism. -/
+@[simp]
 theorem quotientPointsSubgroupContinuousMulEquiv_toMulEquiv :
-    (quotientPointsSubgroupContinuousMulEquiv A H I).toMulEquiv =
+    MulEquivClass.toMulEquiv (F := no_index _) (α := no_index _) (β := no_index _)
+      (quotientPointsSubgroupContinuousMulEquiv A H I) =
       (quotientPointsSubgroupIso H I (CommAlgCat.of R A)).groupIsoToMulEquiv := by
   refine MulEquiv.ext fun x ↦ ?_
-  change quotientPointsSubgroupContinuousMulEquiv A H I x =
-    (quotientPointsSubgroupIso H I (CommAlgCat.of R A)).hom x
+  rw [MulEquiv.coe_toMulEquiv]
+  -- The forward function of `groupIsoToMulEquiv` is the underlying group morphism
+  -- by definition. Expose that morphism so the evaluation formula matches.
+  change _ = (quotientPointsSubgroupIso H I (CommAlgCat.of R A)).hom x
   rw [quotientPointsSubgroupIso_hom_apply]
   exact Subtype.ext (coe_quotientPointsSubgroupContinuousMulEquiv_apply A H I x)
 
@@ -88,9 +94,9 @@ theorem quotientPointsSubgroupContinuousMulEquiv_symm_apply
     (quotientPointsSubgroupContinuousMulEquiv A H I).symm g =
       liftQuotientPoint H I (CommAlgCat.of R A) g
         ((mem_quotientPointsSubgroup_iff H I (CommAlgCat.of R A) g).mp g.property) := by
-  change (quotientPointsSubgroupContinuousMulEquiv A H I).toMulEquiv.symm g = _
-  rw [quotientPointsSubgroupContinuousMulEquiv_toMulEquiv]
-  exact quotientPointsSubgroupIso_inv_apply H I (CommAlgCat.of R A) g
+  rw [ContinuousMulEquiv.symm_apply_eq]
+  apply Subtype.ext
+  rw [coe_quotientPointsSubgroupContinuousMulEquiv_apply, quotientPointsHom_liftQuotientPoint]
 
 -- Again index by the equivalence, for both bundled and unbundled Hopf algebras.
 /-- To evaluate the inverse on a residue class, evaluate the ambient point on a representative. -/

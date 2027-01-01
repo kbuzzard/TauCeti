@@ -23,8 +23,9 @@ open TauCeti.ClassFieldTheory TauCeti.SemidirectProduct ValuativeRel
 
 namespace TauCeti.Langlands
 
-/-- The unramified comparison, keeping the Galois coordinate of every Weil element.
-The inverse in the lift condition specifies geometric Frobenius. -/
+/-- Inertia acts trivially on the coefficient group, and a single conjugating element
+identifies the restriction of the cocycle with the parameter attached to `t` on the whole
+Weil group. The inverse in the lift condition specifies geometric Frobenius. -/
 def IsUnramifiedAtPoint (L : Type*) [Field L] [ValuativeRel L] [TopologicalSpace L]
     [IsNonarchimedeanLocalField L] {H : Type*} [Group H]
     {μ : Field.absoluteGaloisGroup L →* MulAut H} (t : H) (c : CrossedCocycle μ) : Prop :=
@@ -75,12 +76,11 @@ theorem isUnramifiedAtPoint_twist_iff {F : WeilGroup L}
   rw [isUnramifiedAtPoint_iff_weilMatch hF, isUnramifiedAtPoint_iff_weilMatch hF]
   exact exists_congr fun hμ ↦ isUnramifiedWeilMatch_twist_iff hμ hF t c y
 
-/-- Gauge changes do not change matching with a given point. -/
+/-- Conjugating the Galois section by a point of the coefficient group preserves matching. -/
+@[simp]
 theorem isUnramifiedAtPoint_smul_iff (y : H) :
     IsUnramifiedAtPoint L t (y • c) ↔ IsUnramifiedAtPoint L t c := by
-  unfold IsUnramifiedAtPoint
-  exact exists_congr fun hμ ↦ exists_congr fun _ ↦ exists_congr fun hF ↦
-    isUnramifiedWeilMatch_smul_iff hμ hF t c y
+  simp only [IsUnramifiedAtPoint, isUnramifiedWeilMatch_smul_iff]
 
 /-- Matching survives a surjective equivariant change of the coefficient group. -/
 theorem IsUnramifiedAtPoint.map (h : IsUnramifiedAtPoint L t c)
@@ -105,7 +105,8 @@ variable {Γ : Type*} [Group Γ] [TopologicalSpace Γ] [TopologicalSpace H]
   {f g : absoluteGaloisGroup L →ₜ* Γ} {s : ContinuousSection α}
 
 /-- For a conjugate localization, act on the matching point by the same element.
-The two representations are restrictions of a single global section. -/
+If `f τ = σ⁻¹ * g τ * σ`, the cocycle restricted along `g` matches `α σ t` whenever the
+restriction along `f` matches `t`. The two restrictions come from the same global section. -/
 theorem IsUnramifiedAtPoint.of_conj (σ : Γ) (he : ∀ τ, f τ = σ⁻¹ * g τ * σ)
     (h : IsUnramifiedAtPoint L t (ContinuousLift.cocycle (ContinuousSection.restrict f s))) :
     IsUnramifiedAtPoint L (α σ t)
@@ -120,13 +121,11 @@ theorem IsUnramifiedAtPoint.of_conj (σ : Γ) (he : ∀ τ, f τ = σ⁻¹ * g �
       (by rw [← map_mul, ← map_mul, square] : α σ * α (f τ) = α (g τ) * α σ)
   · intro τ
     have hb (u : Γ) : b u = (s.val u).left := ContinuousLift.cocycle_apply s u
-    have hc : b σ * α σ (b (f τ)) = b (g τ) * α (g τ) (b σ) := by
-      rw [← b.apply_mul, ← b.apply_mul, square]
     rw [CrossedCocycle.smul_apply, ContinuousLift.cocycle_apply,
       ContinuousLift.cocycle_apply, ContinuousSection.restrict_left,
       ContinuousSection.restrict_left, map_inv, inv_inv, ← hb (f τ), ← hb (g τ)]
-    exact (mul_assoc _ _ _).trans ((congrArg ((b σ)⁻¹ * ·) hc.symm).trans
-      (inv_mul_cancel_left _ _))
+    rw [he]
+    exact (b.action_apply_inv_mul_mul σ (g τ)).symm
 
 end
 

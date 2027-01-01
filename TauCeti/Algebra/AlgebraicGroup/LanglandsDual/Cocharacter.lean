@@ -117,7 +117,7 @@ variable (D R)
 
 /-- Evaluation of a weight cocharacter is given by the integral lattice pairing. -/
 theorem points_weightCocharacter (x : D.absolute.character) :
-    DualCocharacter.points (D.weightCocharacter R x) = D.model.cocharacterMap x := by
+    DualCocharacter.points (D.weightCocharacter R x) = D.model.cocharacterPoints x := by
   apply MonoidHom.ext
   intro u
   rw [DualCocharacter.points, MonoidHom.comp_apply, MulEquiv.coe_toMonoidHom,
@@ -141,7 +141,7 @@ theorem exists_conj_weightCocharacter (w : D.absolute.pairing.weylGroup) :
     ∃ g : D.Points ℤ, ∀ x : D.absolute.character,
       D.weightCocharacter R (w.val.weightMap x) =
         DualCocharacter.conj (D.weightCocharacter R x) (AlgHom.mapValue (Algebra.ofId ℤ R) g) := by
-  obtain ⟨g, hg⟩ := D.model.exists_conj_cocharacter w
+  obtain ⟨g, -, hg⟩ := D.model.exists_cocharacter_weightMap_eq_conjCocharacter w
   refine ⟨g, fun x ↦ ?_⟩
   rw [weightCocharacter, hg, conjCocharacter_eq_comp D.dualGroup,
     BialgHom.baseChangeCocharacter_comp, ← CommHopfAlgCat.hom_baseChangeMap,
