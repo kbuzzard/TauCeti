@@ -3,7 +3,7 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2027-01-01T20:50:29Z",
+  "generatedAt": "2027-01-01T20:58:36Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -29,13 +29,9 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [
-      77428
-    ],
-    "workerScope": [
-      77428
-    ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 77428 --dry-run",
+    "reviewCandidates": [],
+    "workerScope": [],
+    "dryRun": null,
     "scope": "reciprocity"
   },
   "counts": {
@@ -43,8 +39,8 @@
     "open": 28,
     "drafted": 30,
     "draftFiles": 38,
-    "staging": 5,
-    "review": 1
+    "staging": 6,
+    "review": 0
   },
   "mostDependedOn": [
     {
@@ -66,24 +62,6 @@
   ],
   "open": [
     {
-      "number": 77428,
-      "title": "choose Borel representatives for the unramified Satake test",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/77428",
-      "head": "7ca24367515dd0051db7a1bd278b98a3f222b230",
-      "selfTested": {
-        "head": "7ca24367515dd0051db7a1bd278b98a3f222b230",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/77428#issuecomment-8287787278"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "7ca24367515dd0051db7a1bd278b98a3f222b230"
-      },
-      "status": "review",
-      "dependentDrafts": 4,
-      "waitingFor": []
-    },
-    {
       "number": 67893,
       "title": "continuous sections of semidirect products up to conjugacy",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/67893",
@@ -99,6 +77,24 @@
       },
       "status": "staging",
       "dependentDrafts": 16,
+      "waitingFor": []
+    },
+    {
+      "number": 72374,
+      "title": "evaluate sums and products over the embeddings at an infinite place",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/72374",
+      "head": "6630133ee9bb19957f63dc0f3eb1dce05898a0d9",
+      "selfTested": {
+        "head": "6630133ee9bb19957f63dc0f3eb1dce05898a0d9",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/72374#issuecomment-8240478074"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "6630133ee9bb19957f63dc0f3eb1dce05898a0d9"
+      },
+      "status": "staging",
+      "dependentDrafts": 9,
       "waitingFor": []
     },
     {
@@ -153,24 +149,6 @@
       },
       "status": "staging",
       "dependentDrafts": 6,
-      "waitingFor": []
-    },
-    {
-      "number": 72374,
-      "title": "evaluate sums and products over the embeddings at an infinite place",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/72374",
-      "head": "6630133ee9bb19957f63dc0f3eb1dce05898a0d9",
-      "selfTested": {
-        "head": "6630133ee9bb19957f63dc0f3eb1dce05898a0d9",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/72374#issuecomment-8240478074"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "6630133ee9bb19957f63dc0f3eb1dce05898a0d9"
-      },
-      "status": "pending",
-      "dependentDrafts": 9,
       "waitingFor": []
     },
     {
@@ -415,6 +393,24 @@
       "title": "the positive square root of the absolute adjoint determinant",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76900",
       "head": "45b25be771744d69a2d07e586e30d23ecd22454f",
+      "status": "revision",
+      "dependentDrafts": 4,
+      "waitingFor": []
+    },
+    {
+      "number": 77428,
+      "title": "choose Borel representatives for the unramified Satake test",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/77428",
+      "head": "7ca24367515dd0051db7a1bd278b98a3f222b230",
+      "selfTested": {
+        "head": "7ca24367515dd0051db7a1bd278b98a3f222b230",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/77428#issuecomment-8287787278"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "7ca24367515dd0051db7a1bd278b98a3f222b230"
+      },
       "status": "revision",
       "dependentDrafts": 4,
       "waitingFor": []
@@ -668,6 +664,22 @@
       "outstandingDependencies": 3
     },
     {
+      "name": "TorusCoordinates",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "TorusCoordinates",
+          "section": "2.2",
+          "description": "Transport labelled characters and their differentials between coordinates",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/NumberTheory/NumberField/InfinitePlace/MaximalTorus/Transport.lean"
+        }
+      ],
+      "waitingFor": [
+        72155
+      ],
+      "outstandingDependencies": 3
+    },
+    {
       "name": "SatakeParameter",
       "status": "draft",
       "modules": [
@@ -682,22 +694,6 @@
         77428,
         73843,
         76900
-      ],
-      "outstandingDependencies": 3
-    },
-    {
-      "name": "TorusCoordinates",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "TorusCoordinates",
-          "section": "2.2",
-          "description": "Transport labelled characters and their differentials between coordinates",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/NumberTheory/NumberField/InfinitePlace/MaximalTorus/Transport.lean"
-        }
-      ],
-      "waitingFor": [
-        72155
       ],
       "outstandingDependencies": 3
     },
@@ -1821,7 +1817,7 @@
     "total": 32,
     "merged": 12,
     "open": 20,
-    "staging": 3
+    "staging": 4
   },
   "trackerScope": "reciprocity",
   "roadmaps": [
@@ -1841,9 +1837,7 @@
       "contribution": {
         "kind": "review",
         "policy": "All the code is written. We need reviewers of existing Tau Ceti PRs. Do not start new implementations.",
-        "workerScope": [
-          77428
-        ],
+        "workerScope": [],
         "guide": "https://kbuzzard.github.io/TauCeti/#worker"
       },
       "statement": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/LanglandsConjectures/LAlgebraicReciprocity.lean#L25-L30"
