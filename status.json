@@ -3,7 +3,7 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2027-01-01T15:32:10Z",
+  "generatedAt": "2027-01-01T17:23:46Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -31,9 +31,12 @@
     "workerForReviewTeamOnly": true,
     "reviewCandidates": [],
     "workerScope": [
-      78241
+      69029,
+      70140,
+      76451,
+      76562
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 78241 --dry-run",
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 69029,70140,76451,76562 --dry-run",
     "scope": "reciprocity"
   },
   "counts": {
@@ -97,6 +100,51 @@
       "head": "b428faf60adcb4c56752e2f1b119ce7475bb3e6a",
       "status": "staging",
       "dependentDrafts": 5,
+      "waitingFor": []
+    },
+    {
+      "number": 69029,
+      "title": "Zariski density of the real points of the Deligne torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/69029",
+      "head": "95c816c9517d4a5b1fed25b563fa3b817e2e418a",
+      "status": "queued",
+      "dependentDrafts": 7,
+      "waitingFor": []
+    },
+    {
+      "number": 70140,
+      "title": "extend cocharacter conjugacy classes along a scalar algebra",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/70140",
+      "head": "02a05821ca708b140b496ca5eb4defbfc6060f8a",
+      "status": "queued",
+      "dependentDrafts": 7,
+      "waitingFor": []
+    },
+    {
+      "number": 76451,
+      "title": "evaluate regular functions on differentiable families at an infinite place",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76451",
+      "head": "a7e31c756f1b18439f512f20d547b9f44dda4ec1",
+      "status": "queued",
+      "dependentDrafts": 7,
+      "waitingFor": []
+    },
+    {
+      "number": 76562,
+      "title": "identify the pair of a finite product of real Lie groups",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76562",
+      "head": "d07bdb2cb14001f9ca888cbef18cb1a52ce797cf",
+      "status": "queued",
+      "dependentDrafts": 6,
+      "waitingFor": []
+    },
+    {
+      "number": 73180,
+      "title": "transport maximal tori subject to a condition on points",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/73180",
+      "head": "fa2aa18282674787454ce58893a162718e5d6014",
+      "status": "queued",
+      "dependentDrafts": 4,
       "waitingFor": []
     },
     {
@@ -200,12 +248,7 @@
       },
       "status": "revision",
       "dependentDrafts": 11,
-      "waitingFor": [],
-      "localCheck": {
-        "revision": "proposed",
-        "stagesPassed": 2,
-        "stagesTotal": 9
-      }
+      "waitingFor": []
     },
     {
       "number": 72374,
@@ -285,33 +328,6 @@
       "waitingFor": []
     },
     {
-      "number": 69029,
-      "title": "Zariski density of the real points of the Deligne torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/69029",
-      "head": "0df42e6cc3bd1b1011a7e6a7eff7607fadb99bf8",
-      "status": "revision",
-      "dependentDrafts": 7,
-      "waitingFor": []
-    },
-    {
-      "number": 70140,
-      "title": "extend cocharacter conjugacy classes along a scalar algebra",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/70140",
-      "head": "ef76f6d8d26b711b5f78e239f815b93b30049f3d",
-      "status": "revision",
-      "dependentDrafts": 7,
-      "waitingFor": []
-    },
-    {
-      "number": 76451,
-      "title": "evaluate regular functions on differentiable families at an infinite place",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76451",
-      "head": "178435f6f313cd82620283b7762172b104470ed7",
-      "status": "revision",
-      "dependentDrafts": 7,
-      "waitingFor": []
-    },
-    {
       "number": 76436,
       "title": "characterize occurrence and compatibility of automorphic representations",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76436",
@@ -354,15 +370,6 @@
       "head": "62fcb211c626adee9020da9453e7de286fccad4b",
       "status": "revision",
       "dependentDrafts": 5,
-      "waitingFor": []
-    },
-    {
-      "number": 73180,
-      "title": "transport maximal tori subject to a condition on points",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/73180",
-      "head": "4b8a32faef03de2cfa826722321e540d43f25cf4",
-      "status": "revision",
-      "dependentDrafts": 4,
       "waitingFor": []
     },
     {
@@ -417,15 +424,6 @@
       "head": "380d86da37d6119f8d53bbac65e126cec714a7da",
       "status": "revision",
       "dependentDrafts": 0,
-      "waitingFor": []
-    },
-    {
-      "number": 76562,
-      "title": "identify the pair of a finite product of real Lie groups",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76562",
-      "head": "cfc7ada854caef1b4f5f5cff3b46002f1247da4e",
-      "status": "ci_attention",
-      "dependentDrafts": 6,
       "waitingFor": []
     }
   ],
@@ -1771,7 +1769,10 @@
         "kind": "review",
         "policy": "All the code is written. We need reviewers of existing Tau Ceti PRs. Do not start new implementations.",
         "workerScope": [
-          78241
+          69029,
+          70140,
+          76451,
+          76562
         ],
         "guide": "https://kbuzzard.github.io/TauCeti/#worker"
       },
