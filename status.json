@@ -3,7 +3,7 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2027-01-01T20:58:36Z",
+  "generatedAt": "2027-01-01T21:20:20Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -39,7 +39,7 @@
     "open": 28,
     "drafted": 30,
     "draftFiles": 38,
-    "staging": 6,
+    "staging": 7,
     "review": 0
   },
   "mostDependedOn": [
@@ -116,6 +116,24 @@
       "waitingFor": []
     },
     {
+      "number": 70140,
+      "title": "extend cocharacter conjugacy classes along a scalar algebra",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/70140",
+      "head": "3f3463ed57edc6d792ed73040fb536e19776910c",
+      "selfTested": {
+        "head": "3f3463ed57edc6d792ed73040fb536e19776910c",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/70140#issuecomment-8287598368"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "3f3463ed57edc6d792ed73040fb536e19776910c"
+      },
+      "status": "staging",
+      "dependentDrafts": 7,
+      "waitingFor": []
+    },
+    {
       "number": 72250,
       "title": "Compare cyclotomic eigenspaces of the period action with Hodge–Tate vectors",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/72250",
@@ -152,6 +170,60 @@
       "waitingFor": []
     },
     {
+      "number": 76705,
+      "title": "Realize the absolute based root datum and its Galois action",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76705",
+      "head": "db2a0146b936cc8596f64282978a57182a4f3196",
+      "selfTested": {
+        "head": "db2a0146b936cc8596f64282978a57182a4f3196",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76705#issuecomment-8247329230"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "db2a0146b936cc8596f64282978a57182a4f3196"
+      },
+      "status": "pending",
+      "dependentDrafts": 18,
+      "waitingFor": []
+    },
+    {
+      "number": 76451,
+      "title": "evaluate regular functions on differentiable families at an infinite place",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76451",
+      "head": "4149aec92c331f1543cb49eb218662329ec7bef3",
+      "selfTested": {
+        "head": "4149aec92c331f1543cb49eb218662329ec7bef3",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76451#issuecomment-8287489278"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "4149aec92c331f1543cb49eb218662329ec7bef3"
+      },
+      "status": "pending",
+      "dependentDrafts": 7,
+      "waitingFor": []
+    },
+    {
+      "number": 77428,
+      "title": "choose Borel representatives for the unramified Satake test",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/77428",
+      "head": "6945c6f591f0376c287283991dd1c1c822d3b7ac",
+      "selfTested": {
+        "head": "6945c6f591f0376c287283991dd1c1c822d3b7ac",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/77428#issuecomment-8287787278"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "6945c6f591f0376c287283991dd1c1c822d3b7ac"
+      },
+      "status": "pending",
+      "dependentDrafts": 4,
+      "waitingFor": []
+    },
+    {
       "number": 73843,
       "title": "the valuation cocharacter of an unramified torus",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
@@ -180,24 +252,6 @@
         72374,
         67937
       ]
-    },
-    {
-      "number": 76705,
-      "title": "Realize the absolute based root datum and its Galois action",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76705",
-      "head": "58e4880cdb192127cd5df687479ab8208db595ce",
-      "selfTested": {
-        "head": "58e4880cdb192127cd5df687479ab8208db595ce",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76705#issuecomment-8247329230"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "58e4880cdb192127cd5df687479ab8208db595ce"
-      },
-      "status": "revision",
-      "dependentDrafts": 18,
-      "waitingFor": []
     },
     {
       "number": 67937,
@@ -272,24 +326,6 @@
       "waitingFor": []
     },
     {
-      "number": 76451,
-      "title": "evaluate regular functions on differentiable families at an infinite place",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76451",
-      "head": "a7e31c756f1b18439f512f20d547b9f44dda4ec1",
-      "selfTested": {
-        "head": "a7e31c756f1b18439f512f20d547b9f44dda4ec1",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76451#issuecomment-8287489278"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "a7e31c756f1b18439f512f20d547b9f44dda4ec1"
-      },
-      "status": "revision",
-      "dependentDrafts": 7,
-      "waitingFor": []
-    },
-    {
       "number": 66963,
       "title": "intertwiners and changes of reference for restricted tensor products",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/66963",
@@ -302,24 +338,6 @@
       "localCI": {
         "base": "13666476219fa64669236471f7eee9801bf018c9",
         "head": "5ac25bd3a1311fcf4061ffead0106b021d515642"
-      },
-      "status": "revision",
-      "dependentDrafts": 7,
-      "waitingFor": []
-    },
-    {
-      "number": 70140,
-      "title": "extend cocharacter conjugacy classes along a scalar algebra",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/70140",
-      "head": "02a05821ca708b140b496ca5eb4defbfc6060f8a",
-      "selfTested": {
-        "head": "02a05821ca708b140b496ca5eb4defbfc6060f8a",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/70140#issuecomment-8287598368"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "02a05821ca708b140b496ca5eb4defbfc6060f8a"
       },
       "status": "revision",
       "dependentDrafts": 7,
@@ -393,24 +411,6 @@
       "title": "the positive square root of the absolute adjoint determinant",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76900",
       "head": "45b25be771744d69a2d07e586e30d23ecd22454f",
-      "status": "revision",
-      "dependentDrafts": 4,
-      "waitingFor": []
-    },
-    {
-      "number": 77428,
-      "title": "choose Borel representatives for the unramified Satake test",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/77428",
-      "head": "7ca24367515dd0051db7a1bd278b98a3f222b230",
-      "selfTested": {
-        "head": "7ca24367515dd0051db7a1bd278b98a3f222b230",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/77428#issuecomment-8287787278"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "7ca24367515dd0051db7a1bd278b98a3f222b230"
-      },
       "status": "revision",
       "dependentDrafts": 4,
       "waitingFor": []
@@ -733,23 +733,6 @@
       "outstandingDependencies": 4
     },
     {
-      "name": "RealParameter",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "RealParameter",
-          "section": "4.2",
-          "description": "Real Weil parameters with prescribed Galois projection",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/RealParameter.lean"
-        }
-      ],
-      "waitingFor": [
-        "RealRestrictionConjugation",
-        "DualGroup"
-      ],
-      "outstandingDependencies": 5
-    },
-    {
       "name": "DualCocharacter",
       "status": "draft",
       "modules": [
@@ -764,6 +747,23 @@
         "DualGroup",
         76312,
         70140
+      ],
+      "outstandingDependencies": 5
+    },
+    {
+      "name": "RealParameter",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "RealParameter",
+          "section": "4.2",
+          "description": "Real Weil parameters with prescribed Galois projection",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/RealParameter.lean"
+        }
+      ],
+      "waitingFor": [
+        "RealRestrictionConjugation",
+        "DualGroup"
       ],
       "outstandingDependencies": 5
     },
@@ -1817,7 +1817,7 @@
     "total": 32,
     "merged": 12,
     "open": 20,
-    "staging": 4
+    "staging": 5
   },
   "trackerScope": "reciprocity",
   "roadmaps": [
