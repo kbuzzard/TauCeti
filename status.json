@@ -3,7 +3,7 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2027-01-01T19:42:07Z",
+  "generatedAt": "2027-01-01T20:04:20Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -30,14 +30,12 @@
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
     "reviewCandidates": [
-      76705,
-      72374
+      78241
     ],
     "workerScope": [
-      76705,
-      72374
+      78241
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 76705,72374 --dry-run",
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 78241 --dry-run",
     "scope": "reciprocity"
   },
   "counts": {
@@ -46,7 +44,7 @@
     "drafted": 30,
     "draftFiles": 38,
     "staging": 5,
-    "review": 2
+    "review": 1
   },
   "mostDependedOn": [
     {
@@ -68,39 +66,21 @@
   ],
   "open": [
     {
-      "number": 76705,
-      "title": "Realize the absolute based root datum and its Galois action",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76705",
-      "head": "58e4880cdb192127cd5df687479ab8208db595ce",
+      "number": 78241,
+      "title": "Normalize real parabolic induction by the adjoint determinant on the unipotent radical",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/78241",
+      "head": "a6de2e729c36b91d7c6e5457b386732f84ba598e",
       "selfTested": {
-        "head": "58e4880cdb192127cd5df687479ab8208db595ce",
+        "head": "a6de2e729c36b91d7c6e5457b386732f84ba598e",
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76705#issuecomment-8247329230"
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/78241#issuecomment-8286887393"
       },
       "localCI": {
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "58e4880cdb192127cd5df687479ab8208db595ce"
+        "head": "a6de2e729c36b91d7c6e5457b386732f84ba598e"
       },
       "status": "review",
-      "dependentDrafts": 18,
-      "waitingFor": []
-    },
-    {
-      "number": 72374,
-      "title": "evaluate sums and products over the embeddings at an infinite place",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/72374",
-      "head": "3b67121c8c82618bf3f01944defb57adc4a3f6c8",
-      "selfTested": {
-        "head": "3b67121c8c82618bf3f01944defb57adc4a3f6c8",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/72374#issuecomment-8240478074"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "3b67121c8c82618bf3f01944defb57adc4a3f6c8"
-      },
-      "status": "review",
-      "dependentDrafts": 9,
+      "dependentDrafts": 2,
       "waitingFor": []
     },
     {
@@ -176,35 +156,93 @@
       "waitingFor": []
     },
     {
-      "number": 78241,
-      "title": "Normalize real parabolic induction by the adjoint determinant on the unipotent radical",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/78241",
-      "head": "a6de2e729c36b91d7c6e5457b386732f84ba598e",
-      "selfTested": {
-        "head": "a6de2e729c36b91d7c6e5457b386732f84ba598e",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/78241#issuecomment-8286887393"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "a6de2e729c36b91d7c6e5457b386732f84ba598e"
-      },
-      "status": "pending",
-      "dependentDrafts": 2,
-      "waitingFor": []
-    },
-    {
       "number": 67937,
       "title": "differentiate the character lattice of a split torus",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/67937",
-      "head": "7ab84cf2d45daa43ed0169e80e9b9d4faea5e739",
+      "head": "89ae66064ddad6e525f8fd80e922de49f0053b72",
       "selfTested": {
-        "head": "7ab84cf2d45daa43ed0169e80e9b9d4faea5e739",
-        "base": "301569e5a4701de7424ab19826b61b2d1971270b",
+        "head": "89ae66064ddad6e525f8fd80e922de49f0053b72",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/67937#issuecomment-8238014695"
       },
-      "status": "conflict",
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "89ae66064ddad6e525f8fd80e922de49f0053b72"
+      },
+      "status": "pending",
       "dependentDrafts": 9,
+      "waitingFor": []
+    },
+    {
+      "number": 76312,
+      "title": "realize the Weyl action on dual cocharacters by conjugation",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76312",
+      "head": "c7a21cb988e0cad1c4ad9a41d55807bf2a5a22c5",
+      "selfTested": {
+        "head": "c7a21cb988e0cad1c4ad9a41d55807bf2a5a22c5",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76312#issuecomment-8231081273"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "c7a21cb988e0cad1c4ad9a41d55807bf2a5a22c5"
+      },
+      "status": "pending",
+      "dependentDrafts": 11,
+      "waitingFor": []
+    },
+    {
+      "number": 76331,
+      "title": "Lie models of the local group and its maximal compact subgroup at infinity",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76331",
+      "head": "7322bdcf7c26806b23e28e117ee01a425dcf437c",
+      "selfTested": {
+        "head": "7322bdcf7c26806b23e28e117ee01a425dcf437c",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76331#issuecomment-8234190706"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "7322bdcf7c26806b23e28e117ee01a425dcf437c"
+      },
+      "status": "pending",
+      "dependentDrafts": 9,
+      "waitingFor": []
+    },
+    {
+      "number": 76389,
+      "title": "test semilinear identities on points of a split maximal torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76389",
+      "head": "e0a7bf0e1d359b7eff134a2b982c758a9d112008",
+      "selfTested": {
+        "head": "e0a7bf0e1d359b7eff134a2b982c758a9d112008",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76389#issuecomment-8239555215"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "e0a7bf0e1d359b7eff134a2b982c758a9d112008"
+      },
+      "status": "pending",
+      "dependentDrafts": 8,
+      "waitingFor": []
+    },
+    {
+      "number": 77428,
+      "title": "choose Borel representatives for the unramified Satake test",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/77428",
+      "head": "7ca24367515dd0051db7a1bd278b98a3f222b230",
+      "selfTested": {
+        "head": "7ca24367515dd0051db7a1bd278b98a3f222b230",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/77428#issuecomment-8287787278"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "7ca24367515dd0051db7a1bd278b98a3f222b230"
+      },
+      "status": "pending",
+      "dependentDrafts": 4,
       "waitingFor": []
     },
     {
@@ -238,57 +276,39 @@
       ]
     },
     {
-      "number": 76312,
-      "title": "realize the Weyl action on dual cocharacters by conjugation",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76312",
-      "head": "9e16149f2d3ac5eb7e130863f3a4a6609789d892",
+      "number": 76705,
+      "title": "Realize the absolute based root datum and its Galois action",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76705",
+      "head": "58e4880cdb192127cd5df687479ab8208db595ce",
       "selfTested": {
-        "head": "9e16149f2d3ac5eb7e130863f3a4a6609789d892",
+        "head": "58e4880cdb192127cd5df687479ab8208db595ce",
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76312#issuecomment-8231081273"
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76705#issuecomment-8247329230"
       },
       "localCI": {
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "9e16149f2d3ac5eb7e130863f3a4a6609789d892"
+        "head": "58e4880cdb192127cd5df687479ab8208db595ce"
       },
       "status": "revision",
-      "dependentDrafts": 11,
+      "dependentDrafts": 18,
       "waitingFor": []
     },
     {
-      "number": 76331,
-      "title": "Lie models of the local group and its maximal compact subgroup at infinity",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76331",
-      "head": "7815d49061f71b9faaba12c11c8933a027d35136",
+      "number": 72374,
+      "title": "evaluate sums and products over the embeddings at an infinite place",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/72374",
+      "head": "3b67121c8c82618bf3f01944defb57adc4a3f6c8",
       "selfTested": {
-        "head": "7815d49061f71b9faaba12c11c8933a027d35136",
-        "base": "13666476219fa64669236471f7eee9801bf018c9",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76331#issuecomment-8234190706"
+        "head": "3b67121c8c82618bf3f01944defb57adc4a3f6c8",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/72374#issuecomment-8240478074"
       },
       "localCI": {
-        "base": "13666476219fa64669236471f7eee9801bf018c9",
-        "head": "7815d49061f71b9faaba12c11c8933a027d35136"
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "3b67121c8c82618bf3f01944defb57adc4a3f6c8"
       },
       "status": "revision",
       "dependentDrafts": 9,
-      "waitingFor": []
-    },
-    {
-      "number": 76389,
-      "title": "test semilinear identities on points of a split maximal torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76389",
-      "head": "e5ce0feb10b88001ce934978f638321f33c90024",
-      "selfTested": {
-        "head": "e5ce0feb10b88001ce934978f638321f33c90024",
-        "base": "13666476219fa64669236471f7eee9801bf018c9",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76389#issuecomment-8239555215"
-      },
-      "localCI": {
-        "base": "13666476219fa64669236471f7eee9801bf018c9",
-        "head": "e5ce0feb10b88001ce934978f638321f33c90024"
-      },
-      "status": "revision",
-      "dependentDrafts": 8,
       "waitingFor": []
     },
     {
@@ -413,24 +433,6 @@
       "title": "the positive square root of the absolute adjoint determinant",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76900",
       "head": "45b25be771744d69a2d07e586e30d23ecd22454f",
-      "status": "revision",
-      "dependentDrafts": 4,
-      "waitingFor": []
-    },
-    {
-      "number": 77428,
-      "title": "choose Borel representatives for the unramified Satake test",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/77428",
-      "head": "840a861de3255e0f2fd7e7709248c0af495ac0cc",
-      "selfTested": {
-        "head": "840a861de3255e0f2fd7e7709248c0af495ac0cc",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/77428#issuecomment-8287787278"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "840a861de3255e0f2fd7e7709248c0af495ac0cc"
-      },
       "status": "revision",
       "dependentDrafts": 4,
       "waitingFor": []
@@ -1840,8 +1842,7 @@
         "kind": "review",
         "policy": "All the code is written. We need reviewers of existing Tau Ceti PRs. Do not start new implementations.",
         "workerScope": [
-          76705,
-          72374
+          78241
         ],
         "guide": "https://kbuzzard.github.io/TauCeti/#worker"
       },
