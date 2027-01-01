@@ -3,7 +3,7 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2027-01-01T17:56:29Z",
+  "generatedAt": "2027-01-01T19:01:03Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -30,12 +30,14 @@
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
     "reviewCandidates": [
-      69029
+      73180,
+      77428
     ],
     "workerScope": [
-      69029
+      73180,
+      77428
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 69029 --dry-run",
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 73180,77428 --dry-run",
     "scope": "reciprocity"
   },
   "counts": {
@@ -43,8 +45,8 @@
     "open": 28,
     "drafted": 30,
     "draftFiles": 38,
-    "staging": 3,
-    "review": 1
+    "staging": 5,
+    "review": 2
   },
   "mostDependedOn": [
     {
@@ -66,21 +68,39 @@
   ],
   "open": [
     {
-      "number": 69029,
-      "title": "Zariski density of the real points of the Deligne torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/69029",
-      "head": "95c816c9517d4a5b1fed25b563fa3b817e2e418a",
+      "number": 73180,
+      "title": "transport maximal tori subject to a condition on points",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/73180",
+      "head": "fa2aa18282674787454ce58893a162718e5d6014",
       "selfTested": {
-        "head": "95c816c9517d4a5b1fed25b563fa3b817e2e418a",
-        "base": "13666476219fa64669236471f7eee9801bf018c9",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/69029#issuecomment-8287153526"
+        "head": "fa2aa18282674787454ce58893a162718e5d6014",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/73180#issuecomment-8288461848"
       },
       "localCI": {
-        "base": "13666476219fa64669236471f7eee9801bf018c9",
-        "head": "95c816c9517d4a5b1fed25b563fa3b817e2e418a"
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "fa2aa18282674787454ce58893a162718e5d6014"
       },
       "status": "review",
-      "dependentDrafts": 7,
+      "dependentDrafts": 4,
+      "waitingFor": []
+    },
+    {
+      "number": 77428,
+      "title": "choose Borel representatives for the unramified Satake test",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/77428",
+      "head": "840a861de3255e0f2fd7e7709248c0af495ac0cc",
+      "selfTested": {
+        "head": "840a861de3255e0f2fd7e7709248c0af495ac0cc",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/77428#issuecomment-8287787278"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "840a861de3255e0f2fd7e7709248c0af495ac0cc"
+      },
+      "status": "review",
+      "dependentDrafts": 4,
       "waitingFor": []
     },
     {
@@ -102,6 +122,42 @@
       "waitingFor": []
     },
     {
+      "number": 69029,
+      "title": "Zariski density of the real points of the Deligne torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/69029",
+      "head": "95c816c9517d4a5b1fed25b563fa3b817e2e418a",
+      "selfTested": {
+        "head": "95c816c9517d4a5b1fed25b563fa3b817e2e418a",
+        "base": "13666476219fa64669236471f7eee9801bf018c9",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/69029#issuecomment-8287153526"
+      },
+      "localCI": {
+        "base": "13666476219fa64669236471f7eee9801bf018c9",
+        "head": "95c816c9517d4a5b1fed25b563fa3b817e2e418a"
+      },
+      "status": "staging",
+      "dependentDrafts": 7,
+      "waitingFor": []
+    },
+    {
+      "number": 76562,
+      "title": "identify the pair of a finite product of real Lie groups",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76562",
+      "head": "d07bdb2cb14001f9ca888cbef18cb1a52ce797cf",
+      "selfTested": {
+        "head": "d07bdb2cb14001f9ca888cbef18cb1a52ce797cf",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76562#issuecomment-8287349856"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "d07bdb2cb14001f9ca888cbef18cb1a52ce797cf"
+      },
+      "status": "staging",
+      "dependentDrafts": 6,
+      "waitingFor": []
+    },
+    {
       "number": 72250,
       "title": "Compare cyclotomic eigenspaces of the period action with Hodge–Tate vectors",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/72250",
@@ -117,83 +173,6 @@
       "head": "b428faf60adcb4c56752e2f1b119ce7475bb3e6a",
       "status": "staging",
       "dependentDrafts": 5,
-      "waitingFor": []
-    },
-    {
-      "number": 70140,
-      "title": "extend cocharacter conjugacy classes along a scalar algebra",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/70140",
-      "head": "02a05821ca708b140b496ca5eb4defbfc6060f8a",
-      "status": "queued",
-      "dependentDrafts": 7,
-      "waitingFor": []
-    },
-    {
-      "number": 76451,
-      "title": "evaluate regular functions on differentiable families at an infinite place",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76451",
-      "head": "a7e31c756f1b18439f512f20d547b9f44dda4ec1",
-      "status": "queued",
-      "dependentDrafts": 7,
-      "waitingFor": []
-    },
-    {
-      "number": 76562,
-      "title": "identify the pair of a finite product of real Lie groups",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76562",
-      "head": "d07bdb2cb14001f9ca888cbef18cb1a52ce797cf",
-      "status": "queued",
-      "dependentDrafts": 6,
-      "waitingFor": []
-    },
-    {
-      "number": 73180,
-      "title": "transport maximal tori subject to a condition on points",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/73180",
-      "head": "fa2aa18282674787454ce58893a162718e5d6014",
-      "status": "queued",
-      "dependentDrafts": 4,
-      "waitingFor": []
-    },
-    {
-      "number": 77428,
-      "title": "choose Borel representatives for the unramified Satake test",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/77428",
-      "head": "840a861de3255e0f2fd7e7709248c0af495ac0cc",
-      "status": "queued",
-      "dependentDrafts": 4,
-      "waitingFor": []
-    },
-    {
-      "number": 76331,
-      "title": "Lie models of the local group and its maximal compact subgroup at infinity",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76331",
-      "head": "7815d49061f71b9faaba12c11c8933a027d35136",
-      "selfTested": {
-        "head": "7815d49061f71b9faaba12c11c8933a027d35136",
-        "base": "13666476219fa64669236471f7eee9801bf018c9",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76331#issuecomment-8234190706"
-      },
-      "localCI": {
-        "base": "13666476219fa64669236471f7eee9801bf018c9",
-        "head": "7815d49061f71b9faaba12c11c8933a027d35136"
-      },
-      "status": "pending",
-      "dependentDrafts": 9,
-      "waitingFor": []
-    },
-    {
-      "number": 69650,
-      "title": "characterize actions factoring through a finite Galois level",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/69650",
-      "head": "92cdd96e4a6b6156b9447c3f3f9c0d084a2f988e",
-      "selfTested": {
-        "head": "92cdd96e4a6b6156b9447c3f3f9c0d084a2f988e",
-        "base": "9a5cc9ccf8e5dc29d6fd1e212de824ac8db53632",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/69650#issuecomment-8192044462"
-      },
-      "status": "conflict",
-      "dependentDrafts": 14,
       "waitingFor": []
     },
     {
@@ -259,18 +238,36 @@
       "waitingFor": []
     },
     {
+      "number": 69650,
+      "title": "characterize actions factoring through a finite Galois level",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/69650",
+      "head": "72b2c5286a6574c8d1a56e162f651440b8cc2814",
+      "selfTested": {
+        "head": "72b2c5286a6574c8d1a56e162f651440b8cc2814",
+        "base": "13666476219fa64669236471f7eee9801bf018c9",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/69650#issuecomment-8192044462"
+      },
+      "localCI": {
+        "base": "13666476219fa64669236471f7eee9801bf018c9",
+        "head": "72b2c5286a6574c8d1a56e162f651440b8cc2814"
+      },
+      "status": "revision",
+      "dependentDrafts": 14,
+      "waitingFor": []
+    },
+    {
       "number": 76312,
       "title": "realize the Weyl action on dual cocharacters by conjugation",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76312",
-      "head": "151be279582c19615a0f398a4fbf4be0edf3ca2f",
+      "head": "9e16149f2d3ac5eb7e130863f3a4a6609789d892",
       "selfTested": {
-        "head": "151be279582c19615a0f398a4fbf4be0edf3ca2f",
-        "base": "9a5cc9ccf8e5dc29d6fd1e212de824ac8db53632",
+        "head": "9e16149f2d3ac5eb7e130863f3a4a6609789d892",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76312#issuecomment-8231081273"
       },
       "localCI": {
-        "base": "9a5cc9ccf8e5dc29d6fd1e212de824ac8db53632",
-        "head": "151be279582c19615a0f398a4fbf4be0edf3ca2f"
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "9e16149f2d3ac5eb7e130863f3a4a6609789d892"
       },
       "status": "revision",
       "dependentDrafts": 11,
@@ -292,12 +289,25 @@
       },
       "status": "revision",
       "dependentDrafts": 9,
-      "waitingFor": [],
-      "localCheck": {
-        "revision": "proposed",
-        "stagesPassed": 3,
-        "stagesTotal": 9
-      }
+      "waitingFor": []
+    },
+    {
+      "number": 76331,
+      "title": "Lie models of the local group and its maximal compact subgroup at infinity",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76331",
+      "head": "7815d49061f71b9faaba12c11c8933a027d35136",
+      "selfTested": {
+        "head": "7815d49061f71b9faaba12c11c8933a027d35136",
+        "base": "13666476219fa64669236471f7eee9801bf018c9",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76331#issuecomment-8234190706"
+      },
+      "localCI": {
+        "base": "13666476219fa64669236471f7eee9801bf018c9",
+        "head": "7815d49061f71b9faaba12c11c8933a027d35136"
+      },
+      "status": "revision",
+      "dependentDrafts": 9,
+      "waitingFor": []
     },
     {
       "number": 76389,
@@ -321,15 +331,51 @@
       "number": 66963,
       "title": "intertwiners and changes of reference for restricted tensor products",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/66963",
-      "head": "2a6be7c3212ec734fd2ed584bf5930f63ea4a829",
+      "head": "5ac25bd3a1311fcf4061ffead0106b021d515642",
       "selfTested": {
-        "head": "2a6be7c3212ec734fd2ed584bf5930f63ea4a829",
-        "base": "27ba1c4f01c2a84d4bc04dd21a7fd3d6e0176c4d",
+        "head": "5ac25bd3a1311fcf4061ffead0106b021d515642",
+        "base": "13666476219fa64669236471f7eee9801bf018c9",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/66963#issuecomment-8238027129"
       },
       "localCI": {
-        "base": "27ba1c4f01c2a84d4bc04dd21a7fd3d6e0176c4d",
-        "head": "2a6be7c3212ec734fd2ed584bf5930f63ea4a829"
+        "base": "13666476219fa64669236471f7eee9801bf018c9",
+        "head": "5ac25bd3a1311fcf4061ffead0106b021d515642"
+      },
+      "status": "revision",
+      "dependentDrafts": 7,
+      "waitingFor": []
+    },
+    {
+      "number": 70140,
+      "title": "extend cocharacter conjugacy classes along a scalar algebra",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/70140",
+      "head": "02a05821ca708b140b496ca5eb4defbfc6060f8a",
+      "selfTested": {
+        "head": "02a05821ca708b140b496ca5eb4defbfc6060f8a",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/70140#issuecomment-8287598368"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "02a05821ca708b140b496ca5eb4defbfc6060f8a"
+      },
+      "status": "revision",
+      "dependentDrafts": 7,
+      "waitingFor": []
+    },
+    {
+      "number": 76451,
+      "title": "evaluate regular functions on differentiable families at an infinite place",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76451",
+      "head": "a7e31c756f1b18439f512f20d547b9f44dda4ec1",
+      "selfTested": {
+        "head": "a7e31c756f1b18439f512f20d547b9f44dda4ec1",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76451#issuecomment-8287489278"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "a7e31c756f1b18439f512f20d547b9f44dda4ec1"
       },
       "status": "revision",
       "dependentDrafts": 7,
@@ -357,15 +403,15 @@
       "number": 76888,
       "title": "deduce irreducibility and admissibility of the factors of a joint external tensor product",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76888",
-      "head": "3db142d8837f01990437fb58168a0b12b6fd0da8",
+      "head": "1339f6b121043bab3ad53db34a1610d90ce8db88",
       "selfTested": {
-        "head": "3db142d8837f01990437fb58168a0b12b6fd0da8",
-        "base": "38ecd6e11b535a4ee1ec5b05e4ee2c1908dacd99",
+        "head": "1339f6b121043bab3ad53db34a1610d90ce8db88",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76888#issuecomment-8266098859"
       },
       "localCI": {
-        "base": "38ecd6e11b535a4ee1ec5b05e4ee2c1908dacd99",
-        "head": "3db142d8837f01990437fb58168a0b12b6fd0da8"
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "1339f6b121043bab3ad53db34a1610d90ce8db88"
       },
       "status": "revision",
       "dependentDrafts": 6,
@@ -438,7 +484,16 @@
       "number": 68924,
       "title": "construct the algebraic determinant character of a finite free comodule",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/68924",
-      "head": "380d86da37d6119f8d53bbac65e126cec714a7da",
+      "head": "45b6a4cf934d8892b1f954e208510cf5a53f9b22",
+      "selfTested": {
+        "head": "45b6a4cf934d8892b1f954e208510cf5a53f9b22",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/68924#issuecomment-8287958045"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "45b6a4cf934d8892b1f954e208510cf5a53f9b22"
+      },
       "status": "revision",
       "dependentDrafts": 0,
       "waitingFor": []
@@ -458,6 +513,28 @@
       ],
       "waitingFor": [
         67893
+      ],
+      "outstandingDependencies": 1
+    },
+    {
+      "name": "RealRestrictionConjugation",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "RealRestrictionConjugation",
+          "section": "4.2",
+          "description": "Conjugation on the two algebraic exponents of a real parameter",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/RealRestrictionConjugation.lean"
+        },
+        {
+          "name": "AlgebraicRealParameter",
+          "section": "4.2",
+          "description": "Algebraic real Weil parameters and the involution attached to j",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/AlgebraicRealParameter.lean"
+        }
+      ],
+      "waitingFor": [
+        69029
       ],
       "outstandingDependencies": 1
     },
@@ -490,28 +567,6 @@
       ],
       "waitingFor": [
         76705
-      ],
-      "outstandingDependencies": 1
-    },
-    {
-      "name": "RealRestrictionConjugation",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "RealRestrictionConjugation",
-          "section": "4.2",
-          "description": "Conjugation on the two algebraic exponents of a real parameter",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/RealRestrictionConjugation.lean"
-        },
-        {
-          "name": "AlgebraicRealParameter",
-          "section": "4.2",
-          "description": "Algebraic real Weil parameters and the involution attached to j",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/AlgebraicRealParameter.lean"
-        }
-      ],
-      "waitingFor": [
-        69029
       ],
       "outstandingDependencies": 1
     },
@@ -681,6 +736,23 @@
       "outstandingDependencies": 5
     },
     {
+      "name": "RealParameter",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "RealParameter",
+          "section": "4.2",
+          "description": "Real Weil parameters with prescribed Galois projection",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/RealParameter.lean"
+        }
+      ],
+      "waitingFor": [
+        "RealRestrictionConjugation",
+        "DualGroup"
+      ],
+      "outstandingDependencies": 6
+    },
+    {
       "name": "DualCocharacter",
       "status": "draft",
       "modules": [
@@ -695,23 +767,6 @@
         "DualGroup",
         76312,
         70140
-      ],
-      "outstandingDependencies": 6
-    },
-    {
-      "name": "RealParameter",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "RealParameter",
-          "section": "4.2",
-          "description": "Real Weil parameters with prescribed Galois projection",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/RealParameter.lean"
-        }
-      ],
-      "waitingFor": [
-        "RealRestrictionConjugation",
-        "DualGroup"
       ],
       "outstandingDependencies": 6
     },
@@ -1762,10 +1817,10 @@
     }
   ],
   "selfTested": {
-    "total": 26,
+    "total": 32,
     "merged": 12,
-    "open": 14,
-    "staging": 1
+    "open": 20,
+    "staging": 3
   },
   "trackerScope": "reciprocity",
   "roadmaps": [
@@ -1786,7 +1841,8 @@
         "kind": "review",
         "policy": "All the code is written. We need reviewers of existing Tau Ceti PRs. Do not start new implementations.",
         "workerScope": [
-          69029
+          73180,
+          77428
         ],
         "guide": "https://kbuzzard.github.io/TauCeti/#worker"
       },

@@ -1,6 +1,6 @@
 Stating reciprocity and functoriality for global fields
 https://kbuzzard.github.io/TauCeti/
-Snapshot 2027-01-01T17:56:29Z · Tau Ceti main 390dc8c59edece4d42cf9ae8e2f84dad640013c3
+Snapshot 2027-01-01T19:01:03Z · Tau Ceti main 390dc8c59edece4d42cf9ae8e2f84dad640013c3
 
 Three accepted roadmap contributions. Choose one of the three routes below.
 The PR counts, dependencies, statement and review command refer only to route 1.
@@ -22,14 +22,15 @@ For members of the Tau Ceti GitHub review team only
 These PRs are ready for review. Each passed hosted CI or the full checks locally.
 The following single-round dry run restricts work to listed PRs and to review.
 It does not post a review. Run with your own authorised reviewer account.
-tauceti work --github --no-forgejo --only review --pr 69029 --dry-run
+tauceti work --github --no-forgejo --only review --pr 73180,77428 --dry-run
 For an actual review, inspect the choice, then remove only --dry-run. This can
 post a review. A worker may skip any PR, including one claimed by a peer.
 Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
 Do not replace them with --roadmap-only or run a general worker.
 
 PRs in scope at the snapshot time
-#69029  https://github.com/TauCetiProject/TauCeti/pull/69029  95c816c9517d4a5b1fed25b563fa3b817e2e418a  Zariski density of the real points of the Deligne torus
+#73180  https://github.com/TauCetiProject/TauCeti/pull/73180  fa2aa18282674787454ce58893a162718e5d6014  transport maximal tori subject to a condition on points
+#77428  https://github.com/TauCetiProject/TauCeti/pull/77428  840a861de3255e0f2fd7e7709248c0af495ac0cc  choose Borel representatives for the unramified Satake test
 
 Progress from Tau Ceti main
 390dc8c59edece4d42cf9ae8e2f84dad640013c3
