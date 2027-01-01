@@ -3,7 +3,7 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2027-01-01T22:20:06Z",
+  "generatedAt": "2027-01-01T22:42:51Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -29,15 +29,9 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [
-      76312,
-      76331
-    ],
-    "workerScope": [
-      76312,
-      76331
-    ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 76312,76331 --dry-run",
+    "reviewCandidates": [],
+    "workerScope": [],
+    "dryRun": null,
     "scope": "reciprocity"
   },
   "counts": {
@@ -45,8 +39,8 @@
     "open": 28,
     "drafted": 30,
     "draftFiles": 38,
-    "staging": 7,
-    "review": 2
+    "staging": 8,
+    "review": 0
   },
   "mostDependedOn": [
     {
@@ -67,42 +61,6 @@
     }
   ],
   "open": [
-    {
-      "number": 76312,
-      "title": "realize the Weyl action on dual cocharacters by conjugation",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76312",
-      "head": "820bbaa480e51f55259547a33a1186a35e02da7a",
-      "selfTested": {
-        "head": "820bbaa480e51f55259547a33a1186a35e02da7a",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76312#issuecomment-8231081273"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "820bbaa480e51f55259547a33a1186a35e02da7a"
-      },
-      "status": "review",
-      "dependentDrafts": 11,
-      "waitingFor": []
-    },
-    {
-      "number": 76331,
-      "title": "Lie models of the local group and its maximal compact subgroup at infinity",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76331",
-      "head": "9c91b55215f605674b3a7c894dfa9ced14759e01",
-      "selfTested": {
-        "head": "9c91b55215f605674b3a7c894dfa9ced14759e01",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76331#issuecomment-8234190706"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "9c91b55215f605674b3a7c894dfa9ced14759e01"
-      },
-      "status": "review",
-      "dependentDrafts": 9,
-      "waitingFor": []
-    },
     {
       "number": 67893,
       "title": "continuous sections of semidirect products up to conjugacy",
@@ -155,6 +113,24 @@
       },
       "status": "staging",
       "dependentDrafts": 7,
+      "waitingFor": []
+    },
+    {
+      "number": 76331,
+      "title": "Lie models of the local group and its maximal compact subgroup at infinity",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76331",
+      "head": "9c91b55215f605674b3a7c894dfa9ced14759e01",
+      "selfTested": {
+        "head": "9c91b55215f605674b3a7c894dfa9ced14759e01",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76331#issuecomment-8234190706"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "9c91b55215f605674b3a7c894dfa9ced14759e01"
+      },
+      "status": "staging",
+      "dependentDrafts": 9,
       "waitingFor": []
     },
     {
@@ -245,15 +221,15 @@
       "number": 76705,
       "title": "Realize the absolute based root datum and its Galois action",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76705",
-      "head": "3c4f8513bdf3f9d6e88f4f5ce6f5b15bf2eb4605",
+      "head": "95d4550bc1afe3f40b0559157f30867010397fda",
       "selfTested": {
-        "head": "3c4f8513bdf3f9d6e88f4f5ce6f5b15bf2eb4605",
+        "head": "95d4550bc1afe3f40b0559157f30867010397fda",
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76705#issuecomment-8247329230"
       },
       "localCI": {
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "3c4f8513bdf3f9d6e88f4f5ce6f5b15bf2eb4605"
+        "head": "95d4550bc1afe3f40b0559157f30867010397fda"
       },
       "status": "revision",
       "dependentDrafts": 18,
@@ -275,6 +251,24 @@
       },
       "status": "revision",
       "dependentDrafts": 9,
+      "waitingFor": []
+    },
+    {
+      "number": 76312,
+      "title": "realize the Weyl action on dual cocharacters by conjugation",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76312",
+      "head": "820bbaa480e51f55259547a33a1186a35e02da7a",
+      "selfTested": {
+        "head": "820bbaa480e51f55259547a33a1186a35e02da7a",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76312#issuecomment-8231081273"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "820bbaa480e51f55259547a33a1186a35e02da7a"
+      },
+      "status": "revision",
+      "dependentDrafts": 11,
       "waitingFor": []
     },
     {
@@ -407,15 +401,15 @@
       "number": 77428,
       "title": "choose Borel representatives for the unramified Satake test",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/77428",
-      "head": "6945c6f591f0376c287283991dd1c1c822d3b7ac",
+      "head": "abc1388d4748da8c345be2beb6639d9bfe9d4ac3",
       "selfTested": {
-        "head": "6945c6f591f0376c287283991dd1c1c822d3b7ac",
+        "head": "abc1388d4748da8c345be2beb6639d9bfe9d4ac3",
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/77428#issuecomment-8287787278"
       },
       "localCI": {
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "6945c6f591f0376c287283991dd1c1c822d3b7ac"
+        "head": "abc1388d4748da8c345be2beb6639d9bfe9d4ac3"
       },
       "status": "revision",
       "dependentDrafts": 4,
@@ -608,6 +602,23 @@
       "outstandingDependencies": 2
     },
     {
+      "name": "ComplexTangent",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "ComplexTangent",
+          "section": "2.2",
+          "description": "Compare tangent vectors in each embedding at infinity",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Automorphic/ComplexTangent.lean"
+        }
+      ],
+      "waitingFor": [
+        76451,
+        76331
+      ],
+      "outstandingDependencies": 2
+    },
+    {
       "name": "DualGroup",
       "status": "draft",
       "modules": [
@@ -633,23 +644,6 @@
       "waitingFor": [
         76705,
         67893
-      ],
-      "outstandingDependencies": 2
-    },
-    {
-      "name": "ComplexTangent",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "ComplexTangent",
-          "section": "2.2",
-          "description": "Compare tangent vectors in each embedding at infinity",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Automorphic/ComplexTangent.lean"
-        }
-      ],
-      "waitingFor": [
-        76451,
-        76331
       ],
       "outstandingDependencies": 2
     },
@@ -774,22 +768,6 @@
       "outstandingDependencies": 5
     },
     {
-      "name": "RealComparison",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "RealComparison",
-          "section": "4.2",
-          "description": "Compare real Weil involutions with Galois sections",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/RealComparison.lean"
-        }
-      ],
-      "waitingFor": [
-        "RealParameter"
-      ],
-      "outstandingDependencies": 6
-    },
-    {
       "name": "Factors",
       "status": "draft",
       "modules": [
@@ -836,6 +814,22 @@
       "waitingFor": [
         72155,
         "ComplexTangent"
+      ],
+      "outstandingDependencies": 6
+    },
+    {
+      "name": "RealComparison",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "RealComparison",
+          "section": "4.2",
+          "description": "Compare real Weil involutions with Galois sections",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/RealComparison.lean"
+        }
+      ],
+      "waitingFor": [
+        "RealParameter"
       ],
       "outstandingDependencies": 6
     },
@@ -1823,7 +1817,7 @@
     "total": 32,
     "merged": 12,
     "open": 20,
-    "staging": 5
+    "staging": 6
   },
   "trackerScope": "reciprocity",
   "roadmaps": [
@@ -1843,10 +1837,7 @@
       "contribution": {
         "kind": "review",
         "policy": "All the code is written. We need reviewers of existing Tau Ceti PRs. Do not start new implementations.",
-        "workerScope": [
-          76312,
-          76331
-        ],
+        "workerScope": [],
         "guide": "https://kbuzzard.github.io/TauCeti/#worker"
       },
       "statement": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/LanglandsConjectures/LAlgebraicReciprocity.lean#L25-L30"
