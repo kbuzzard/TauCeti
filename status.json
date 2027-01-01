@@ -3,7 +3,7 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2027-01-01T23:03:21Z",
+  "generatedAt": "2027-01-01T23:14:52Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -29,15 +29,9 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [
-      76705,
-      76312
-    ],
-    "workerScope": [
-      76705,
-      76312
-    ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 76705,76312 --dry-run",
+    "reviewCandidates": [],
+    "workerScope": [],
+    "dryRun": null,
     "scope": "reciprocity"
   },
   "counts": {
@@ -46,7 +40,7 @@
     "drafted": 30,
     "draftFiles": 38,
     "staging": 8,
-    "review": 2
+    "review": 0
   },
   "mostDependedOn": [
     {
@@ -67,42 +61,6 @@
     }
   ],
   "open": [
-    {
-      "number": 76705,
-      "title": "Realize the absolute based root datum and its Galois action",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76705",
-      "head": "f490b5df5303bd6b616ac7f5f454d6b66cdd12de",
-      "selfTested": {
-        "head": "f490b5df5303bd6b616ac7f5f454d6b66cdd12de",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76705#issuecomment-8247329230"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "f490b5df5303bd6b616ac7f5f454d6b66cdd12de"
-      },
-      "status": "review",
-      "dependentDrafts": 18,
-      "waitingFor": []
-    },
-    {
-      "number": 76312,
-      "title": "realize the Weyl action on dual cocharacters by conjugation",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76312",
-      "head": "7dc01fd9a554a9e9f69cbf1200348fb77717c0df",
-      "selfTested": {
-        "head": "7dc01fd9a554a9e9f69cbf1200348fb77717c0df",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76312#issuecomment-8231081273"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "7dc01fd9a554a9e9f69cbf1200348fb77717c0df"
-      },
-      "status": "review",
-      "dependentDrafts": 11,
-      "waitingFor": []
-    },
     {
       "number": 67893,
       "title": "continuous sections of semidirect products up to conjugacy",
@@ -230,6 +188,24 @@
       "waitingFor": []
     },
     {
+      "number": 76312,
+      "title": "realize the Weyl action on dual cocharacters by conjugation",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76312",
+      "head": "7dc01fd9a554a9e9f69cbf1200348fb77717c0df",
+      "selfTested": {
+        "head": "7dc01fd9a554a9e9f69cbf1200348fb77717c0df",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76312#issuecomment-8231081273"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "7dc01fd9a554a9e9f69cbf1200348fb77717c0df"
+      },
+      "status": "approved",
+      "dependentDrafts": 11,
+      "waitingFor": []
+    },
+    {
       "number": 73843,
       "title": "the valuation cocharacter of an unramified torus",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
@@ -258,6 +234,24 @@
         72374,
         67937
       ]
+    },
+    {
+      "number": 76705,
+      "title": "Realize the absolute based root datum and its Galois action",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76705",
+      "head": "f490b5df5303bd6b616ac7f5f454d6b66cdd12de",
+      "selfTested": {
+        "head": "f490b5df5303bd6b616ac7f5f454d6b66cdd12de",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76705#issuecomment-8247329230"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "f490b5df5303bd6b616ac7f5f454d6b66cdd12de"
+      },
+      "status": "revision",
+      "dependentDrafts": 18,
+      "waitingFor": []
     },
     {
       "number": 67937,
@@ -1843,10 +1837,7 @@
       "contribution": {
         "kind": "review",
         "policy": "All the code is written. We need reviewers of existing Tau Ceti PRs. Do not start new implementations.",
-        "workerScope": [
-          76705,
-          76312
-        ],
+        "workerScope": [],
         "guide": "https://kbuzzard.github.io/TauCeti/#worker"
       },
       "statement": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/LanglandsConjectures/LAlgebraicReciprocity.lean#L25-L30"
