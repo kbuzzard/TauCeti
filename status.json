@@ -3,12 +3,12 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2026-12-31T21:54:39Z",
+  "generatedAt": "2027-01-01T15:08:48Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
   "goal": "State global reciprocity and functoriality conjectures in Lean with definitions from Tau Ceti main.",
-  "main": "20ae8a5501ee5723520886dcce0052971b6901a7",
+  "main": "13666476219fa64669236471f7eee9801bf018c9",
   "mainOnlyVerified": false,
   "review": {
     "branch": "bg321",
@@ -30,18 +30,13 @@
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
     "reviewCandidates": [],
-    "workerScope": [
-      69029,
-      70140,
-      76451,
-      76562
-    ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 69029,70140,76451,76562 --dry-run",
+    "workerScope": [],
+    "dryRun": null,
     "scope": "reciprocity"
   },
   "counts": {
-    "merged": 83,
-    "open": 29,
+    "merged": 85,
+    "open": 27,
     "drafted": 31,
     "draftFiles": 39,
     "staging": 2,
@@ -67,97 +62,11 @@
   ],
   "open": [
     {
-      "number": 76678,
-      "title": "transport an infinitesimal weight between positive systems",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76678",
-      "head": "13da03dbb86596108284425cd71a080c490bc887",
-      "selfTested": {
-        "head": "13da03dbb86596108284425cd71a080c490bc887",
-        "base": "27ba1c4f01c2a84d4bc04dd21a7fd3d6e0176c4d",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76678#issuecomment-8259784406"
-      },
-      "localCI": {
-        "base": "27ba1c4f01c2a84d4bc04dd21a7fd3d6e0176c4d",
-        "head": "13da03dbb86596108284425cd71a080c490bc887"
-      },
-      "status": "staging",
-      "dependentDrafts": 7,
-      "waitingFor": []
-    },
-    {
-      "number": 73173,
-      "title": "the half modulus of a real parabolic from its adjoint action",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/73173",
-      "head": "95a5f7ffe5ca4038387abe8b0046e350b73473b2",
-      "status": "staging",
-      "dependentDrafts": 3,
-      "waitingFor": []
-    },
-    {
-      "number": 69029,
-      "title": "Zariski density of the real points of the Deligne torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/69029",
-      "head": "0df42e6cc3bd1b1011a7e6a7eff7607fadb99bf8",
-      "status": "queued",
-      "dependentDrafts": 7,
-      "waitingFor": []
-    },
-    {
-      "number": 70140,
-      "title": "extend cocharacter conjugacy classes along a scalar algebra",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/70140",
-      "head": "ef76f6d8d26b711b5f78e239f815b93b30049f3d",
-      "status": "queued",
-      "dependentDrafts": 7,
-      "waitingFor": []
-    },
-    {
-      "number": 76451,
-      "title": "evaluate regular functions on differentiable families at an infinite place",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76451",
-      "head": "178435f6f313cd82620283b7762172b104470ed7",
-      "status": "queued",
-      "dependentDrafts": 7,
-      "waitingFor": []
-    },
-    {
-      "number": 76562,
-      "title": "identify the pair of a finite product of real Lie groups",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76562",
-      "head": "cfc7ada854caef1b4f5f5cff3b46002f1247da4e",
-      "status": "queued",
-      "dependentDrafts": 6,
-      "waitingFor": []
-    },
-    {
-      "number": 76888,
-      "title": "deduce irreducibility and admissibility of the factors of a joint external tensor product",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76888",
-      "head": "3db142d8837f01990437fb58168a0b12b6fd0da8",
-      "localRequest": {
-        "head": "3db142d8837f01990437fb58168a0b12b6fd0da8",
-        "base": "38ecd6e11b535a4ee1ec5b05e4ee2c1908dacd99",
-        "request": "https://github.com/TauCetiProject/TauCeti/pull/76888#issuecomment-8266098859"
-      },
-      "status": "queued",
-      "dependentDrafts": 6,
-      "waitingFor": []
-    },
-    {
-      "number": 70280,
-      "title": "transport characters of conjugate diagonalizable subgroups",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/70280",
-      "head": "62fcb211c626adee9020da9453e7de286fccad4b",
-      "status": "queued",
-      "dependentDrafts": 5,
-      "waitingFor": []
-    },
-    {
       "number": 72250,
       "title": "Compare cyclotomic eigenspaces of the period action with Hodge–Tate vectors",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/72250",
       "head": "e6fee36cb9eb53ae945446e7e975697064024fb6",
-      "status": "queued",
+      "status": "staging",
       "dependentDrafts": 5,
       "waitingFor": []
     },
@@ -166,71 +75,26 @@
       "title": "transport labelled period spaces along a coefficient extension",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/73457",
       "head": "b428faf60adcb4c56752e2f1b119ce7475bb3e6a",
-      "status": "queued",
+      "status": "staging",
       "dependentDrafts": 5,
       "waitingFor": []
     },
     {
-      "number": 73843,
-      "title": "the valuation cocharacter of an unramified torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
-      "head": "7c37f45f06eb4c0099edbaa9f86f0e7a062c3a53",
-      "status": "queued",
-      "dependentDrafts": 4,
-      "waitingFor": []
-    },
-    {
-      "number": 76900,
-      "title": "the positive square root of the absolute adjoint determinant",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76900",
-      "head": "45b25be771744d69a2d07e586e30d23ecd22454f",
-      "status": "queued",
-      "dependentDrafts": 4,
-      "waitingFor": []
-    },
-    {
-      "number": 77428,
-      "title": "choose Borel representatives for the unramified Satake test",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/77428",
-      "head": "f1edad20f44ee4bd5ad4e38aa656b1557a4bbf2c",
-      "status": "queued",
-      "dependentDrafts": 4,
-      "waitingFor": []
-    },
-    {
-      "number": 69016,
-      "title": "positive values and signs of central cocharacters",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/69016",
-      "head": "0de8b2dfcb6a59a3383b8197fdae5a15818f2199",
-      "status": "queued",
-      "dependentDrafts": 3,
-      "waitingFor": []
-    },
-    {
-      "number": 74331,
-      "title": "essentially square-integrable globalizations of compact-finite modules",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/74331",
-      "head": "65b9eb323be3ca931b94d1df34e0ede4f9138eda",
-      "status": "queued",
-      "dependentDrafts": 3,
-      "waitingFor": []
-    },
-    {
-      "number": 68924,
-      "title": "construct the algebraic determinant character of a finite free comodule",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/68924",
-      "head": "380d86da37d6119f8d53bbac65e126cec714a7da",
-      "status": "queued",
-      "dependentDrafts": 0,
-      "waitingFor": []
-    },
-    {
-      "number": 73180,
-      "title": "transport maximal tori subject to a condition on points",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/73180",
-      "head": "4b8a32faef03de2cfa826722321e540d43f25cf4",
+      "number": 67893,
+      "title": "continuous sections of semidirect products up to conjugacy",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/67893",
+      "head": "746bbb2e0fd65372609fa2fa5800cce25fb6f94a",
+      "selfTested": {
+        "head": "746bbb2e0fd65372609fa2fa5800cce25fb6f94a",
+        "base": "20ae8a5501ee5723520886dcce0052971b6901a7",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/67893#issuecomment-8230999976"
+      },
+      "localCI": {
+        "base": "20ae8a5501ee5723520886dcce0052971b6901a7",
+        "head": "746bbb2e0fd65372609fa2fa5800cce25fb6f94a"
+      },
       "status": "pending",
-      "dependentDrafts": 4,
+      "dependentDrafts": 16,
       "waitingFor": []
     },
     {
@@ -274,50 +138,40 @@
       ]
     },
     {
+      "number": 73843,
+      "title": "the valuation cocharacter of an unramified torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
+      "head": "7c37f45f06eb4c0099edbaa9f86f0e7a062c3a53",
+      "status": "conflict",
+      "dependentDrafts": 4,
+      "waitingFor": []
+    },
+    {
+      "number": 69016,
+      "title": "positive values and signs of central cocharacters",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/69016",
+      "head": "0de8b2dfcb6a59a3383b8197fdae5a15818f2199",
+      "status": "conflict",
+      "dependentDrafts": 3,
+      "waitingFor": []
+    },
+    {
       "number": 76705,
       "title": "Realize the absolute based root datum and its Galois action",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76705",
-      "head": "123d0a35536e3deb82feef867ee8a31572abdabb",
+      "head": "a291eff672e295fa1392bc53dac7fffcbe0ea802",
       "selfTested": {
-        "head": "123d0a35536e3deb82feef867ee8a31572abdabb",
-        "base": "38ecd6e11b535a4ee1ec5b05e4ee2c1908dacd99",
+        "head": "a291eff672e295fa1392bc53dac7fffcbe0ea802",
+        "base": "20ae8a5501ee5723520886dcce0052971b6901a7",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76705#issuecomment-8247329230"
       },
       "localCI": {
-        "base": "38ecd6e11b535a4ee1ec5b05e4ee2c1908dacd99",
-        "head": "123d0a35536e3deb82feef867ee8a31572abdabb"
+        "base": "20ae8a5501ee5723520886dcce0052971b6901a7",
+        "head": "a291eff672e295fa1392bc53dac7fffcbe0ea802"
       },
       "status": "revision",
       "dependentDrafts": 18,
-      "waitingFor": [],
-      "localCheck": {
-        "revision": "proposed",
-        "stagesPassed": 2,
-        "stagesTotal": 9
-      }
-    },
-    {
-      "number": 67893,
-      "title": "continuous sections of semidirect products up to conjugacy",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/67893",
-      "head": "1aeade5889c6952d9a22e2082747e977852f1c5a",
-      "selfTested": {
-        "head": "1aeade5889c6952d9a22e2082747e977852f1c5a",
-        "base": "27ba1c4f01c2a84d4bc04dd21a7fd3d6e0176c4d",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/67893#issuecomment-8230999976"
-      },
-      "localCI": {
-        "base": "27ba1c4f01c2a84d4bc04dd21a7fd3d6e0176c4d",
-        "head": "1aeade5889c6952d9a22e2082747e977852f1c5a"
-      },
-      "status": "revision",
-      "dependentDrafts": 16,
-      "waitingFor": [],
-      "localCheck": {
-        "revision": "proposed",
-        "stagesPassed": 2,
-        "stagesTotal": 9
-      }
+      "waitingFor": []
     },
     {
       "number": 76312,
@@ -335,7 +189,12 @@
       },
       "status": "revision",
       "dependentDrafts": 11,
-      "waitingFor": []
+      "waitingFor": [],
+      "localCheck": {
+        "revision": "proposed",
+        "stagesPassed": 2,
+        "stagesTotal": 9
+      }
     },
     {
       "number": 72374,
@@ -353,7 +212,12 @@
       },
       "status": "revision",
       "dependentDrafts": 9,
-      "waitingFor": []
+      "waitingFor": [],
+      "localCheck": {
+        "revision": "proposed",
+        "stagesPassed": 2,
+        "stagesTotal": 9
+      }
     },
     {
       "number": 76331,
@@ -410,6 +274,33 @@
       "waitingFor": []
     },
     {
+      "number": 69029,
+      "title": "Zariski density of the real points of the Deligne torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/69029",
+      "head": "0df42e6cc3bd1b1011a7e6a7eff7607fadb99bf8",
+      "status": "revision",
+      "dependentDrafts": 7,
+      "waitingFor": []
+    },
+    {
+      "number": 70140,
+      "title": "extend cocharacter conjugacy classes along a scalar algebra",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/70140",
+      "head": "ef76f6d8d26b711b5f78e239f815b93b30049f3d",
+      "status": "revision",
+      "dependentDrafts": 7,
+      "waitingFor": []
+    },
+    {
+      "number": 76451,
+      "title": "evaluate regular functions on differentiable families at an infinite place",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76451",
+      "head": "178435f6f313cd82620283b7762172b104470ed7",
+      "status": "revision",
+      "dependentDrafts": 7,
+      "waitingFor": []
+    },
+    {
       "number": 76436,
       "title": "characterize occurrence and compatibility of automorphic representations",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76436",
@@ -425,6 +316,60 @@
       },
       "status": "revision",
       "dependentDrafts": 6,
+      "waitingFor": []
+    },
+    {
+      "number": 76888,
+      "title": "deduce irreducibility and admissibility of the factors of a joint external tensor product",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76888",
+      "head": "3db142d8837f01990437fb58168a0b12b6fd0da8",
+      "selfTested": {
+        "head": "3db142d8837f01990437fb58168a0b12b6fd0da8",
+        "base": "38ecd6e11b535a4ee1ec5b05e4ee2c1908dacd99",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76888#issuecomment-8266098859"
+      },
+      "localCI": {
+        "base": "38ecd6e11b535a4ee1ec5b05e4ee2c1908dacd99",
+        "head": "3db142d8837f01990437fb58168a0b12b6fd0da8"
+      },
+      "status": "revision",
+      "dependentDrafts": 6,
+      "waitingFor": []
+    },
+    {
+      "number": 70280,
+      "title": "transport characters of conjugate diagonalizable subgroups",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/70280",
+      "head": "62fcb211c626adee9020da9453e7de286fccad4b",
+      "status": "revision",
+      "dependentDrafts": 5,
+      "waitingFor": []
+    },
+    {
+      "number": 73180,
+      "title": "transport maximal tori subject to a condition on points",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/73180",
+      "head": "4b8a32faef03de2cfa826722321e540d43f25cf4",
+      "status": "revision",
+      "dependentDrafts": 4,
+      "waitingFor": []
+    },
+    {
+      "number": 76900,
+      "title": "the positive square root of the absolute adjoint determinant",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76900",
+      "head": "45b25be771744d69a2d07e586e30d23ecd22454f",
+      "status": "revision",
+      "dependentDrafts": 4,
+      "waitingFor": []
+    },
+    {
+      "number": 77428,
+      "title": "choose Borel representatives for the unramified Satake test",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/77428",
+      "head": "f1edad20f44ee4bd5ad4e38aa656b1557a4bbf2c",
+      "status": "revision",
+      "dependentDrafts": 4,
       "waitingFor": []
     },
     {
@@ -444,6 +389,33 @@
       "status": "revision",
       "dependentDrafts": 3,
       "waitingFor": []
+    },
+    {
+      "number": 74331,
+      "title": "essentially square-integrable globalizations of compact-finite modules",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/74331",
+      "head": "65b9eb323be3ca931b94d1df34e0ede4f9138eda",
+      "status": "revision",
+      "dependentDrafts": 3,
+      "waitingFor": []
+    },
+    {
+      "number": 68924,
+      "title": "construct the algebraic determinant character of a finite free comodule",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/68924",
+      "head": "380d86da37d6119f8d53bbac65e126cec714a7da",
+      "status": "revision",
+      "dependentDrafts": 0,
+      "waitingFor": []
+    },
+    {
+      "number": 76562,
+      "title": "identify the pair of a finite product of real Lie groups",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76562",
+      "head": "cfc7ada854caef1b4f5f5cff3b46002f1247da4e",
+      "status": "ci_attention",
+      "dependentDrafts": 6,
+      "waitingFor": []
     }
   ],
   "drafts": [
@@ -458,10 +430,8 @@
           "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/RealInduction.lean"
         }
       ],
-      "waitingFor": [
-        73173
-      ],
-      "outstandingDependencies": 1
+      "waitingFor": [],
+      "outstandingDependencies": 0
     },
     {
       "name": "GeometricBorel",
@@ -550,23 +520,6 @@
       "outstandingDependencies": 1
     },
     {
-      "name": "ComplexTangent",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "ComplexTangent",
-          "section": "2.2",
-          "description": "Compare tangent vectors in each embedding at infinity",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Automorphic/ComplexTangent.lean"
-        }
-      ],
-      "waitingFor": [
-        76451,
-        76331
-      ],
-      "outstandingDependencies": 2
-    },
-    {
       "name": "FramedLabelledWeight",
       "status": "draft",
       "modules": [
@@ -580,6 +533,23 @@
       "waitingFor": [
         72250,
         73457
+      ],
+      "outstandingDependencies": 2
+    },
+    {
+      "name": "ComplexTangent",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "ComplexTangent",
+          "section": "2.2",
+          "description": "Compare tangent vectors in each embedding at infinity",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Automorphic/ComplexTangent.lean"
+        }
+      ],
+      "waitingFor": [
+        76451,
+        76331
       ],
       "outstandingDependencies": 2
     },
@@ -750,6 +720,23 @@
       "outstandingDependencies": 6
     },
     {
+      "name": "InfinitesimalWeight",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "InfinitesimalWeight",
+          "section": "2.2",
+          "description": "Infinitesimal characters and L-algebraicity for a local module",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Automorphic/InfinitesimalWeight.lean"
+        }
+      ],
+      "waitingFor": [
+        72155,
+        "ComplexTangent"
+      ],
+      "outstandingDependencies": 6
+    },
+    {
       "name": "RealParameter",
       "status": "draft",
       "modules": [
@@ -765,24 +752,6 @@
         "DualGroup"
       ],
       "outstandingDependencies": 6
-    },
-    {
-      "name": "InfinitesimalWeight",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "InfinitesimalWeight",
-          "section": "2.2",
-          "description": "Infinitesimal characters and L-algebraicity for a local module",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Automorphic/InfinitesimalWeight.lean"
-        }
-      ],
-      "waitingFor": [
-        72155,
-        "ComplexTangent",
-        76678
-      ],
-      "outstandingDependencies": 7
     },
     {
       "name": "RealComparison",
@@ -801,6 +770,23 @@
       "outstandingDependencies": 7
     },
     {
+      "name": "CartanTorus",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "CartanTorus",
+          "section": "2.2",
+          "description": "Compare weight classes and the integrality test for a fixed Cartan",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Automorphic/CartanTorus.lean"
+        }
+      ],
+      "waitingFor": [
+        "TorusCoordinates",
+        "InfinitesimalWeight"
+      ],
+      "outstandingDependencies": 8
+    },
+    {
       "name": "RealLevi",
       "status": "draft",
       "modules": [
@@ -816,23 +802,6 @@
         "RealParameter"
       ],
       "outstandingDependencies": 8
-    },
-    {
-      "name": "CartanTorus",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "CartanTorus",
-          "section": "2.2",
-          "description": "Compare weight classes and the integrality test for a fixed Cartan",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Automorphic/CartanTorus.lean"
-        }
-      ],
-      "waitingFor": [
-        "TorusCoordinates",
-        "InfinitesimalWeight"
-      ],
-      "outstandingDependencies": 9
     },
     {
       "name": "AbsoluteSatake",
@@ -936,7 +905,7 @@
         "InfinitesimalWeight",
         "Factors"
       ],
-      "outstandingDependencies": 14
+      "outstandingDependencies": 13
     },
     {
       "name": "UnramifiedComparison",
@@ -972,13 +941,12 @@
         "DualCocharacter",
         "InfinitesimalTransport",
         69016,
-        76678,
         68195,
         "RealLevi",
         74331,
         67937
       ],
-      "outstandingDependencies": 25
+      "outstandingDependencies": 24
     },
     {
       "name": "AbovePrime",
@@ -997,7 +965,7 @@
         "LocalAtPrime",
         "InfinitesimalTransport"
       ],
-      "outstandingDependencies": 36
+      "outstandingDependencies": 35
     },
     {
       "name": "RealPacket",
@@ -1017,7 +985,7 @@
         "RealInduction",
         "RelativeDiscreteSeries"
       ],
-      "outstandingDependencies": 41
+      "outstandingDependencies": 39
     },
     {
       "name": "Association",
@@ -1036,10 +1004,23 @@
         "UnramifiedComparison",
         "LocalAtPrime"
       ],
-      "outstandingDependencies": 58
+      "outstandingDependencies": 56
     }
   ],
   "merged": [
+    {
+      "number": 76678,
+      "title": "transport an infinitesimal weight between positive systems",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76678",
+      "head": "13da03dbb86596108284425cd71a080c490bc887",
+      "selfTested": {
+        "head": "13da03dbb86596108284425cd71a080c490bc887",
+        "base": "27ba1c4f01c2a84d4bc04dd21a7fd3d6e0176c4d",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76678#issuecomment-8259784406"
+      },
+      "status": "merged",
+      "commit": "e76d58a94383d6ca4732803b7470cd8771ccdd77"
+    },
     {
       "number": 76161,
       "title": "combine a Harish-Chandra module with a commuting representation on a tensor factor",
@@ -1086,6 +1067,14 @@
       },
       "status": "merged",
       "commit": "a4d578291478a97413983d779ce58af5a7087483"
+    },
+    {
+      "number": 73173,
+      "title": "the half modulus of a real parabolic from its adjoint action",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/73173",
+      "head": "95a5f7ffe5ca4038387abe8b0046e350b73473b2",
+      "status": "merged",
+      "commit": "d89698d978d8b1803b0ed4cfe7ee87584dc4c0e0"
     },
     {
       "number": 73169,
@@ -1761,10 +1750,10 @@
     }
   ],
   "selfTested": {
-    "total": 23,
-    "merged": 11,
+    "total": 24,
+    "merged": 12,
     "open": 12,
-    "staging": 1
+    "staging": 0
   },
   "trackerScope": "reciprocity",
   "roadmaps": [
@@ -1784,12 +1773,7 @@
       "contribution": {
         "kind": "review",
         "policy": "All the code is written. We need reviewers of existing Tau Ceti PRs. Do not start new implementations.",
-        "workerScope": [
-          69029,
-          70140,
-          76451,
-          76562
-        ],
+        "workerScope": [],
         "guide": "https://kbuzzard.github.io/TauCeti/#worker"
       },
       "statement": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/LanglandsConjectures/LAlgebraicReciprocity.lean#L25-L29"
@@ -1806,7 +1790,7 @@
       "name": "Weak functoriality",
       "field": "Number fields",
       "goal": "State weak functoriality for connected reductive groups, with a quasi-split target, in both Weil and Galois forms.",
-      "status": "Parts of the local theory are on main. The general automorphic statement still needs the weak lift for arbitrary reductive groups.",
+      "status": "Local class maps and weak transfer for systems of conjugacy classes are on main. We still need the general automorphic statement for connected reductive groups.",
       "sections": [
         {
           "label": "Weak functoriality §5.2",
@@ -1820,32 +1804,32 @@
       "library": [
         {
           "label": "L-homomorphisms",
-          "url": "https://github.com/TauCetiProject/TauCeti/blob/20ae8a5501ee5723520886dcce0052971b6901a7/TauCeti/RepresentationTheory/Langlands/LHom/Basic.lean"
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/13666476219fa64669236471f7eee9801bf018c9/TauCeti/RepresentationTheory/Langlands/LHom/Basic.lean"
         },
         {
           "label": "Admissibility",
-          "url": "https://github.com/TauCetiProject/TauCeti/blob/20ae8a5501ee5723520886dcce0052971b6901a7/TauCeti/RepresentationTheory/Langlands/LHom/Admissible.lean"
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/13666476219fa64669236471f7eee9801bf018c9/TauCeti/RepresentationTheory/Langlands/LHom/Admissible.lean"
         },
         {
-          "label": "Descent modulo inertia",
-          "url": "https://github.com/TauCetiProject/TauCeti/blob/20ae8a5501ee5723520886dcce0052971b6901a7/TauCeti/RepresentationTheory/Langlands/LGroup/Unramified/Basic.lean"
+          "label": "Restriction to a place",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/13666476219fa64669236471f7eee9801bf018c9/TauCeti/RepresentationTheory/Langlands/LHom/AtPlace.lean"
         },
         {
-          "label": "Conjugacy classes",
-          "url": "https://github.com/TauCetiProject/TauCeti/blob/20ae8a5501ee5723520886dcce0052971b6901a7/TauCeti/RepresentationTheory/Langlands/LHom/ConjClass.lean"
+          "label": "Weak transfer",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/13666476219fa64669236471f7eee9801bf018c9/TauCeti/RepresentationTheory/Langlands/LHom/WeakTransfer/Basic.lean"
         },
         {
           "label": "Weak lifts for GLₙ → GLₘ",
-          "url": "https://github.com/TauCetiProject/TauCeti/blob/20ae8a5501ee5723520886dcce0052971b6901a7/TauCeti/RepresentationTheory/Langlands/LHom/WeakLift.lean"
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/13666476219fa64669236471f7eee9801bf018c9/TauCeti/RepresentationTheory/Langlands/LHom/WeakLift/Basic.lean"
         }
       ],
       "contribution": {
         "kind": "implementation",
-        "id": "global-langlands-frobenius-classes",
+        "id": "global-langlands-finite-galois-frobenius",
         "state": "open",
-        "description": "ModularityAndLanglandsExtensions/README.md §5.2, restriction to a place. Show that an unramified admissible L-homomorphism, with inertia acting trivially on both dual groups, induces a well-defined map on semisimple dual-group conjugacy classes over arithmetic Frobenius, compatible with composition. Reuse LGroup.IsUnramifiedOn.descend and the existing LHom conjugacy-class results. Check for an existing composite result first. Do not rebuild Satake parameters.",
+        "description": "ModularityAndLanglandsExtensions/README.md §5.2, Galois forms. Specialize LHom.map_mapConjClass_atPlace to a finite Galois extension L/F of number fields and a place v unramified in L. Show that the local class map for an inflated L-homomorphism agrees on the arithmetic Frobenius coset with the finite Galois class map. Use the actual restriction to Gal(L/F), account for the Frobenius element at a chosen prime above v, and reuse the unramified inertia results. Do not repeat the abstract descent lemmas.",
         "pulls": [],
-        "search": "https://github.com/TauCetiProject/TauCeti/pulls?q=is%3Apr%20%22global-langlands-frobenius-classes%22%20in%3Abody",
+        "search": "https://github.com/TauCetiProject/TauCeti/pulls?q=is%3Apr%20%22global-langlands-finite-galois-frobenius%22%20in%3Abody",
         "dryRun": "tauceti work --github --no-forgejo --only roadmap --roadmap-targets langlands-targets.md --no-roadmap-targets-fallback --roadmap-only ModularityAndLanglandsExtensions --dry-run"
       }
     },
@@ -1861,7 +1845,7 @@
       "name": "Reciprocity and functoriality",
       "field": "Function fields",
       "goal": "Define weak lifts and matching with ℓ-adic parameters over global function fields.",
-      "status": "The Weil group and its topology are on main. The roadmap also needs the local maps, automorphic representations and both matching relations.",
+      "status": "The local Weil maps, their continuity and the degree formula are on main. Work remains on the general automorphic representations, weak lifts and ℓ-adic matching.",
       "sections": [
         {
           "label": "Local Weil maps §1.2",
@@ -1879,28 +1863,36 @@
       "library": [
         {
           "label": "Global Weil group",
-          "url": "https://github.com/TauCetiProject/TauCeti/blob/20ae8a5501ee5723520886dcce0052971b6901a7/TauCeti/FieldTheory/WeilGroup/Basic.lean"
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/13666476219fa64669236471f7eee9801bf018c9/TauCeti/FieldTheory/WeilGroup/Basic.lean"
         },
         {
           "label": "Weil topology",
-          "url": "https://github.com/TauCetiProject/TauCeti/blob/20ae8a5501ee5723520886dcce0052971b6901a7/TauCeti/FieldTheory/WeilGroup/Topology.lean"
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/13666476219fa64669236471f7eee9801bf018c9/TauCeti/FieldTheory/WeilGroup/Topology.lean"
         },
         {
           "label": "Local Weil group",
-          "url": "https://github.com/TauCetiProject/TauCeti/blob/20ae8a5501ee5723520886dcce0052971b6901a7/TauCeti/NumberTheory/ClassFieldTheory/WeilGroup/Topology.lean"
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/13666476219fa64669236471f7eee9801bf018c9/TauCeti/NumberTheory/ClassFieldTheory/WeilGroup/Topology.lean"
+        },
+        {
+          "label": "Local Weil maps",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/13666476219fa64669236471f7eee9801bf018c9/TauCeti/NumberTheory/ClassFieldTheory/WeilGroup/LocalMap/Basic.lean"
+        },
+        {
+          "label": "Degree formula",
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/13666476219fa64669236471f7eee9801bf018c9/TauCeti/NumberTheory/ClassFieldTheory/WeilGroup/LocalMap/FunctionField.lean"
         },
         {
           "label": "Adeles",
-          "url": "https://github.com/TauCetiProject/TauCeti/blob/20ae8a5501ee5723520886dcce0052971b6901a7/TauCeti/FieldTheory/FunctionField/Adele/Basic.lean"
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/13666476219fa64669236471f7eee9801bf018c9/TauCeti/FieldTheory/FunctionField/Adele/Basic.lean"
         }
       ],
       "contribution": {
         "kind": "implementation",
-        "id": "global-langlands-local-weil",
+        "id": "global-langlands-inertia-fixed-field",
         "state": "open",
-        "description": "LanglandsOverFunctionFields/README.md §1.2, local Weil maps. For a chosen embedding of closures at a place v, restrict the map of absolute Galois groups to a continuous map from the local Weil group into the global Weil group of the function field. Prove the degree formula of §1.2, accounting for the local arithmetic sign. Use TauCeti.WeilGroup and TauCeti.ClassFieldTheory.WeilGroup. Do not redefine either group.",
+        "description": "LanglandsOverFunctionFields/README.md §1.2, inertia in finite extensions. For a finite Galois extension M/F of global function fields and a place v unramified in M, show that the image of local inertia under localWeilMap fixes M pointwise, so it lies in the subgroup for M. Use the existing map for the completion and the restriction to Gal(M/F). Treat one unramified place. Do not rebuild the Weil groups or the degree formula.",
         "pulls": [],
-        "search": "https://github.com/TauCetiProject/TauCeti/pulls?q=is%3Apr%20%22global-langlands-local-weil%22%20in%3Abody",
+        "search": "https://github.com/TauCetiProject/TauCeti/pulls?q=is%3Apr%20%22global-langlands-inertia-fixed-field%22%20in%3Abody",
         "dryRun": "tauceti work --github --no-forgejo --only roadmap --roadmap-targets langlands-targets.md --no-roadmap-targets-fallback --roadmap-only LanglandsOverFunctionFields --dry-run"
       }
     }
@@ -1919,10 +1911,12 @@
     ],
     "docs": "https://github.com/TauCetiProject/TauCetiWorker/blob/32fc1b9a730a002932b260f0fcdf0665af68df47/docs/target-lists.md",
     "sharedPrerequisite": {
+      "commit": "26775f4c983130c3faf75c593522d7cc9682b0f1",
+      "library": "https://github.com/TauCetiProject/TauCeti/blob/13666476219fa64669236471f7eee9801bf018c9/TauCeti/RepresentationTheory/Langlands/SphericalParameter.lean",
       "number": 77009,
       "url": "https://github.com/TauCetiProject/TauCeti/pull/77009",
       "label": "Spherical parameters as twisted conjugacy classes",
-      "state": "in staging"
+      "state": "merged"
     }
   }
 }

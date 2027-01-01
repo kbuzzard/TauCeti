@@ -1,6 +1,6 @@
 Stating reciprocity and functoriality for global fields
 https://kbuzzard.github.io/TauCeti/
-Snapshot 2026-12-31T21:54:39Z · Tau Ceti main 20ae8a5501ee5723520886dcce0052971b6901a7
+Snapshot 2027-01-01T15:08:48Z · Tau Ceti main 13666476219fa64669236471f7eee9801bf018c9
 
 Three accepted roadmap contributions. Choose one of the three routes below.
 The PR counts, dependencies, statement and review command refer only to route 1.
@@ -19,24 +19,11 @@ https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd
 https://arxiv.org/pdf/1009.0785#page=18
 
 For members of the Tau Ceti GitHub review team only
-No PR is flagged as ready for review. These targets are still waiting for CI.
-The following single-round dry run restricts work to listed PRs and to review.
-It does not post a review. Run with your own authorised reviewer account.
-tauceti work --github --no-forgejo --only review --pr 69029,70140,76451,76562 --dry-run
-For an actual review, inspect the choice, then remove only --dry-run. This can
-post a review. A worker may skip any PR, including one claimed by a peer.
-Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
-Do not replace them with --roadmap-only or run a general worker.
-
-PRs in scope at the snapshot time
-#69029  https://github.com/TauCetiProject/TauCeti/pull/69029  0df42e6cc3bd1b1011a7e6a7eff7607fadb99bf8  Zariski density of the real points of the Deligne torus
-#70140  https://github.com/TauCetiProject/TauCeti/pull/70140  ef76f6d8d26b711b5f78e239f815b93b30049f3d  extend cocharacter conjugacy classes along a scalar algebra
-#76451  https://github.com/TauCetiProject/TauCeti/pull/76451  178435f6f313cd82620283b7762172b104470ed7  evaluate regular functions on differentiable families at an infinite place
-#76562  https://github.com/TauCetiProject/TauCeti/pull/76562  cfc7ada854caef1b4f5f5cff3b46002f1247da4e  identify the pair of a finite product of real Lie groups
+No PRs were identified for review at this check. Stop here and check back later.
 
 Progress from Tau Ceti main
-20ae8a5501ee5723520886dcce0052971b6901a7
-83 merged, 29 open, 31 draft changes.
+13666476219fa64669236471f7eee9801bf018c9
+85 merged, 27 open, 31 draft changes.
 The arrays open, merged and drafts in status.json describe existing work.
 A draft is a planned submission. It is not an invitation to reimplement it.
 https://kbuzzard.github.io/TauCeti/status.json
@@ -56,37 +43,39 @@ This may publish a PR. A dry run does not reserve an item.
 
 2. Weak functoriality · Number fields
 State weak functoriality for connected reductive groups, with a quasi-split target, in both Weil and Galois forms.
-Parts of the local theory are on main. The general automorphic statement still needs the weak lift for arbitrary reductive groups.
+Local class maps and weak transfer for systems of conjugacy classes are on main. We still need the general automorphic statement for connected reductive groups.
 https://github.com/TauCetiProject/TauCetiRoadmap/blob/ade921ca805c5ce9b94133ba8b2584e0818add60/TauCetiRoadmap/ModularityAndLanglandsExtensions/README.md?plain=1#L2586-L2626
 https://github.com/TauCetiProject/TauCetiRoadmap/pull/10020
 Weak functoriality §5.2 — https://github.com/TauCetiProject/TauCetiRoadmap/blob/ade921ca805c5ce9b94133ba8b2584e0818add60/TauCetiRoadmap/ModularityAndLanglandsExtensions/README.md?plain=1#L2586-L2626
 L-homomorphisms RG2.5.4 — https://github.com/TauCetiProject/TauCetiRoadmap/blob/ade921ca805c5ce9b94133ba8b2584e0818add60/TauCetiRoadmap/ReductiveGroupsPartII/README.md?plain=1#L7157-L7281
-L-homomorphisms — https://github.com/TauCetiProject/TauCeti/blob/20ae8a5501ee5723520886dcce0052971b6901a7/TauCeti/RepresentationTheory/Langlands/LHom/Basic.lean
-Admissibility — https://github.com/TauCetiProject/TauCeti/blob/20ae8a5501ee5723520886dcce0052971b6901a7/TauCeti/RepresentationTheory/Langlands/LHom/Admissible.lean
-Descent modulo inertia — https://github.com/TauCetiProject/TauCeti/blob/20ae8a5501ee5723520886dcce0052971b6901a7/TauCeti/RepresentationTheory/Langlands/LGroup/Unramified/Basic.lean
-Conjugacy classes — https://github.com/TauCetiProject/TauCeti/blob/20ae8a5501ee5723520886dcce0052971b6901a7/TauCeti/RepresentationTheory/Langlands/LHom/ConjClass.lean
-Weak lifts for GLₙ → GLₘ — https://github.com/TauCetiProject/TauCeti/blob/20ae8a5501ee5723520886dcce0052971b6901a7/TauCeti/RepresentationTheory/Langlands/LHom/WeakLift.lean
-global-langlands-frobenius-classes (open)
-ModularityAndLanglandsExtensions/README.md §5.2, restriction to a place. Show that an unramified admissible L-homomorphism, with inertia acting trivially on both dual groups, induces a well-defined map on semisimple dual-group conjugacy classes over arithmetic Frobenius, compatible with composition. Reuse LGroup.IsUnramifiedOn.descend and the existing LHom conjugacy-class results. Check for an existing composite result first. Do not rebuild Satake parameters.
-https://github.com/TauCetiProject/TauCeti/pulls?q=is%3Apr%20%22global-langlands-frobenius-classes%22%20in%3Abody
+L-homomorphisms — https://github.com/TauCetiProject/TauCeti/blob/13666476219fa64669236471f7eee9801bf018c9/TauCeti/RepresentationTheory/Langlands/LHom/Basic.lean
+Admissibility — https://github.com/TauCetiProject/TauCeti/blob/13666476219fa64669236471f7eee9801bf018c9/TauCeti/RepresentationTheory/Langlands/LHom/Admissible.lean
+Restriction to a place — https://github.com/TauCetiProject/TauCeti/blob/13666476219fa64669236471f7eee9801bf018c9/TauCeti/RepresentationTheory/Langlands/LHom/AtPlace.lean
+Weak transfer — https://github.com/TauCetiProject/TauCeti/blob/13666476219fa64669236471f7eee9801bf018c9/TauCeti/RepresentationTheory/Langlands/LHom/WeakTransfer/Basic.lean
+Weak lifts for GLₙ → GLₘ — https://github.com/TauCetiProject/TauCeti/blob/13666476219fa64669236471f7eee9801bf018c9/TauCeti/RepresentationTheory/Langlands/LHom/WeakLift/Basic.lean
+global-langlands-finite-galois-frobenius (open)
+ModularityAndLanglandsExtensions/README.md §5.2, Galois forms. Specialize LHom.map_mapConjClass_atPlace to a finite Galois extension L/F of number fields and a place v unramified in L. Show that the local class map for an inflated L-homomorphism agrees on the arithmetic Frobenius coset with the finite Galois class map. Use the actual restriction to Gal(L/F), account for the Frobenius element at a chosen prime above v, and reuse the unramified inertia results. Do not repeat the abstract descent lemmas.
+https://github.com/TauCetiProject/TauCeti/pulls?q=is%3Apr%20%22global-langlands-finite-galois-frobenius%22%20in%3Abody
 Inspect the current list before use. The following is a preview.
 tauceti work --github --no-forgejo --only roadmap --roadmap-targets langlands-targets.md --no-roadmap-targets-fallback --roadmap-only ModularityAndLanglandsExtensions --dry-run
 
 3. Reciprocity and functoriality · Function fields
 Define weak lifts and matching with ℓ-adic parameters over global function fields.
-The Weil group and its topology are on main. The roadmap also needs the local maps, automorphic representations and both matching relations.
+The local Weil maps, their continuity and the degree formula are on main. Work remains on the general automorphic representations, weak lifts and ℓ-adic matching.
 https://github.com/TauCetiProject/TauCetiRoadmap/blob/ade921ca805c5ce9b94133ba8b2584e0818add60/TauCetiRoadmap/LanglandsOverFunctionFields/README.md
 https://github.com/TauCetiProject/TauCetiRoadmap/pull/10455
 Local Weil maps §1.2 — https://github.com/TauCetiProject/TauCetiRoadmap/blob/ade921ca805c5ce9b94133ba8b2584e0818add60/TauCetiRoadmap/LanglandsOverFunctionFields/README.md?plain=1#L109-L146
 Weak lifts §3.3 — https://github.com/TauCetiProject/TauCetiRoadmap/blob/ade921ca805c5ce9b94133ba8b2584e0818add60/TauCetiRoadmap/LanglandsOverFunctionFields/README.md?plain=1#L646-L681
 Matching §4.4 — https://github.com/TauCetiProject/TauCetiRoadmap/blob/ade921ca805c5ce9b94133ba8b2584e0818add60/TauCetiRoadmap/LanglandsOverFunctionFields/README.md?plain=1#L898-L937
-Global Weil group — https://github.com/TauCetiProject/TauCeti/blob/20ae8a5501ee5723520886dcce0052971b6901a7/TauCeti/FieldTheory/WeilGroup/Basic.lean
-Weil topology — https://github.com/TauCetiProject/TauCeti/blob/20ae8a5501ee5723520886dcce0052971b6901a7/TauCeti/FieldTheory/WeilGroup/Topology.lean
-Local Weil group — https://github.com/TauCetiProject/TauCeti/blob/20ae8a5501ee5723520886dcce0052971b6901a7/TauCeti/NumberTheory/ClassFieldTheory/WeilGroup/Topology.lean
-Adeles — https://github.com/TauCetiProject/TauCeti/blob/20ae8a5501ee5723520886dcce0052971b6901a7/TauCeti/FieldTheory/FunctionField/Adele/Basic.lean
-global-langlands-local-weil (open)
-LanglandsOverFunctionFields/README.md §1.2, local Weil maps. For a chosen embedding of closures at a place v, restrict the map of absolute Galois groups to a continuous map from the local Weil group into the global Weil group of the function field. Prove the degree formula of §1.2, accounting for the local arithmetic sign. Use TauCeti.WeilGroup and TauCeti.ClassFieldTheory.WeilGroup. Do not redefine either group.
-https://github.com/TauCetiProject/TauCeti/pulls?q=is%3Apr%20%22global-langlands-local-weil%22%20in%3Abody
+Global Weil group — https://github.com/TauCetiProject/TauCeti/blob/13666476219fa64669236471f7eee9801bf018c9/TauCeti/FieldTheory/WeilGroup/Basic.lean
+Weil topology — https://github.com/TauCetiProject/TauCeti/blob/13666476219fa64669236471f7eee9801bf018c9/TauCeti/FieldTheory/WeilGroup/Topology.lean
+Local Weil group — https://github.com/TauCetiProject/TauCeti/blob/13666476219fa64669236471f7eee9801bf018c9/TauCeti/NumberTheory/ClassFieldTheory/WeilGroup/Topology.lean
+Local Weil maps — https://github.com/TauCetiProject/TauCeti/blob/13666476219fa64669236471f7eee9801bf018c9/TauCeti/NumberTheory/ClassFieldTheory/WeilGroup/LocalMap/Basic.lean
+Degree formula — https://github.com/TauCetiProject/TauCeti/blob/13666476219fa64669236471f7eee9801bf018c9/TauCeti/NumberTheory/ClassFieldTheory/WeilGroup/LocalMap/FunctionField.lean
+Adeles — https://github.com/TauCetiProject/TauCeti/blob/13666476219fa64669236471f7eee9801bf018c9/TauCeti/FieldTheory/FunctionField/Adele/Basic.lean
+global-langlands-inertia-fixed-field (open)
+LanglandsOverFunctionFields/README.md §1.2, inertia in finite extensions. For a finite Galois extension M/F of global function fields and a place v unramified in M, show that the image of local inertia under localWeilMap fixes M pointwise, so it lies in the subgroup for M. Use the existing map for the completion and the restriction to Gal(M/F). Treat one unramified place. Do not rebuild the Weil groups or the degree formula.
+https://github.com/TauCetiProject/TauCeti/pulls?q=is%3Apr%20%22global-langlands-inertia-fixed-field%22%20in%3Abody
 Inspect the current list before use. The following is a preview.
 tauceti work --github --no-forgejo --only roadmap --roadmap-targets langlands-targets.md --no-roadmap-targets-fallback --roadmap-only LanglandsOverFunctionFields --dry-run
 
