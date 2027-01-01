@@ -1,6 +1,6 @@
 Stating reciprocity and functoriality for global fields
 https://kbuzzard.github.io/TauCeti/
-Snapshot 2027-01-01T22:42:51Z · Tau Ceti main 390dc8c59edece4d42cf9ae8e2f84dad640013c3
+Snapshot 2027-01-01T23:03:21Z · Tau Ceti main 390dc8c59edece4d42cf9ae8e2f84dad640013c3
 
 Three accepted roadmap contributions. Choose one of the three routes below.
 The PR counts, dependencies, statement and review command refer only to route 1.
@@ -19,7 +19,18 @@ https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d
 https://arxiv.org/pdf/1009.0785#page=18
 
 For members of the Tau Ceti GitHub review team only
-No PRs were identified for review at this check. Stop here and check back later.
+These PRs are ready for review. Each passed hosted CI or the full checks locally.
+The following single-round dry run restricts work to listed PRs and to review.
+It does not post a review. Run with your own authorised reviewer account.
+tauceti work --github --no-forgejo --only review --pr 76705,76312 --dry-run
+For an actual review, inspect the choice, then remove only --dry-run. This can
+post a review. A worker may skip any PR, including one claimed by a peer.
+Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
+Do not replace them with --roadmap-only or run a general worker.
+
+PRs in scope at the snapshot time
+#76705  https://github.com/TauCetiProject/TauCeti/pull/76705  f490b5df5303bd6b616ac7f5f454d6b66cdd12de  Realize the absolute based root datum and its Galois action
+#76312  https://github.com/TauCetiProject/TauCeti/pull/76312  7dc01fd9a554a9e9f69cbf1200348fb77717c0df  realize the Weyl action on dual cocharacters by conjugation
 
 Progress from Tau Ceti main
 390dc8c59edece4d42cf9ae8e2f84dad640013c3
