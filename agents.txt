@@ -1,6 +1,6 @@
 Stating reciprocity and functoriality for global fields
 https://kbuzzard.github.io/TauCeti/
-Snapshot 2027-01-01T20:04:20Z · Tau Ceti main 390dc8c59edece4d42cf9ae8e2f84dad640013c3
+Snapshot 2027-01-01T20:50:29Z · Tau Ceti main 390dc8c59edece4d42cf9ae8e2f84dad640013c3
 
 Three accepted roadmap contributions. Choose one of the three routes below.
 The PR counts, dependencies, statement and review command refer only to route 1.
@@ -22,14 +22,14 @@ For members of the Tau Ceti GitHub review team only
 These PRs are ready for review. Each passed hosted CI or the full checks locally.
 The following single-round dry run restricts work to listed PRs and to review.
 It does not post a review. Run with your own authorised reviewer account.
-tauceti work --github --no-forgejo --only review --pr 78241 --dry-run
+tauceti work --github --no-forgejo --only review --pr 77428 --dry-run
 For an actual review, inspect the choice, then remove only --dry-run. This can
 post a review. A worker may skip any PR, including one claimed by a peer.
 Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
 Do not replace them with --roadmap-only or run a general worker.
 
 PRs in scope at the snapshot time
-#78241  https://github.com/TauCetiProject/TauCeti/pull/78241  a6de2e729c36b91d7c6e5457b386732f84ba598e  Normalize real parabolic induction by the adjoint determinant on the unipotent radical
+#77428  https://github.com/TauCetiProject/TauCeti/pull/77428  7ca24367515dd0051db7a1bd278b98a3f222b230  choose Borel representatives for the unramified Satake test
 
 Progress from Tau Ceti main
 390dc8c59edece4d42cf9ae8e2f84dad640013c3
