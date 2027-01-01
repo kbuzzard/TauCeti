@@ -3,7 +3,7 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2027-01-01T22:05:41Z",
+  "generatedAt": "2027-01-01T22:20:06Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -29,9 +29,15 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [],
-    "workerScope": [],
-    "dryRun": null,
+    "reviewCandidates": [
+      76312,
+      76331
+    ],
+    "workerScope": [
+      76312,
+      76331
+    ],
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 76312,76331 --dry-run",
     "scope": "reciprocity"
   },
   "counts": {
@@ -40,7 +46,7 @@
     "drafted": 30,
     "draftFiles": 38,
     "staging": 7,
-    "review": 0
+    "review": 2
   },
   "mostDependedOn": [
     {
@@ -61,6 +67,42 @@
     }
   ],
   "open": [
+    {
+      "number": 76312,
+      "title": "realize the Weyl action on dual cocharacters by conjugation",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76312",
+      "head": "820bbaa480e51f55259547a33a1186a35e02da7a",
+      "selfTested": {
+        "head": "820bbaa480e51f55259547a33a1186a35e02da7a",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76312#issuecomment-8231081273"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "820bbaa480e51f55259547a33a1186a35e02da7a"
+      },
+      "status": "review",
+      "dependentDrafts": 11,
+      "waitingFor": []
+    },
+    {
+      "number": 76331,
+      "title": "Lie models of the local group and its maximal compact subgroup at infinity",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76331",
+      "head": "9c91b55215f605674b3a7c894dfa9ced14759e01",
+      "selfTested": {
+        "head": "9c91b55215f605674b3a7c894dfa9ced14759e01",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76331#issuecomment-8234190706"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "9c91b55215f605674b3a7c894dfa9ced14759e01"
+      },
+      "status": "review",
+      "dependentDrafts": 9,
+      "waitingFor": []
+    },
     {
       "number": 67893,
       "title": "continuous sections of semidirect products up to conjugacy",
@@ -170,24 +212,6 @@
       "waitingFor": []
     },
     {
-      "number": 66963,
-      "title": "intertwiners and changes of reference for restricted tensor products",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/66963",
-      "head": "d3547e1ab2fed2a640bc5cb2094b0b96acf9e106",
-      "selfTested": {
-        "head": "d3547e1ab2fed2a640bc5cb2094b0b96acf9e106",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/66963#issuecomment-8238027129"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "d3547e1ab2fed2a640bc5cb2094b0b96acf9e106"
-      },
-      "status": "pending",
-      "dependentDrafts": 7,
-      "waitingFor": []
-    },
-    {
       "number": 73843,
       "title": "the valuation cocharacter of an unramified torus",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
@@ -254,42 +278,6 @@
       "waitingFor": []
     },
     {
-      "number": 76312,
-      "title": "realize the Weyl action on dual cocharacters by conjugation",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76312",
-      "head": "f772ad602eeaba58979bcf8ce329a7baff400aed",
-      "selfTested": {
-        "head": "f772ad602eeaba58979bcf8ce329a7baff400aed",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76312#issuecomment-8231081273"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "f772ad602eeaba58979bcf8ce329a7baff400aed"
-      },
-      "status": "revision",
-      "dependentDrafts": 11,
-      "waitingFor": []
-    },
-    {
-      "number": 76331,
-      "title": "Lie models of the local group and its maximal compact subgroup at infinity",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76331",
-      "head": "6688b828974a5d40949f44f989c68e56aae07973",
-      "selfTested": {
-        "head": "6688b828974a5d40949f44f989c68e56aae07973",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76331#issuecomment-8234190706"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "6688b828974a5d40949f44f989c68e56aae07973"
-      },
-      "status": "revision",
-      "dependentDrafts": 9,
-      "waitingFor": []
-    },
-    {
       "number": 76389,
       "title": "test semilinear identities on points of a split maximal torus",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76389",
@@ -320,6 +308,24 @@
       "localCI": {
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
         "head": "4149aec92c331f1543cb49eb218662329ec7bef3"
+      },
+      "status": "revision",
+      "dependentDrafts": 7,
+      "waitingFor": []
+    },
+    {
+      "number": 66963,
+      "title": "intertwiners and changes of reference for restricted tensor products",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/66963",
+      "head": "d3547e1ab2fed2a640bc5cb2094b0b96acf9e106",
+      "selfTested": {
+        "head": "d3547e1ab2fed2a640bc5cb2094b0b96acf9e106",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/66963#issuecomment-8238027129"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "d3547e1ab2fed2a640bc5cb2094b0b96acf9e106"
       },
       "status": "revision",
       "dependentDrafts": 7,
@@ -1837,7 +1843,10 @@
       "contribution": {
         "kind": "review",
         "policy": "All the code is written. We need reviewers of existing Tau Ceti PRs. Do not start new implementations.",
-        "workerScope": [],
+        "workerScope": [
+          76312,
+          76331
+        ],
         "guide": "https://kbuzzard.github.io/TauCeti/#worker"
       },
       "statement": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/LanglandsConjectures/LAlgebraicReciprocity.lean#L25-L30"
