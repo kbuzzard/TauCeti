@@ -3,7 +3,7 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2027-01-01T19:01:03Z",
+  "generatedAt": "2027-01-01T19:19:02Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -12,10 +12,10 @@
   "mainOnlyVerified": false,
   "review": {
     "branch": "bg321",
-    "commit": "b9d4a2ea92bc975721869b929f7926388a10bdd7",
-    "base": "5b28ce2a597986ba2964ae5659d68f0337669ba4",
-    "statement": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/LanglandsConjectures/LAlgebraicReciprocity.lean#L25-L29",
-    "guide": "https://github.com/kbuzzard/TauCeti/tree/b9d4a2ea92bc975721869b929f7926388a10bdd7/LanglandsConjectures",
+    "commit": "d4d6910f92a2dc11d538fb29153f672dd80020d0",
+    "base": "27ba1c4f01c2a84d4bc04dd21a7fd3d6e0176c4d",
+    "statement": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/LanglandsConjectures/LAlgebraicReciprocity.lean#L25-L30",
+    "guide": "https://github.com/kbuzzard/TauCeti/tree/d4d6910f92a2dc11d538fb29153f672dd80020d0/LanglandsConjectures",
     "toolchain": "4.38.0-rc2",
     "axioms": [
       "propext",
@@ -30,14 +30,12 @@
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
     "reviewCandidates": [
-      73180,
       77428
     ],
     "workerScope": [
-      73180,
       77428
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 73180,77428 --dry-run",
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 77428 --dry-run",
     "scope": "reciprocity"
   },
   "counts": {
@@ -46,7 +44,7 @@
     "drafted": 30,
     "draftFiles": 38,
     "staging": 5,
-    "review": 2
+    "review": 1
   },
   "mostDependedOn": [
     {
@@ -67,24 +65,6 @@
     }
   ],
   "open": [
-    {
-      "number": 73180,
-      "title": "transport maximal tori subject to a condition on points",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/73180",
-      "head": "fa2aa18282674787454ce58893a162718e5d6014",
-      "selfTested": {
-        "head": "fa2aa18282674787454ce58893a162718e5d6014",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/73180#issuecomment-8288461848"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "fa2aa18282674787454ce58893a162718e5d6014"
-      },
-      "status": "review",
-      "dependentDrafts": 4,
-      "waitingFor": []
-    },
     {
       "number": 77428,
       "title": "choose Borel representatives for the unramified Satake test",
@@ -140,24 +120,6 @@
       "waitingFor": []
     },
     {
-      "number": 76562,
-      "title": "identify the pair of a finite product of real Lie groups",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76562",
-      "head": "d07bdb2cb14001f9ca888cbef18cb1a52ce797cf",
-      "selfTested": {
-        "head": "d07bdb2cb14001f9ca888cbef18cb1a52ce797cf",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76562#issuecomment-8287349856"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "d07bdb2cb14001f9ca888cbef18cb1a52ce797cf"
-      },
-      "status": "staging",
-      "dependentDrafts": 6,
-      "waitingFor": []
-    },
-    {
       "number": 72250,
       "title": "Compare cyclotomic eigenspaces of the period action with Hodge–Tate vectors",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/72250",
@@ -176,6 +138,24 @@
       "waitingFor": []
     },
     {
+      "number": 76562,
+      "title": "identify the pair of a finite product of real Lie groups",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76562",
+      "head": "d07bdb2cb14001f9ca888cbef18cb1a52ce797cf",
+      "selfTested": {
+        "head": "d07bdb2cb14001f9ca888cbef18cb1a52ce797cf",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76562#issuecomment-8287349856"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "d07bdb2cb14001f9ca888cbef18cb1a52ce797cf"
+      },
+      "status": "staging",
+      "dependentDrafts": 6,
+      "waitingFor": []
+    },
+    {
       "number": 67937,
       "title": "differentiate the character lattice of a split torus",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/67937",
@@ -188,18 +168,6 @@
       "status": "conflict",
       "dependentDrafts": 9,
       "waitingFor": []
-    },
-    {
-      "number": 72155,
-      "title": "choose maximal tori at infinity and count both embedding labels",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/72155",
-      "head": "f8b373ee7ba2ef41230875f5f3b01bebe4f37a8e",
-      "status": "conflict",
-      "dependentDrafts": 9,
-      "waitingFor": [
-        72374,
-        67937
-      ]
     },
     {
       "number": 73843,
@@ -218,6 +186,18 @@
       "status": "conflict",
       "dependentDrafts": 3,
       "waitingFor": []
+    },
+    {
+      "number": 72155,
+      "title": "choose maximal tori at infinity and count both embedding labels",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/72155",
+      "head": "f8b373ee7ba2ef41230875f5f3b01bebe4f37a8e",
+      "status": "conflict",
+      "dependentDrafts": 9,
+      "waitingFor": [
+        72374,
+        67937
+      ]
     },
     {
       "number": 76705,
@@ -256,24 +236,6 @@
       "waitingFor": []
     },
     {
-      "number": 76312,
-      "title": "realize the Weyl action on dual cocharacters by conjugation",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76312",
-      "head": "9e16149f2d3ac5eb7e130863f3a4a6609789d892",
-      "selfTested": {
-        "head": "9e16149f2d3ac5eb7e130863f3a4a6609789d892",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76312#issuecomment-8231081273"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "9e16149f2d3ac5eb7e130863f3a4a6609789d892"
-      },
-      "status": "revision",
-      "dependentDrafts": 11,
-      "waitingFor": []
-    },
-    {
       "number": 72374,
       "title": "evaluate sums and products over the embeddings at an infinite place",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/72374",
@@ -289,6 +251,24 @@
       },
       "status": "revision",
       "dependentDrafts": 9,
+      "waitingFor": []
+    },
+    {
+      "number": 76312,
+      "title": "realize the Weyl action on dual cocharacters by conjugation",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76312",
+      "head": "9e16149f2d3ac5eb7e130863f3a4a6609789d892",
+      "selfTested": {
+        "head": "9e16149f2d3ac5eb7e130863f3a4a6609789d892",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76312#issuecomment-8231081273"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "9e16149f2d3ac5eb7e130863f3a4a6609789d892"
+      },
+      "status": "revision",
+      "dependentDrafts": 11,
       "waitingFor": []
     },
     {
@@ -328,6 +308,24 @@
       "waitingFor": []
     },
     {
+      "number": 76451,
+      "title": "evaluate regular functions on differentiable families at an infinite place",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76451",
+      "head": "a7e31c756f1b18439f512f20d547b9f44dda4ec1",
+      "selfTested": {
+        "head": "a7e31c756f1b18439f512f20d547b9f44dda4ec1",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76451#issuecomment-8287489278"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "a7e31c756f1b18439f512f20d547b9f44dda4ec1"
+      },
+      "status": "revision",
+      "dependentDrafts": 7,
+      "waitingFor": []
+    },
+    {
       "number": 66963,
       "title": "intertwiners and changes of reference for restricted tensor products",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/66963",
@@ -358,24 +356,6 @@
       "localCI": {
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
         "head": "02a05821ca708b140b496ca5eb4defbfc6060f8a"
-      },
-      "status": "revision",
-      "dependentDrafts": 7,
-      "waitingFor": []
-    },
-    {
-      "number": 76451,
-      "title": "evaluate regular functions on differentiable families at an infinite place",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76451",
-      "head": "a7e31c756f1b18439f512f20d547b9f44dda4ec1",
-      "selfTested": {
-        "head": "a7e31c756f1b18439f512f20d547b9f44dda4ec1",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76451#issuecomment-8287489278"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "a7e31c756f1b18439f512f20d547b9f44dda4ec1"
       },
       "status": "revision",
       "dependentDrafts": 7,
@@ -424,6 +404,24 @@
       "head": "62fcb211c626adee9020da9453e7de286fccad4b",
       "status": "revision",
       "dependentDrafts": 5,
+      "waitingFor": []
+    },
+    {
+      "number": 73180,
+      "title": "transport maximal tori subject to a condition on points",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/73180",
+      "head": "fa2aa18282674787454ce58893a162718e5d6014",
+      "selfTested": {
+        "head": "fa2aa18282674787454ce58893a162718e5d6014",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/73180#issuecomment-8288461848"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "fa2aa18282674787454ce58893a162718e5d6014"
+      },
+      "status": "revision",
+      "dependentDrafts": 4,
       "waitingFor": []
     },
     {
@@ -508,7 +506,7 @@
           "name": "LinearLift",
           "section": "5.1",
           "description": "Detect lifts and their conjugacy classes by a faithful matrix representation",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/ConstantGroup/SemidirectProduct/Lift.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/Algebra/AlgebraicGroup/ConstantGroup/SemidirectProduct/Lift.lean"
         }
       ],
       "waitingFor": [
@@ -524,13 +522,13 @@
           "name": "RealRestrictionConjugation",
           "section": "4.2",
           "description": "Conjugation on the two algebraic exponents of a real parameter",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/RealRestrictionConjugation.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/RealRestrictionConjugation.lean"
         },
         {
           "name": "AlgebraicRealParameter",
           "section": "4.2",
           "description": "Algebraic real Weil parameters and the involution attached to j",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/AlgebraicRealParameter.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/AlgebraicRealParameter.lean"
         }
       ],
       "waitingFor": [
@@ -546,7 +544,7 @@
           "name": "UnramifiedAtPoint",
           "section": "3.2",
           "description": "Match a Galois cocycle with a dual point on the whole Weil group",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/UnramifiedAtPoint.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/UnramifiedAtPoint.lean"
         }
       ],
       "waitingFor": [
@@ -562,7 +560,7 @@
           "name": "GeometricBorel",
           "section": "3.2",
           "description": "Transport the Borel subgroup with the torus under a change of embedding",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/LanglandsDual/AbsoluteRootData/Borel.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/Algebra/AlgebraicGroup/LanglandsDual/AbsoluteRootData/Borel.lean"
         }
       ],
       "waitingFor": [
@@ -578,7 +576,7 @@
           "name": "RestrictedIrreducible",
           "section": "2.1",
           "description": "Irreducibility at every place",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Tensor/Restricted/IrreducibleFactors.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Tensor/Restricted/IrreducibleFactors.lean"
         }
       ],
       "waitingFor": [
@@ -594,7 +592,7 @@
           "name": "FramedLabelledWeight",
           "section": "5.2",
           "description": "Define labelled Hodge–Tate spaces and transport them in matrix coordinates",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/NumberTheory/GaloisRepresentation/LabelledHodgeTate.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/NumberTheory/GaloisRepresentation/LabelledHodgeTate.lean"
         }
       ],
       "waitingFor": [
@@ -611,7 +609,7 @@
           "name": "ComplexTangent",
           "section": "2.2",
           "description": "Compare tangent vectors in each embedding at infinity",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Automorphic/ComplexTangent.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Automorphic/ComplexTangent.lean"
         }
       ],
       "waitingFor": [
@@ -628,19 +626,19 @@
           "name": "DualGroup",
           "section": "1.1",
           "description": "Realize a pinned integral dual with its Galois action",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/LanglandsDual/DualGroup.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/Algebra/AlgebraicGroup/LanglandsDual/DualGroup.lean"
         },
         {
           "name": "LGroup",
           "section": "1.1",
           "description": "The Galois and Weil forms of an L-group on points",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/LanglandsDual/LGroup.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/Algebra/AlgebraicGroup/LanglandsDual/LGroup.lean"
         },
         {
           "name": "Parameter",
           "section": "1.1",
           "description": "Continuous Galois and Weil parameters",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/Parameter.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/Parameter.lean"
         }
       ],
       "waitingFor": [
@@ -658,7 +656,7 @@
           "name": "SatakeParameter",
           "section": "3.1",
           "description": "Normalized Satake parameters of a local representation",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Satake/Parameter.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Satake/Parameter.lean"
         }
       ],
       "waitingFor": [
@@ -676,7 +674,7 @@
           "name": "TorusCoordinates",
           "section": "2.2",
           "description": "Transport labelled characters and their differentials between coordinates",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/NumberTheory/NumberField/InfinitePlace/MaximalTorus/Transport.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/NumberTheory/NumberField/InfinitePlace/MaximalTorus/Transport.lean"
         }
       ],
       "waitingFor": [
@@ -692,7 +690,7 @@
           "name": "BasedLevi",
           "section": "4.2",
           "description": "Identify based Levis and project inducing exponents to the split centre",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/LanglandsDual/BasedLevi.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/Algebra/AlgebraicGroup/LanglandsDual/BasedLevi.lean"
         }
       ],
       "waitingFor": [
@@ -708,7 +706,7 @@
           "name": "GeometricTorus",
           "section": "4.2",
           "description": "Conjugate the geometric Borel and torus by one element",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/LanglandsDual/AbsoluteRootData/Torus.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/Algebra/AlgebraicGroup/LanglandsDual/AbsoluteRootData/Torus.lean"
         }
       ],
       "waitingFor": [
@@ -726,7 +724,7 @@
           "name": "ParameterTest",
           "section": "5.1",
           "description": "Faithful linear tests and finite models for a Galois section",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/LinearTest.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/LinearTest.lean"
         }
       ],
       "waitingFor": [
@@ -743,7 +741,7 @@
           "name": "RealParameter",
           "section": "4.2",
           "description": "Real Weil parameters with prescribed Galois projection",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/RealParameter.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/RealParameter.lean"
         }
       ],
       "waitingFor": [
@@ -760,7 +758,7 @@
           "name": "DualCocharacter",
           "section": "5.2",
           "description": "Dual cocharacters and their conjugacy classes",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/Algebra/AlgebraicGroup/LanglandsDual/Cocharacter.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/Algebra/AlgebraicGroup/LanglandsDual/Cocharacter.lean"
         }
       ],
       "waitingFor": [
@@ -778,19 +776,19 @@
           "name": "Factors",
           "section": "2.1",
           "description": "Occurrence of a restricted tensor with specified local factors",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Automorphic/Factors.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Automorphic/Factors.lean"
         },
         {
           "name": "Factored",
           "section": "2.1",
           "description": "Automorphic representations with one factor at each place",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Automorphic/Factored.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Automorphic/Factored.lean"
         },
         {
           "name": "AdelicPoints",
           "section": "2.1",
           "description": "Automorphic representations of the adelic points over a number field",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Automorphic/AdelicPoints.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Automorphic/AdelicPoints.lean"
         }
       ],
       "waitingFor": [
@@ -811,7 +809,7 @@
           "name": "InfinitesimalWeight",
           "section": "2.2",
           "description": "Infinitesimal characters and L-algebraicity for a local module",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Automorphic/InfinitesimalWeight.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Automorphic/InfinitesimalWeight.lean"
         }
       ],
       "waitingFor": [
@@ -828,7 +826,7 @@
           "name": "RealComparison",
           "section": "4.2",
           "description": "Compare real Weil involutions with Galois sections",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/RealComparison.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/RealComparison.lean"
         }
       ],
       "waitingFor": [
@@ -844,7 +842,7 @@
           "name": "RealLevi",
           "section": "4.2",
           "description": "Factor real Weil homomorphisms and their involutions through a local Levi",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/RealLevi.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/RealLevi.lean"
         }
       ],
       "waitingFor": [
@@ -861,7 +859,7 @@
           "name": "CartanTorus",
           "section": "2.2",
           "description": "Compare weight classes and the integrality test for a fixed Cartan",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Automorphic/CartanTorus.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Automorphic/CartanTorus.lean"
         }
       ],
       "waitingFor": [
@@ -878,7 +876,7 @@
           "name": "AbsoluteSatake",
           "section": "3.2",
           "description": "Identify the local Borel pair and transport the Satake point",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Satake/Absolute.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Satake/Absolute.lean"
         }
       ],
       "waitingFor": [
@@ -895,13 +893,13 @@
           "name": "InfinitesimalTransport",
           "section": "1.3",
           "description": "Transport integral weights to the absolute character lattice by conjugating the tori",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/InfinitesimalWeight.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/InfinitesimalWeight.lean"
         },
         {
           "name": "TorusIdentification",
           "section": "1.3",
           "description": "Prove that every archimedean torus admits an identification with the absolute torus",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/Identification.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/Identification.lean"
         }
       ],
       "waitingFor": [
@@ -919,13 +917,13 @@
           "name": "ParameterComparison",
           "section": "5.2",
           "description": "Compare the Hodge–Tate and infinitesimal cocharacters",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/HodgeTate.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/HodgeTate.lean"
         },
         {
           "name": "ParameterConjugacy",
           "section": "5.2",
           "description": "Compare labelled classes independently of the finite model and conjugate section",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/HodgeTate/Conjugacy.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/HodgeTate/Conjugacy.lean"
         }
       ],
       "waitingFor": [
@@ -943,13 +941,13 @@
           "name": "LocalAtPrime",
           "section": "5.2",
           "description": "Use the same prolongation for the Galois action and the labelled weight",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/AtPrime.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/AtPrime.lean"
         },
         {
           "name": "Prolongation",
           "section": "5.2",
           "description": "Change the localization and the predicted weight together",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/AbovePrime/Prolongation.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/AbovePrime/Prolongation.lean"
         }
       ],
       "waitingFor": [
@@ -965,7 +963,7 @@
           "name": "LAlgebraic",
           "section": "2.2",
           "description": "L-algebraicity and labelled integral weights of an automorphic representation",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Automorphic/LAlgebraic.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Automorphic/LAlgebraic.lean"
         }
       ],
       "waitingFor": [
@@ -982,7 +980,7 @@
           "name": "UnramifiedComparison",
           "section": "3.2",
           "description": "Match one Satake point with the full Weil group outside a finite set",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/UnramifiedComparison.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/UnramifiedComparison.lean"
         }
       ],
       "waitingFor": [
@@ -1001,7 +999,7 @@
           "name": "RelativeDiscreteSeries",
           "section": "4.1",
           "description": "Test real relative discrete series against a Weil parameter",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/RelativeDiscreteSeries.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/RelativeDiscreteSeries.lean"
         }
       ],
       "waitingFor": [
@@ -1023,7 +1021,7 @@
           "name": "AbovePrime",
           "section": "5.2",
           "description": "Compare one family of labelled infinitesimal weights at every place above p",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/AbovePrime.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/AbovePrime.lean"
         }
       ],
       "waitingFor": [
@@ -1042,7 +1040,7 @@
           "name": "RealPacket",
           "section": "4.2",
           "description": "Define a real packet by the quotient of normalized induction",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/RealPacket.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/RealPacket.lean"
         }
       ],
       "waitingFor": [
@@ -1062,7 +1060,7 @@
           "name": "Association",
           "section": "6.1",
           "description": "Define when a Galois section is associated to an automorphic representation",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/TauCeti/RepresentationTheory/Langlands/Association.lean"
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/Association.lean"
         }
       ],
       "waitingFor": [
@@ -1841,12 +1839,11 @@
         "kind": "review",
         "policy": "All the code is written. We need reviewers of existing Tau Ceti PRs. Do not start new implementations.",
         "workerScope": [
-          73180,
           77428
         ],
         "guide": "https://kbuzzard.github.io/TauCeti/#worker"
       },
-      "statement": "https://github.com/kbuzzard/TauCeti/blob/b9d4a2ea92bc975721869b929f7926388a10bdd7/LanglandsConjectures/LAlgebraicReciprocity.lean#L25-L29"
+      "statement": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/LanglandsConjectures/LAlgebraicReciprocity.lean#L25-L30"
     },
     {
       "title": "Weak Langlands functoriality over a number field, in the Weil and Galois forms",
