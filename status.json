@@ -3,7 +3,7 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2027-01-02T04:45:53Z",
+  "generatedAt": "2027-01-02T05:26:03Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -56,7 +56,7 @@
       "dependentDrafts": 11
     },
     {
-      "number": 67937,
+      "number": 72155,
       "dependentDrafts": 9
     }
   ],
@@ -260,6 +260,24 @@
       "waitingFor": []
     },
     {
+      "number": 76436,
+      "title": "characterize occurrence and compatibility of automorphic representations",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76436",
+      "head": "0398b5dd1f2cc4cdda767a3e7080575d72262436",
+      "selfTested": {
+        "head": "0398b5dd1f2cc4cdda767a3e7080575d72262436",
+        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76436#issuecomment-8243369403"
+      },
+      "localCI": {
+        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
+        "head": "0398b5dd1f2cc4cdda767a3e7080575d72262436"
+      },
+      "status": "pending",
+      "dependentDrafts": 6,
+      "waitingFor": []
+    },
+    {
       "number": 72155,
       "title": "choose maximal tori at infinity and count both embedding labels",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/72155",
@@ -267,8 +285,7 @@
       "status": "conflict",
       "dependentDrafts": 9,
       "waitingFor": [
-        72374,
-        67937
+        72374
       ]
     },
     {
@@ -290,24 +307,6 @@
       "waitingFor": []
     },
     {
-      "number": 67937,
-      "title": "differentiate the character lattice of a split torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/67937",
-      "head": "a2347a6522e0f3c976072f96c65d75bd9b2cfb47",
-      "selfTested": {
-        "head": "a2347a6522e0f3c976072f96c65d75bd9b2cfb47",
-        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/67937#issuecomment-8238014695"
-      },
-      "localCI": {
-        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
-        "head": "a2347a6522e0f3c976072f96c65d75bd9b2cfb47"
-      },
-      "status": "revision",
-      "dependentDrafts": 9,
-      "waitingFor": []
-    },
-    {
       "number": 76389,
       "title": "test semilinear identities on points of a split maximal torus",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76389",
@@ -323,24 +322,6 @@
       },
       "status": "revision",
       "dependentDrafts": 8,
-      "waitingFor": []
-    },
-    {
-      "number": 76436,
-      "title": "characterize occurrence and compatibility of automorphic representations",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76436",
-      "head": "b6dc3bf4bfbb9f9ff10997feae35344e58664239",
-      "selfTested": {
-        "head": "b6dc3bf4bfbb9f9ff10997feae35344e58664239",
-        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76436#issuecomment-8243369403"
-      },
-      "localCI": {
-        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
-        "head": "b6dc3bf4bfbb9f9ff10997feae35344e58664239"
-      },
-      "status": "revision",
-      "dependentDrafts": 6,
       "waitingFor": []
     },
     {
@@ -503,6 +484,24 @@
       },
       "status": "revision",
       "dependentDrafts": 2,
+      "waitingFor": []
+    },
+    {
+      "number": 67937,
+      "title": "differentiate the character lattice of a split torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/67937",
+      "head": "56c0268a871d4fa4e520d68b7f0967b1fbe44e1b",
+      "selfTested": {
+        "head": "56c0268a871d4fa4e520d68b7f0967b1fbe44e1b",
+        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/67937#issuecomment-8238014695"
+      },
+      "localCI": {
+        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
+        "head": "56c0268a871d4fa4e520d68b7f0967b1fbe44e1b"
+      },
+      "status": "revision",
+      "dependentDrafts": 0,
       "waitingFor": []
     },
     {
@@ -676,22 +675,6 @@
       "outstandingDependencies": 2
     },
     {
-      "name": "BasedLevi",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "BasedLevi",
-          "section": "4.2",
-          "description": "Identify based Levis and project inducing exponents to the split centre",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/Algebra/AlgebraicGroup/LanglandsDual/BasedLevi.lean"
-        }
-      ],
-      "waitingFor": [
-        "DualGroup"
-      ],
-      "outstandingDependencies": 3
-    },
-    {
       "name": "TorusCoordinates",
       "status": "draft",
       "modules": [
@@ -704,6 +687,22 @@
       ],
       "waitingFor": [
         72155
+      ],
+      "outstandingDependencies": 2
+    },
+    {
+      "name": "BasedLevi",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "BasedLevi",
+          "section": "4.2",
+          "description": "Identify based Levis and project inducing exponents to the split centre",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/Algebra/AlgebraicGroup/LanglandsDual/BasedLevi.lean"
+        }
+      ],
+      "waitingFor": [
+        "DualGroup"
       ],
       "outstandingDependencies": 3
     },
@@ -779,6 +778,23 @@
       "outstandingDependencies": 5
     },
     {
+      "name": "InfinitesimalWeight",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "InfinitesimalWeight",
+          "section": "2.2",
+          "description": "Infinitesimal characters and L-algebraicity for a local module",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Automorphic/InfinitesimalWeight.lean"
+        }
+      ],
+      "waitingFor": [
+        72155,
+        "ComplexTangent"
+      ],
+      "outstandingDependencies": 5
+    },
+    {
       "name": "RealParameter",
       "status": "draft",
       "modules": [
@@ -829,23 +845,6 @@
       "outstandingDependencies": 6
     },
     {
-      "name": "InfinitesimalWeight",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "InfinitesimalWeight",
-          "section": "2.2",
-          "description": "Infinitesimal characters and L-algebraicity for a local module",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Automorphic/InfinitesimalWeight.lean"
-        }
-      ],
-      "waitingFor": [
-        72155,
-        "ComplexTangent"
-      ],
-      "outstandingDependencies": 6
-    },
-    {
       "name": "RealComparison",
       "status": "draft",
       "modules": [
@@ -860,6 +859,23 @@
         "RealParameter"
       ],
       "outstandingDependencies": 6
+    },
+    {
+      "name": "CartanTorus",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "CartanTorus",
+          "section": "2.2",
+          "description": "Compare weight classes and the integrality test for a fixed Cartan",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Automorphic/CartanTorus.lean"
+        }
+      ],
+      "waitingFor": [
+        "TorusCoordinates",
+        "InfinitesimalWeight"
+      ],
+      "outstandingDependencies": 7
     },
     {
       "name": "RealLevi",
@@ -879,21 +895,28 @@
       "outstandingDependencies": 7
     },
     {
-      "name": "CartanTorus",
+      "name": "InfinitesimalTransport",
       "status": "draft",
       "modules": [
         {
-          "name": "CartanTorus",
-          "section": "2.2",
-          "description": "Compare weight classes and the integrality test for a fixed Cartan",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Automorphic/CartanTorus.lean"
+          "name": "InfinitesimalTransport",
+          "section": "1.3",
+          "description": "Transport integral weights to the absolute character lattice by conjugating the tori",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/InfinitesimalWeight.lean"
+        },
+        {
+          "name": "TorusIdentification",
+          "section": "1.3",
+          "description": "Prove that every archimedean torus admits an identification with the absolute torus",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/Identification.lean"
         }
       ],
       "waitingFor": [
+        "GeometricTorus",
         "TorusCoordinates",
-        "InfinitesimalWeight"
+        70280
       ],
-      "outstandingDependencies": 8
+      "outstandingDependencies": 9
     },
     {
       "name": "ParameterComparison",
@@ -937,30 +960,6 @@
       "outstandingDependencies": 9
     },
     {
-      "name": "InfinitesimalTransport",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "InfinitesimalTransport",
-          "section": "1.3",
-          "description": "Transport integral weights to the absolute character lattice by conjugating the tori",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/InfinitesimalWeight.lean"
-        },
-        {
-          "name": "TorusIdentification",
-          "section": "1.3",
-          "description": "Prove that every archimedean torus admits an identification with the absolute torus",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/Identification.lean"
-        }
-      ],
-      "waitingFor": [
-        "GeometricTorus",
-        "TorusCoordinates",
-        70280
-      ],
-      "outstandingDependencies": 10
-    },
-    {
       "name": "LocalAtPrime",
       "status": "draft",
       "modules": [
@@ -997,7 +996,7 @@
         "InfinitesimalWeight",
         "Factors"
       ],
-      "outstandingDependencies": 13
+      "outstandingDependencies": 12
     },
     {
       "name": "UnramifiedComparison",
@@ -1035,10 +1034,9 @@
         69016,
         68195,
         "RealLevi",
-        74331,
-        67937
+        74331
       ],
-      "outstandingDependencies": 23
+      "outstandingDependencies": 22
     },
     {
       "name": "AbovePrime",
@@ -1057,7 +1055,7 @@
         "LocalAtPrime",
         "InfinitesimalTransport"
       ],
-      "outstandingDependencies": 32
+      "outstandingDependencies": 31
     },
     {
       "name": "RealPacket",
@@ -1077,7 +1075,7 @@
         78241,
         "RelativeDiscreteSeries"
       ],
-      "outstandingDependencies": 38
+      "outstandingDependencies": 37
     },
     {
       "name": "Association",
@@ -1096,7 +1094,7 @@
         "UnramifiedComparison",
         "LocalAtPrime"
       ],
-      "outstandingDependencies": 53
+      "outstandingDependencies": 52
     }
   ],
   "merged": [
