@@ -3,7 +3,7 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2027-01-02T08:25:28Z",
+  "generatedAt": "2027-01-02T08:50:46Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -43,7 +43,7 @@
     "open": 28,
     "drafted": 27,
     "draftFiles": 35,
-    "staging": 12,
+    "staging": 13,
     "review": 1
   },
   "mostDependedOn": [
@@ -282,6 +282,24 @@
       "waitingFor": []
     },
     {
+      "number": 77428,
+      "title": "choose Borel representatives for the unramified Satake test",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/77428",
+      "head": "871ae1030cfc951b574b2bc15ce50252e69478b9",
+      "selfTested": {
+        "head": "871ae1030cfc951b574b2bc15ce50252e69478b9",
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/77428#issuecomment-8287787278"
+      },
+      "localCI": {
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "head": "871ae1030cfc951b574b2bc15ce50252e69478b9"
+      },
+      "status": "staging",
+      "dependentDrafts": 4,
+      "waitingFor": []
+    },
+    {
       "number": 68195,
       "title": "real radical characters and the action of central signs",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/68195",
@@ -297,24 +315,6 @@
       },
       "status": "staging",
       "dependentDrafts": 3,
-      "waitingFor": []
-    },
-    {
-      "number": 73843,
-      "title": "the valuation cocharacter of an unramified torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
-      "head": "a938cf900c598e6ac4facd888da9569845c8a038",
-      "selfTested": {
-        "head": "a938cf900c598e6ac4facd888da9569845c8a038",
-        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/73843#issuecomment-8294870366"
-      },
-      "localCI": {
-        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "head": "a938cf900c598e6ac4facd888da9569845c8a038"
-      },
-      "status": "pending",
-      "dependentDrafts": 4,
       "waitingFor": []
     },
     {
@@ -397,6 +397,24 @@
       "waitingFor": []
     },
     {
+      "number": 73843,
+      "title": "the valuation cocharacter of an unramified torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
+      "head": "a938cf900c598e6ac4facd888da9569845c8a038",
+      "selfTested": {
+        "head": "a938cf900c598e6ac4facd888da9569845c8a038",
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/73843#issuecomment-8294870366"
+      },
+      "localCI": {
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "head": "a938cf900c598e6ac4facd888da9569845c8a038"
+      },
+      "status": "revision",
+      "dependentDrafts": 4,
+      "waitingFor": []
+    },
+    {
       "number": 76900,
       "title": "the positive square root of the absolute adjoint determinant",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76900",
@@ -409,24 +427,6 @@
       "localCI": {
         "base": "16d634309de641b138e0d1edf56c20e1435d608a",
         "head": "6b7d1f61b2be52d4cc9a0f1004fe4e3e7153c8a6"
-      },
-      "status": "revision",
-      "dependentDrafts": 4,
-      "waitingFor": []
-    },
-    {
-      "number": 77428,
-      "title": "choose Borel representatives for the unramified Satake test",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/77428",
-      "head": "44df4332e7cc96416b73f4f7d9f662e65edefedb",
-      "selfTested": {
-        "head": "44df4332e7cc96416b73f4f7d9f662e65edefedb",
-        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/77428#issuecomment-8287787278"
-      },
-      "localCI": {
-        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
-        "head": "44df4332e7cc96416b73f4f7d9f662e65edefedb"
       },
       "status": "revision",
       "dependentDrafts": 4,
@@ -692,23 +692,6 @@
       "outstandingDependencies": 2
     },
     {
-      "name": "ParameterTest",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "ParameterTest",
-          "section": "5.1",
-          "description": "Faithful linear tests and finite models for a Galois section",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/LinearTest.lean"
-        }
-      ],
-      "waitingFor": [
-        78703,
-        "DualGroup"
-      ],
-      "outstandingDependencies": 3
-    },
-    {
       "name": "SatakeParameter",
       "status": "draft",
       "modules": [
@@ -723,6 +706,23 @@
         77428,
         73843,
         76900
+      ],
+      "outstandingDependencies": 3
+    },
+    {
+      "name": "ParameterTest",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "ParameterTest",
+          "section": "5.1",
+          "description": "Faithful linear tests and finite models for a Galois section",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/LinearTest.lean"
+        }
+      ],
+      "waitingFor": [
+        78703,
+        "DualGroup"
       ],
       "outstandingDependencies": 3
     },
@@ -928,6 +928,23 @@
       "outstandingDependencies": 9
     },
     {
+      "name": "AbsoluteSatake",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "AbsoluteSatake",
+          "section": "3.2",
+          "description": "Identify the local Borel pair and transport the Satake point",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Satake/Absolute.lean"
+        }
+      ],
+      "waitingFor": [
+        "GeometricTorus",
+        "SatakeParameter"
+      ],
+      "outstandingDependencies": 9
+    },
+    {
       "name": "LocalAtPrime",
       "status": "draft",
       "modules": [
@@ -946,23 +963,6 @@
       ],
       "waitingFor": [
         "ParameterComparison"
-      ],
-      "outstandingDependencies": 9
-    },
-    {
-      "name": "AbsoluteSatake",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "AbsoluteSatake",
-          "section": "3.2",
-          "description": "Identify the local Borel pair and transport the Satake point",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Satake/Absolute.lean"
-        }
-      ],
-      "waitingFor": [
-        "GeometricTorus",
-        "SatakeParameter"
       ],
       "outstandingDependencies": 9
     },
@@ -1792,7 +1792,7 @@
     "total": 27,
     "merged": 0,
     "open": 27,
-    "staging": 12
+    "staging": 13
   },
   "trackerScope": "reciprocity",
   "roadmaps": [
