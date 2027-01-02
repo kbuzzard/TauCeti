@@ -3,7 +3,7 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2027-01-02T02:54:02Z",
+  "generatedAt": "2027-01-02T03:10:58Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -31,15 +31,13 @@
     "workerForReviewTeamOnly": true,
     "reviewCandidates": [
       77428,
-      78590,
       78241
     ],
     "workerScope": [
       77428,
-      78590,
       78241
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 77428,78590,78241 --dry-run",
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 77428,78241 --dry-run",
     "scope": "reciprocity"
   },
   "counts": {
@@ -48,7 +46,7 @@
     "drafted": 29,
     "draftFiles": 37,
     "staging": 10,
-    "review": 3
+    "review": 2
   },
   "mostDependedOn": [
     {
@@ -82,24 +80,6 @@
       "localCI": {
         "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
         "head": "44df4332e7cc96416b73f4f7d9f662e65edefedb"
-      },
-      "status": "review",
-      "dependentDrafts": 4,
-      "waitingFor": []
-    },
-    {
-      "number": 78590,
-      "title": "Define labelled Hodge–Tate spaces and transport them in matrix coordinates",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/78590",
-      "head": "d45082f9cbc7a67646f3877fa05f756ad6a30f2a",
-      "selfTested": {
-        "head": "d45082f9cbc7a67646f3877fa05f756ad6a30f2a",
-        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/78590#issuecomment-8297207739"
-      },
-      "localCI": {
-        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
-        "head": "d45082f9cbc7a67646f3877fa05f756ad6a30f2a"
       },
       "status": "review",
       "dependentDrafts": 4,
@@ -342,15 +322,15 @@
       "number": 76705,
       "title": "Realize the absolute based root datum and its Galois action",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76705",
-      "head": "d3e203179090ad253060ff8446fa0132bd10ae82",
+      "head": "d36ff750e77e9801815ec39837bde1ce13c8e8ab",
       "selfTested": {
-        "head": "d3e203179090ad253060ff8446fa0132bd10ae82",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "d36ff750e77e9801815ec39837bde1ce13c8e8ab",
+        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76705#issuecomment-8247329230"
       },
       "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "d3e203179090ad253060ff8446fa0132bd10ae82"
+        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
+        "head": "d36ff750e77e9801815ec39837bde1ce13c8e8ab"
       },
       "status": "revision",
       "dependentDrafts": 18,
@@ -459,6 +439,24 @@
       "localCI": {
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
         "head": "8d7476b39ec5822473b668b2af3c82095e3c7e39"
+      },
+      "status": "revision",
+      "dependentDrafts": 4,
+      "waitingFor": []
+    },
+    {
+      "number": 78590,
+      "title": "Define labelled Hodge–Tate spaces and transport them in matrix coordinates",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/78590",
+      "head": "d45082f9cbc7a67646f3877fa05f756ad6a30f2a",
+      "selfTested": {
+        "head": "d45082f9cbc7a67646f3877fa05f756ad6a30f2a",
+        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/78590#issuecomment-8297207739"
+      },
+      "localCI": {
+        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
+        "head": "d45082f9cbc7a67646f3877fa05f756ad6a30f2a"
       },
       "status": "revision",
       "dependentDrafts": 4,
@@ -1878,7 +1876,6 @@
         "policy": "All the code is written. We need reviewers of existing Tau Ceti PRs. Do not start new implementations.",
         "workerScope": [
           77428,
-          78590,
           78241
         ],
         "guide": "https://kbuzzard.github.io/TauCeti/#worker"

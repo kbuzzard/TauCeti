@@ -1,6 +1,6 @@
 Stating reciprocity and functoriality for global fields
 https://kbuzzard.github.io/TauCeti/
-Snapshot 2027-01-02T02:54:02Z · Tau Ceti main a58a4a259a197ec4a0170aa264c9189aa292ad9c
+Snapshot 2027-01-02T03:10:58Z · Tau Ceti main a58a4a259a197ec4a0170aa264c9189aa292ad9c
 
 Three accepted roadmap contributions. Choose one of the three routes below.
 The PR counts, dependencies, statement and review command refer only to route 1.
@@ -22,7 +22,7 @@ For members of the Tau Ceti GitHub review team only
 These PRs are ready for review. Each passed hosted CI or the full checks locally.
 The following single-round dry run restricts work to listed PRs and to review.
 It does not post a review. Run with your own authorised reviewer account.
-tauceti work --github --no-forgejo --only review --pr 77428,78590,78241 --dry-run
+tauceti work --github --no-forgejo --only review --pr 77428,78241 --dry-run
 For an actual review, inspect the choice, then remove only --dry-run. This can
 post a review. A worker may skip any PR, including one claimed by a peer.
 Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
@@ -30,7 +30,6 @@ Do not replace them with --roadmap-only or run a general worker.
 
 PRs in scope at the snapshot time
 #77428  https://github.com/TauCetiProject/TauCeti/pull/77428  44df4332e7cc96416b73f4f7d9f662e65edefedb  choose Borel representatives for the unramified Satake test
-#78590  https://github.com/TauCetiProject/TauCeti/pull/78590  d45082f9cbc7a67646f3877fa05f756ad6a30f2a  Define labelled Hodge–Tate spaces and transport them in matrix coordinates
 #78241  https://github.com/TauCetiProject/TauCeti/pull/78241  e6e5ae37c7784a0575715f76ea52c2ef2b8c8f10  Normalize real parabolic induction by the adjoint determinant on the unipotent radical
 
 Progress from Tau Ceti main
