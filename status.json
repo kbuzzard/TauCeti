@@ -3,7 +3,7 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2027-01-02T07:32:09Z",
+  "generatedAt": "2027-01-02T08:25:28Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -30,12 +30,12 @@
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
     "reviewCandidates": [
-      78724
+      78703
     ],
     "workerScope": [
-      78724
+      78703
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 78724 --dry-run",
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 78703 --dry-run",
     "scope": "reciprocity"
   },
   "counts": {
@@ -66,21 +66,21 @@
   ],
   "open": [
     {
-      "number": 78724,
-      "title": "Match a Galois cocycle with an unramified point on the full Weil group",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/78724",
-      "head": "1125c71f7c152cb901577509eec8300aa1e52e27",
+      "number": 78703,
+      "title": "Test continuous lifts of a fixed homomorphism in a faithful representation",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/78703",
+      "head": "cdef1c845a9e8bd4c2f62292f31dc84a63a17a78",
       "selfTested": {
-        "head": "1125c71f7c152cb901577509eec8300aa1e52e27",
+        "head": "cdef1c845a9e8bd4c2f62292f31dc84a63a17a78",
         "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/78724#issuecomment-8301817645"
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/78703#issuecomment-8301361626"
       },
       "localCI": {
         "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "head": "1125c71f7c152cb901577509eec8300aa1e52e27"
+        "head": "cdef1c845a9e8bd4c2f62292f31dc84a63a17a78"
       },
       "status": "review",
-      "dependentDrafts": 2,
+      "dependentDrafts": 5,
       "waitingFor": []
     },
     {
@@ -300,6 +300,24 @@
       "waitingFor": []
     },
     {
+      "number": 73843,
+      "title": "the valuation cocharacter of an unramified torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
+      "head": "a938cf900c598e6ac4facd888da9569845c8a038",
+      "selfTested": {
+        "head": "a938cf900c598e6ac4facd888da9569845c8a038",
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/73843#issuecomment-8294870366"
+      },
+      "localCI": {
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "head": "a938cf900c598e6ac4facd888da9569845c8a038"
+      },
+      "status": "pending",
+      "dependentDrafts": 4,
+      "waitingFor": []
+    },
+    {
       "number": 72155,
       "title": "choose maximal tori at infinity and count both embedding labels",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/72155",
@@ -328,15 +346,15 @@
       "number": 76705,
       "title": "Realize the absolute based root datum and its Galois action",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76705",
-      "head": "dd702c75dd9facffecc60ad89b8aa5faf84fe5b6",
+      "head": "e3fe24d8e3f5c5a725bd6b5d7862ca6e75e2c3a1",
       "selfTested": {
-        "head": "dd702c75dd9facffecc60ad89b8aa5faf84fe5b6",
+        "head": "e3fe24d8e3f5c5a725bd6b5d7862ca6e75e2c3a1",
         "base": "16d634309de641b138e0d1edf56c20e1435d608a",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76705#issuecomment-8247329230"
       },
       "localCI": {
         "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "head": "dd702c75dd9facffecc60ad89b8aa5faf84fe5b6"
+        "head": "e3fe24d8e3f5c5a725bd6b5d7862ca6e75e2c3a1"
       },
       "status": "revision",
       "dependentDrafts": 18,
@@ -346,87 +364,51 @@
       "number": 76389,
       "title": "test semilinear identities on points of a split maximal torus",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76389",
-      "head": "0149eb4f9cab48373764683151beb017cc186c2a",
+      "head": "f5e964ef0cd56f5b413d844c8fdeb0aa2f66ad17",
       "selfTested": {
-        "head": "0149eb4f9cab48373764683151beb017cc186c2a",
+        "head": "f5e964ef0cd56f5b413d844c8fdeb0aa2f66ad17",
         "base": "16d634309de641b138e0d1edf56c20e1435d608a",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76389#issuecomment-8239555215"
       },
       "localCI": {
         "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "head": "0149eb4f9cab48373764683151beb017cc186c2a"
+        "head": "f5e964ef0cd56f5b413d844c8fdeb0aa2f66ad17"
       },
       "status": "revision",
       "dependentDrafts": 8,
       "waitingFor": []
     },
     {
-      "number": 78703,
-      "title": "Test continuous lifts of a fixed homomorphism in a faithful representation",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/78703",
-      "head": "88286f3d0d710b15fa2117c69a42d847318386e1",
-      "selfTested": {
-        "head": "88286f3d0d710b15fa2117c69a42d847318386e1",
-        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/78703#issuecomment-8301361626"
-      },
-      "localCI": {
-        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "head": "88286f3d0d710b15fa2117c69a42d847318386e1"
-      },
-      "status": "revision",
-      "dependentDrafts": 5,
-      "waitingFor": []
-    },
-    {
       "number": 76888,
       "title": "deduce irreducibility and admissibility of the factors of a joint external tensor product",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76888",
-      "head": "1cf146c4783f379c549039dcf0cb912b8c158473",
+      "head": "b87d3afaff7a4cc8b544ed5f38ad469460cc0542",
       "selfTested": {
-        "head": "1cf146c4783f379c549039dcf0cb912b8c158473",
-        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
+        "head": "b87d3afaff7a4cc8b544ed5f38ad469460cc0542",
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76888#issuecomment-8266098859"
       },
       "localCI": {
-        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
-        "head": "1cf146c4783f379c549039dcf0cb912b8c158473"
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "head": "b87d3afaff7a4cc8b544ed5f38ad469460cc0542"
       },
       "status": "revision",
       "dependentDrafts": 6,
       "waitingFor": []
     },
     {
-      "number": 73843,
-      "title": "the valuation cocharacter of an unramified torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
-      "head": "befe40bc922d71bd64a8dab6983af8c91ae8b11e",
-      "selfTested": {
-        "head": "befe40bc922d71bd64a8dab6983af8c91ae8b11e",
-        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/73843#issuecomment-8294870366"
-      },
-      "localCI": {
-        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "head": "befe40bc922d71bd64a8dab6983af8c91ae8b11e"
-      },
-      "status": "revision",
-      "dependentDrafts": 4,
-      "waitingFor": []
-    },
-    {
       "number": 76900,
       "title": "the positive square root of the absolute adjoint determinant",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76900",
-      "head": "8d7476b39ec5822473b668b2af3c82095e3c7e39",
+      "head": "6b7d1f61b2be52d4cc9a0f1004fe4e3e7153c8a6",
       "selfTested": {
-        "head": "8d7476b39ec5822473b668b2af3c82095e3c7e39",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "6b7d1f61b2be52d4cc9a0f1004fe4e3e7153c8a6",
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76900#issuecomment-8294952258"
       },
       "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "8d7476b39ec5822473b668b2af3c82095e3c7e39"
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "head": "6b7d1f61b2be52d4cc9a0f1004fe4e3e7153c8a6"
       },
       "status": "revision",
       "dependentDrafts": 4,
@@ -517,6 +499,24 @@
       "localCI": {
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
         "head": "e6e5ae37c7784a0575715f76ea52c2ef2b8c8f10"
+      },
+      "status": "revision",
+      "dependentDrafts": 2,
+      "waitingFor": []
+    },
+    {
+      "number": 78724,
+      "title": "Match a Galois cocycle with an unramified point on the full Weil group",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/78724",
+      "head": "1125c71f7c152cb901577509eec8300aa1e52e27",
+      "selfTested": {
+        "head": "1125c71f7c152cb901577509eec8300aa1e52e27",
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/78724#issuecomment-8301817645"
+      },
+      "localCI": {
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "head": "1125c71f7c152cb901577509eec8300aa1e52e27"
       },
       "status": "revision",
       "dependentDrafts": 2,
@@ -1813,7 +1813,7 @@
         "kind": "review",
         "policy": "All the code is written. We need reviewers of existing Tau Ceti PRs. Do not start new implementations.",
         "workerScope": [
-          78724
+          78703
         ],
         "guide": "https://kbuzzard.github.io/TauCeti/#worker"
       },

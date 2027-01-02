@@ -1,6 +1,6 @@
 Stating reciprocity and functoriality for global fields
 https://kbuzzard.github.io/TauCeti/
-Snapshot 2027-01-02T07:32:09Z · Tau Ceti main 16d634309de641b138e0d1edf56c20e1435d608a
+Snapshot 2027-01-02T08:25:28Z · Tau Ceti main 16d634309de641b138e0d1edf56c20e1435d608a
 
 Three accepted roadmap contributions. Choose one of the three routes below.
 The PR counts, dependencies, statement and review command refer only to route 1.
@@ -22,14 +22,14 @@ For members of the Tau Ceti GitHub review team only
 These PRs are ready for review. Each passed hosted CI or the full checks locally.
 The following single-round dry run restricts work to listed PRs and to review.
 It does not post a review. Run with your own authorised reviewer account.
-tauceti work --github --no-forgejo --only review --pr 78724 --dry-run
+tauceti work --github --no-forgejo --only review --pr 78703 --dry-run
 For an actual review, inspect the choice, then remove only --dry-run. This can
 post a review. A worker may skip any PR, including one claimed by a peer.
 Stop if none is actionable. Keep --only review, --pr, --github and --no-forgejo.
 Do not replace them with --roadmap-only or run a general worker.
 
 PRs in scope at the snapshot time
-#78724  https://github.com/TauCetiProject/TauCeti/pull/78724  1125c71f7c152cb901577509eec8300aa1e52e27  Match a Galois cocycle with an unramified point on the full Weil group
+#78703  https://github.com/TauCetiProject/TauCeti/pull/78703  cdef1c845a9e8bd4c2f62292f31dc84a63a17a78  Test continuous lifts of a fixed homomorphism in a faithful representation
 
 Progress from Tau Ceti main
 16d634309de641b138e0d1edf56c20e1435d608a
