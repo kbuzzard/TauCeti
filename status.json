@@ -3,7 +3,7 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2027-01-02T03:10:58Z",
+  "generatedAt": "2027-01-02T03:52:16Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -30,14 +30,12 @@
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
     "reviewCandidates": [
-      77428,
       78241
     ],
     "workerScope": [
-      77428,
       78241
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 77428,78241 --dry-run",
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 78241 --dry-run",
     "scope": "reciprocity"
   },
   "counts": {
@@ -46,7 +44,7 @@
     "drafted": 29,
     "draftFiles": 37,
     "staging": 10,
-    "review": 2
+    "review": 1
   },
   "mostDependedOn": [
     {
@@ -67,24 +65,6 @@
     }
   ],
   "open": [
-    {
-      "number": 77428,
-      "title": "choose Borel representatives for the unramified Satake test",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/77428",
-      "head": "44df4332e7cc96416b73f4f7d9f662e65edefedb",
-      "selfTested": {
-        "head": "44df4332e7cc96416b73f4f7d9f662e65edefedb",
-        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/77428#issuecomment-8287787278"
-      },
-      "localCI": {
-        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
-        "head": "44df4332e7cc96416b73f4f7d9f662e65edefedb"
-      },
-      "status": "review",
-      "dependentDrafts": 4,
-      "waitingFor": []
-    },
     {
       "number": 78241,
       "title": "Normalize real parabolic induction by the adjoint determinant on the unipotent radical",
@@ -284,15 +264,6 @@
       "waitingFor": []
     },
     {
-      "number": 69016,
-      "title": "positive values and signs of central cocharacters",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/69016",
-      "head": "b9c5e13f73ac1562a0c71ac9f6a9b9dfd3416d8a",
-      "status": "queued",
-      "dependentDrafts": 3,
-      "waitingFor": []
-    },
-    {
       "number": 67937,
       "title": "differentiate the character lattice of a split torus",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/67937",
@@ -340,15 +311,15 @@
       "number": 76389,
       "title": "test semilinear identities on points of a split maximal torus",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76389",
-      "head": "49b6ba67334e734be15d6733a13a37e25c112938",
+      "head": "92688e5c0d467409135ed1d31a41502a46cf91e1",
       "selfTested": {
-        "head": "49b6ba67334e734be15d6733a13a37e25c112938",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "92688e5c0d467409135ed1d31a41502a46cf91e1",
+        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76389#issuecomment-8239555215"
       },
       "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "49b6ba67334e734be15d6733a13a37e25c112938"
+        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
+        "head": "92688e5c0d467409135ed1d31a41502a46cf91e1"
       },
       "status": "revision",
       "dependentDrafts": 8,
@@ -394,15 +365,15 @@
       "number": 76888,
       "title": "deduce irreducibility and admissibility of the factors of a joint external tensor product",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76888",
-      "head": "6d32dd7279922d7a68548e5fb45d3e411ddf39ae",
+      "head": "dc24badc8b78c2a4112f3a31bb6baf3be5d0434c",
       "selfTested": {
-        "head": "6d32dd7279922d7a68548e5fb45d3e411ddf39ae",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "dc24badc8b78c2a4112f3a31bb6baf3be5d0434c",
+        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76888#issuecomment-8266098859"
       },
       "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "6d32dd7279922d7a68548e5fb45d3e411ddf39ae"
+        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
+        "head": "dc24badc8b78c2a4112f3a31bb6baf3be5d0434c"
       },
       "status": "revision",
       "dependentDrafts": 6,
@@ -445,6 +416,24 @@
       "waitingFor": []
     },
     {
+      "number": 77428,
+      "title": "choose Borel representatives for the unramified Satake test",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/77428",
+      "head": "44df4332e7cc96416b73f4f7d9f662e65edefedb",
+      "selfTested": {
+        "head": "44df4332e7cc96416b73f4f7d9f662e65edefedb",
+        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/77428#issuecomment-8287787278"
+      },
+      "localCI": {
+        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
+        "head": "44df4332e7cc96416b73f4f7d9f662e65edefedb"
+      },
+      "status": "revision",
+      "dependentDrafts": 4,
+      "waitingFor": []
+    },
+    {
       "number": 78590,
       "title": "Define labelled Hodge–Tate spaces and transport them in matrix coordinates",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/78590",
@@ -475,6 +464,24 @@
       "localCI": {
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
         "head": "713ac40d6063ac7650ff184b9da29c64bdd9d251"
+      },
+      "status": "revision",
+      "dependentDrafts": 3,
+      "waitingFor": []
+    },
+    {
+      "number": 69016,
+      "title": "positive values and signs of central cocharacters",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/69016",
+      "head": "b9c5e13f73ac1562a0c71ac9f6a9b9dfd3416d8a",
+      "selfTested": {
+        "head": "b9c5e13f73ac1562a0c71ac9f6a9b9dfd3416d8a",
+        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/69016#issuecomment-8297968234"
+      },
+      "localCI": {
+        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
+        "head": "b9c5e13f73ac1562a0c71ac9f6a9b9dfd3416d8a"
       },
       "status": "revision",
       "dependentDrafts": 3,
@@ -1851,9 +1858,9 @@
     }
   ],
   "selfTested": {
-    "total": 37,
+    "total": 38,
     "merged": 12,
-    "open": 25,
+    "open": 26,
     "staging": 10
   },
   "trackerScope": "reciprocity",
@@ -1875,7 +1882,6 @@
         "kind": "review",
         "policy": "All the code is written. We need reviewers of existing Tau Ceti PRs. Do not start new implementations.",
         "workerScope": [
-          77428,
           78241
         ],
         "guide": "https://kbuzzard.github.io/TauCeti/#worker"
