@@ -3,7 +3,7 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2027-01-02T03:52:16Z",
+  "generatedAt": "2027-01-02T04:25:26Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -29,13 +29,9 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [
-      78241
-    ],
-    "workerScope": [
-      78241
-    ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 78241 --dry-run",
+    "reviewCandidates": [],
+    "workerScope": [],
+    "dryRun": null,
     "scope": "reciprocity"
   },
   "counts": {
@@ -43,8 +39,8 @@
     "open": 27,
     "drafted": 29,
     "draftFiles": 37,
-    "staging": 10,
-    "review": 1
+    "staging": 11,
+    "review": 0
   },
   "mostDependedOn": [
     {
@@ -65,24 +61,6 @@
     }
   ],
   "open": [
-    {
-      "number": 78241,
-      "title": "Normalize real parabolic induction by the adjoint determinant on the unipotent radical",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/78241",
-      "head": "e6e5ae37c7784a0575715f76ea52c2ef2b8c8f10",
-      "selfTested": {
-        "head": "e6e5ae37c7784a0575715f76ea52c2ef2b8c8f10",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/78241#issuecomment-8286887393"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "e6e5ae37c7784a0575715f76ea52c2ef2b8c8f10"
-      },
-      "status": "review",
-      "dependentDrafts": 2,
-      "waitingFor": []
-    },
     {
       "number": 67893,
       "title": "continuous sections of semidirect products up to conjugacy",
@@ -171,6 +149,24 @@
       },
       "status": "staging",
       "dependentDrafts": 9,
+      "waitingFor": []
+    },
+    {
+      "number": 76451,
+      "title": "evaluate regular functions on differentiable families at an infinite place",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76451",
+      "head": "ff70556eadd9cd4ae726dc2dba20b1f1394d21fa",
+      "selfTested": {
+        "head": "ff70556eadd9cd4ae726dc2dba20b1f1394d21fa",
+        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76451#issuecomment-8287489278"
+      },
+      "localCI": {
+        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
+        "head": "ff70556eadd9cd4ae726dc2dba20b1f1394d21fa"
+      },
+      "status": "staging",
+      "dependentDrafts": 7,
       "waitingFor": []
     },
     {
@@ -264,17 +260,21 @@
       "waitingFor": []
     },
     {
-      "number": 67937,
-      "title": "differentiate the character lattice of a split torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/67937",
-      "head": "e36b85ee918d8424d20ce177ee852bfc5b307c28",
+      "number": 76705,
+      "title": "Realize the absolute based root datum and its Galois action",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76705",
+      "head": "c9128c281f46823fd4c37a031e22b68c9f76e1f5",
       "selfTested": {
-        "head": "e36b85ee918d8424d20ce177ee852bfc5b307c28",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/67937#issuecomment-8238014695"
+        "head": "c9128c281f46823fd4c37a031e22b68c9f76e1f5",
+        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76705#issuecomment-8247329230"
       },
-      "status": "conflict",
-      "dependentDrafts": 9,
+      "localCI": {
+        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
+        "head": "c9128c281f46823fd4c37a031e22b68c9f76e1f5"
+      },
+      "status": "pending",
+      "dependentDrafts": 18,
       "waitingFor": []
     },
     {
@@ -290,21 +290,21 @@
       ]
     },
     {
-      "number": 76705,
-      "title": "Realize the absolute based root datum and its Galois action",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76705",
-      "head": "d36ff750e77e9801815ec39837bde1ce13c8e8ab",
+      "number": 67937,
+      "title": "differentiate the character lattice of a split torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/67937",
+      "head": "a2347a6522e0f3c976072f96c65d75bd9b2cfb47",
       "selfTested": {
-        "head": "d36ff750e77e9801815ec39837bde1ce13c8e8ab",
+        "head": "a2347a6522e0f3c976072f96c65d75bd9b2cfb47",
         "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76705#issuecomment-8247329230"
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/67937#issuecomment-8238014695"
       },
       "localCI": {
         "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
-        "head": "d36ff750e77e9801815ec39837bde1ce13c8e8ab"
+        "head": "a2347a6522e0f3c976072f96c65d75bd9b2cfb47"
       },
       "status": "revision",
-      "dependentDrafts": 18,
+      "dependentDrafts": 9,
       "waitingFor": []
     },
     {
@@ -323,24 +323,6 @@
       },
       "status": "revision",
       "dependentDrafts": 8,
-      "waitingFor": []
-    },
-    {
-      "number": 76451,
-      "title": "evaluate regular functions on differentiable families at an infinite place",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76451",
-      "head": "88370204f01a6368ad2000aae9fc81de3a337cfb",
-      "selfTested": {
-        "head": "88370204f01a6368ad2000aae9fc81de3a337cfb",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76451#issuecomment-8287489278"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "88370204f01a6368ad2000aae9fc81de3a337cfb"
-      },
-      "status": "revision",
-      "dependentDrafts": 7,
       "waitingFor": []
     },
     {
@@ -503,6 +485,24 @@
       },
       "status": "revision",
       "dependentDrafts": 3,
+      "waitingFor": []
+    },
+    {
+      "number": 78241,
+      "title": "Normalize real parabolic induction by the adjoint determinant on the unipotent radical",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/78241",
+      "head": "e6e5ae37c7784a0575715f76ea52c2ef2b8c8f10",
+      "selfTested": {
+        "head": "e6e5ae37c7784a0575715f76ea52c2ef2b8c8f10",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/78241#issuecomment-8286887393"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "e6e5ae37c7784a0575715f76ea52c2ef2b8c8f10"
+      },
+      "status": "revision",
+      "dependentDrafts": 2,
       "waitingFor": []
     },
     {
@@ -1861,7 +1861,7 @@
     "total": 38,
     "merged": 12,
     "open": 26,
-    "staging": 10
+    "staging": 11
   },
   "trackerScope": "reciprocity",
   "roadmaps": [
@@ -1881,9 +1881,7 @@
       "contribution": {
         "kind": "review",
         "policy": "All the code is written. We need reviewers of existing Tau Ceti PRs. Do not start new implementations.",
-        "workerScope": [
-          78241
-        ],
+        "workerScope": [],
         "guide": "https://kbuzzard.github.io/TauCeti/#worker"
       },
       "statement": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/LanglandsConjectures/LAlgebraicReciprocity.lean#L25-L30"
