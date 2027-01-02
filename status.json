@@ -3,7 +3,7 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2027-01-02T09:39:22Z",
+  "generatedAt": "2027-01-02T09:52:31Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -29,9 +29,13 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [],
-    "workerScope": [],
-    "dryRun": null,
+    "reviewCandidates": [
+      78590
+    ],
+    "workerScope": [
+      78590
+    ],
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 78590 --dry-run",
     "scope": "reciprocity"
   },
   "counts": {
@@ -39,8 +43,8 @@
     "open": 28,
     "drafted": 27,
     "draftFiles": 35,
-    "staging": 15,
-    "review": 0
+    "staging": 16,
+    "review": 1
   },
   "mostDependedOn": [
     {
@@ -61,6 +65,24 @@
     }
   ],
   "open": [
+    {
+      "number": 78590,
+      "title": "Define labelled Hodge–Tate spaces and transport them in matrix coordinates",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/78590",
+      "head": "bcb3bde45885ecc698b9c6c672594d8ffc3fb968",
+      "selfTested": {
+        "head": "bcb3bde45885ecc698b9c6c672594d8ffc3fb968",
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/78590#issuecomment-8297207739"
+      },
+      "localCI": {
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "head": "bcb3bde45885ecc698b9c6c672594d8ffc3fb968"
+      },
+      "status": "review",
+      "dependentDrafts": 4,
+      "waitingFor": []
+    },
     {
       "number": 72374,
       "title": "evaluate sums and products over the embeddings at an infinite place",
@@ -131,6 +153,24 @@
       },
       "status": "staging",
       "dependentDrafts": 9,
+      "waitingFor": []
+    },
+    {
+      "number": 76389,
+      "title": "test semilinear identities on points of a split maximal torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76389",
+      "head": "40888f053a6a999136881070019bbc3a7db1e48c",
+      "selfTested": {
+        "head": "40888f053a6a999136881070019bbc3a7db1e48c",
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76389#issuecomment-8239555215"
+      },
+      "localCI": {
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "head": "40888f053a6a999136881070019bbc3a7db1e48c"
+      },
+      "status": "staging",
+      "dependentDrafts": 8,
       "waitingFor": []
     },
     {
@@ -332,54 +372,36 @@
       "waitingFor": []
     },
     {
-      "number": 76705,
-      "title": "Realize the absolute based root datum and its Galois action",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76705",
-      "head": "dbda9d184e588be5f6c0c3b0a80d51c83df2bcbf",
+      "number": 73843,
+      "title": "the valuation cocharacter of an unramified torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
+      "head": "02bf9e37fc70e571f410cec64c5801b4987aeb2e",
       "selfTested": {
-        "head": "dbda9d184e588be5f6c0c3b0a80d51c83df2bcbf",
+        "head": "02bf9e37fc70e571f410cec64c5801b4987aeb2e",
         "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76705#issuecomment-8247329230"
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/73843#issuecomment-8294870366"
       },
       "localCI": {
         "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "head": "dbda9d184e588be5f6c0c3b0a80d51c83df2bcbf"
+        "head": "02bf9e37fc70e571f410cec64c5801b4987aeb2e"
       },
       "status": "pending",
-      "dependentDrafts": 18,
+      "dependentDrafts": 4,
       "waitingFor": []
     },
     {
-      "number": 76389,
-      "title": "test semilinear identities on points of a split maximal torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76389",
-      "head": "40888f053a6a999136881070019bbc3a7db1e48c",
+      "number": 76900,
+      "title": "the positive square root of the absolute adjoint determinant",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76900",
+      "head": "dcc13611f556b4d1d6a91426d1c947ad5fd527fb",
       "selfTested": {
-        "head": "40888f053a6a999136881070019bbc3a7db1e48c",
+        "head": "dcc13611f556b4d1d6a91426d1c947ad5fd527fb",
         "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76389#issuecomment-8239555215"
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76900#issuecomment-8294952258"
       },
       "localCI": {
         "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "head": "40888f053a6a999136881070019bbc3a7db1e48c"
-      },
-      "status": "pending",
-      "dependentDrafts": 8,
-      "waitingFor": []
-    },
-    {
-      "number": 78590,
-      "title": "Define labelled Hodge–Tate spaces and transport them in matrix coordinates",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/78590",
-      "head": "bcb3bde45885ecc698b9c6c672594d8ffc3fb968",
-      "selfTested": {
-        "head": "bcb3bde45885ecc698b9c6c672594d8ffc3fb968",
-        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/78590#issuecomment-8297207739"
-      },
-      "localCI": {
-        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "head": "bcb3bde45885ecc698b9c6c672594d8ffc3fb968"
+        "head": "dcc13611f556b4d1d6a91426d1c947ad5fd527fb"
       },
       "status": "pending",
       "dependentDrafts": 4,
@@ -411,39 +433,21 @@
       "waitingFor": []
     },
     {
-      "number": 73843,
-      "title": "the valuation cocharacter of an unramified torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
-      "head": "a938cf900c598e6ac4facd888da9569845c8a038",
+      "number": 76705,
+      "title": "Realize the absolute based root datum and its Galois action",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76705",
+      "head": "dbda9d184e588be5f6c0c3b0a80d51c83df2bcbf",
       "selfTested": {
-        "head": "a938cf900c598e6ac4facd888da9569845c8a038",
+        "head": "dbda9d184e588be5f6c0c3b0a80d51c83df2bcbf",
         "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/73843#issuecomment-8294870366"
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76705#issuecomment-8247329230"
       },
       "localCI": {
         "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "head": "a938cf900c598e6ac4facd888da9569845c8a038"
+        "head": "dbda9d184e588be5f6c0c3b0a80d51c83df2bcbf"
       },
       "status": "revision",
-      "dependentDrafts": 4,
-      "waitingFor": []
-    },
-    {
-      "number": 76900,
-      "title": "the positive square root of the absolute adjoint determinant",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76900",
-      "head": "776f224b9d8941bad1e56fca5da2bef916602a17",
-      "selfTested": {
-        "head": "776f224b9d8941bad1e56fca5da2bef916602a17",
-        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76900#issuecomment-8294952258"
-      },
-      "localCI": {
-        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "head": "776f224b9d8941bad1e56fca5da2bef916602a17"
-      },
-      "status": "revision",
-      "dependentDrafts": 4,
+      "dependentDrafts": 18,
       "waitingFor": []
     },
     {
@@ -924,6 +928,23 @@
       "outstandingDependencies": 9
     },
     {
+      "name": "AbsoluteSatake",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "AbsoluteSatake",
+          "section": "3.2",
+          "description": "Identify the local Borel pair and transport the Satake point",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Satake/Absolute.lean"
+        }
+      ],
+      "waitingFor": [
+        "GeometricTorus",
+        "SatakeParameter"
+      ],
+      "outstandingDependencies": 9
+    },
+    {
       "name": "LocalAtPrime",
       "status": "draft",
       "modules": [
@@ -942,23 +963,6 @@
       ],
       "waitingFor": [
         "ParameterComparison"
-      ],
-      "outstandingDependencies": 9
-    },
-    {
-      "name": "AbsoluteSatake",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "AbsoluteSatake",
-          "section": "3.2",
-          "description": "Identify the local Borel pair and transport the Satake point",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Satake/Absolute.lean"
-        }
-      ],
-      "waitingFor": [
-        "GeometricTorus",
-        "SatakeParameter"
       ],
       "outstandingDependencies": 9
     },
@@ -1788,7 +1792,7 @@
     "total": 27,
     "merged": 0,
     "open": 27,
-    "staging": 15
+    "staging": 16
   },
   "trackerScope": "reciprocity",
   "roadmaps": [
@@ -1808,7 +1812,9 @@
       "contribution": {
         "kind": "review",
         "policy": "All the code is written. We need reviewers of existing Tau Ceti PRs. Do not start new implementations.",
-        "workerScope": [],
+        "workerScope": [
+          78590
+        ],
         "guide": "https://kbuzzard.github.io/TauCeti/#worker"
       },
       "statement": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/LanglandsConjectures/LAlgebraicReciprocity.lean#L25-L30"
