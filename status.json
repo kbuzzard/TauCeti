@@ -3,7 +3,7 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2027-01-02T05:26:03Z",
+  "generatedAt": "2027-01-02T06:00:08Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -260,21 +260,21 @@
       "waitingFor": []
     },
     {
-      "number": 76436,
-      "title": "characterize occurrence and compatibility of automorphic representations",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76436",
-      "head": "0398b5dd1f2cc4cdda767a3e7080575d72262436",
+      "number": 68195,
+      "title": "real radical characters and the action of central signs",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/68195",
+      "head": "166b0398b4b6a8888109c6e32dd330c23a3450e0",
       "selfTested": {
-        "head": "0398b5dd1f2cc4cdda767a3e7080575d72262436",
+        "head": "166b0398b4b6a8888109c6e32dd330c23a3450e0",
         "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76436#issuecomment-8243369403"
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/68195#issuecomment-8238021006"
       },
       "localCI": {
         "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
-        "head": "0398b5dd1f2cc4cdda767a3e7080575d72262436"
+        "head": "166b0398b4b6a8888109c6e32dd330c23a3450e0"
       },
       "status": "pending",
-      "dependentDrafts": 6,
+      "dependentDrafts": 3,
       "waitingFor": []
     },
     {
@@ -292,15 +292,15 @@
       "number": 76705,
       "title": "Realize the absolute based root datum and its Galois action",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76705",
-      "head": "c9128c281f46823fd4c37a031e22b68c9f76e1f5",
+      "head": "80595c60d07c19cd8ed1c523bdd7230eb464b79d",
       "selfTested": {
-        "head": "c9128c281f46823fd4c37a031e22b68c9f76e1f5",
+        "head": "80595c60d07c19cd8ed1c523bdd7230eb464b79d",
         "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76705#issuecomment-8247329230"
       },
       "localCI": {
         "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
-        "head": "c9128c281f46823fd4c37a031e22b68c9f76e1f5"
+        "head": "80595c60d07c19cd8ed1c523bdd7230eb464b79d"
       },
       "status": "revision",
       "dependentDrafts": 18,
@@ -310,33 +310,51 @@
       "number": 76389,
       "title": "test semilinear identities on points of a split maximal torus",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76389",
-      "head": "ba030dc7df96bd3daaa92e3f7b1b9eef82eba1c8",
+      "head": "3f0c70518ebef06e4e5d52994552c9d76b180d90",
       "selfTested": {
-        "head": "ba030dc7df96bd3daaa92e3f7b1b9eef82eba1c8",
+        "head": "3f0c70518ebef06e4e5d52994552c9d76b180d90",
         "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76389#issuecomment-8239555215"
       },
       "localCI": {
         "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
-        "head": "ba030dc7df96bd3daaa92e3f7b1b9eef82eba1c8"
+        "head": "3f0c70518ebef06e4e5d52994552c9d76b180d90"
       },
       "status": "revision",
       "dependentDrafts": 8,
       "waitingFor": []
     },
     {
+      "number": 76436,
+      "title": "characterize occurrence and compatibility of automorphic representations",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76436",
+      "head": "0398b5dd1f2cc4cdda767a3e7080575d72262436",
+      "selfTested": {
+        "head": "0398b5dd1f2cc4cdda767a3e7080575d72262436",
+        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76436#issuecomment-8243369403"
+      },
+      "localCI": {
+        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
+        "head": "0398b5dd1f2cc4cdda767a3e7080575d72262436"
+      },
+      "status": "revision",
+      "dependentDrafts": 6,
+      "waitingFor": []
+    },
+    {
       "number": 76888,
       "title": "deduce irreducibility and admissibility of the factors of a joint external tensor product",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76888",
-      "head": "dc24badc8b78c2a4112f3a31bb6baf3be5d0434c",
+      "head": "1cf146c4783f379c549039dcf0cb912b8c158473",
       "selfTested": {
-        "head": "dc24badc8b78c2a4112f3a31bb6baf3be5d0434c",
+        "head": "1cf146c4783f379c549039dcf0cb912b8c158473",
         "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76888#issuecomment-8266098859"
       },
       "localCI": {
         "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
-        "head": "dc24badc8b78c2a4112f3a31bb6baf3be5d0434c"
+        "head": "1cf146c4783f379c549039dcf0cb912b8c158473"
       },
       "status": "revision",
       "dependentDrafts": 6,
@@ -412,24 +430,6 @@
       },
       "status": "revision",
       "dependentDrafts": 4,
-      "waitingFor": []
-    },
-    {
-      "number": 68195,
-      "title": "real radical characters and the action of central signs",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/68195",
-      "head": "713ac40d6063ac7650ff184b9da29c64bdd9d251",
-      "selfTested": {
-        "head": "713ac40d6063ac7650ff184b9da29c64bdd9d251",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/68195#issuecomment-8238021006"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "713ac40d6063ac7650ff184b9da29c64bdd9d251"
-      },
-      "status": "revision",
-      "dependentDrafts": 3,
       "waitingFor": []
     },
     {
