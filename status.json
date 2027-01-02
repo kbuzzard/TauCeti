@@ -3,12 +3,12 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2027-01-02T01:30:16Z",
+  "generatedAt": "2027-01-02T02:25:58Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
   "goal": "State global reciprocity and functoriality conjectures in Lean with definitions from Tau Ceti main.",
-  "main": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+  "main": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
   "mainOnlyVerified": false,
   "review": {
     "branch": "bg321",
@@ -39,11 +39,11 @@
     "scope": "reciprocity"
   },
   "counts": {
-    "merged": 85,
-    "open": 28,
+    "merged": 87,
+    "open": 26,
     "drafted": 30,
     "draftFiles": 38,
-    "staging": 11,
+    "staging": 10,
     "review": 1
   },
   "mostDependedOn": [
@@ -210,24 +210,6 @@
       "waitingFor": []
     },
     {
-      "number": 72250,
-      "title": "Compare cyclotomic eigenspaces of the period action with Hodge–Tate vectors",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/72250",
-      "head": "e6fee36cb9eb53ae945446e7e975697064024fb6",
-      "status": "staging",
-      "dependentDrafts": 5,
-      "waitingFor": []
-    },
-    {
-      "number": 73457,
-      "title": "transport labelled period spaces along a coefficient extension",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/73457",
-      "head": "b428faf60adcb4c56752e2f1b119ce7475bb3e6a",
-      "status": "staging",
-      "dependentDrafts": 5,
-      "waitingFor": []
-    },
-    {
       "number": 76562,
       "title": "identify the pair of a finite product of real Lie groups",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76562",
@@ -243,6 +225,24 @@
       },
       "status": "staging",
       "dependentDrafts": 6,
+      "waitingFor": []
+    },
+    {
+      "number": 70280,
+      "title": "transport characters of conjugate diagonalizable subgroups",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/70280",
+      "head": "b481004e0edebbb480161afd025d3b66c2000e90",
+      "selfTested": {
+        "head": "b481004e0edebbb480161afd025d3b66c2000e90",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/70280#issuecomment-8294687563"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "b481004e0edebbb480161afd025d3b66c2000e90"
+      },
+      "status": "staging",
+      "dependentDrafts": 5,
       "waitingFor": []
     },
     {
@@ -264,24 +264,6 @@
       "waitingFor": []
     },
     {
-      "number": 70280,
-      "title": "transport characters of conjugate diagonalizable subgroups",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/70280",
-      "head": "b481004e0edebbb480161afd025d3b66c2000e90",
-      "selfTested": {
-        "head": "b481004e0edebbb480161afd025d3b66c2000e90",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/70280#issuecomment-8294687563"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "b481004e0edebbb480161afd025d3b66c2000e90"
-      },
-      "status": "approved",
-      "dependentDrafts": 5,
-      "waitingFor": []
-    },
-    {
       "number": 69016,
       "title": "positive values and signs of central cocharacters",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/69016",
@@ -291,21 +273,17 @@
       "waitingFor": []
     },
     {
-      "number": 76705,
-      "title": "Realize the absolute based root datum and its Galois action",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76705",
-      "head": "d3e203179090ad253060ff8446fa0132bd10ae82",
+      "number": 67937,
+      "title": "differentiate the character lattice of a split torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/67937",
+      "head": "e36b85ee918d8424d20ce177ee852bfc5b307c28",
       "selfTested": {
-        "head": "d3e203179090ad253060ff8446fa0132bd10ae82",
+        "head": "e36b85ee918d8424d20ce177ee852bfc5b307c28",
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76705#issuecomment-8247329230"
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/67937#issuecomment-8238014695"
       },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "d3e203179090ad253060ff8446fa0132bd10ae82"
-      },
-      "status": "pending",
-      "dependentDrafts": 18,
+      "status": "conflict",
+      "dependentDrafts": 9,
       "waitingFor": []
     },
     {
@@ -321,36 +299,36 @@
       ]
     },
     {
-      "number": 67937,
-      "title": "differentiate the character lattice of a split torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/67937",
-      "head": "3d702d3d102570e3485e3d322c68881bccd48481",
+      "number": 76705,
+      "title": "Realize the absolute based root datum and its Galois action",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76705",
+      "head": "d3e203179090ad253060ff8446fa0132bd10ae82",
       "selfTested": {
-        "head": "3d702d3d102570e3485e3d322c68881bccd48481",
+        "head": "d3e203179090ad253060ff8446fa0132bd10ae82",
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/67937#issuecomment-8238014695"
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76705#issuecomment-8247329230"
       },
       "localCI": {
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "3d702d3d102570e3485e3d322c68881bccd48481"
+        "head": "d3e203179090ad253060ff8446fa0132bd10ae82"
       },
       "status": "revision",
-      "dependentDrafts": 9,
+      "dependentDrafts": 18,
       "waitingFor": []
     },
     {
       "number": 76389,
       "title": "test semilinear identities on points of a split maximal torus",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76389",
-      "head": "7f5b0f60bb956b4822b44b5863b956808d32c315",
+      "head": "49b6ba67334e734be15d6733a13a37e25c112938",
       "selfTested": {
-        "head": "7f5b0f60bb956b4822b44b5863b956808d32c315",
+        "head": "49b6ba67334e734be15d6733a13a37e25c112938",
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76389#issuecomment-8239555215"
       },
       "localCI": {
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "7f5b0f60bb956b4822b44b5863b956808d32c315"
+        "head": "49b6ba67334e734be15d6733a13a37e25c112938"
       },
       "status": "revision",
       "dependentDrafts": 8,
@@ -539,6 +517,20 @@
   ],
   "drafts": [
     {
+      "name": "FramedLabelledWeight",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "FramedLabelledWeight",
+          "section": "5.2",
+          "description": "Define labelled Hodge–Tate spaces and transport them in matrix coordinates",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/NumberTheory/GaloisRepresentation/LabelledHodgeTate.lean"
+        }
+      ],
+      "waitingFor": [],
+      "outstandingDependencies": 0
+    },
+    {
       "name": "LinearLift",
       "status": "draft",
       "modules": [
@@ -623,23 +615,6 @@
         76705
       ],
       "outstandingDependencies": 1
-    },
-    {
-      "name": "FramedLabelledWeight",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "FramedLabelledWeight",
-          "section": "5.2",
-          "description": "Define labelled Hodge–Tate spaces and transport them in matrix coordinates",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/NumberTheory/GaloisRepresentation/LabelledHodgeTate.lean"
-        }
-      ],
-      "waitingFor": [
-        72250,
-        73457
-      ],
-      "outstandingDependencies": 2
     },
     {
       "name": "ComplexTangent",
@@ -908,6 +883,30 @@
       "outstandingDependencies": 8
     },
     {
+      "name": "ParameterComparison",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "ParameterComparison",
+          "section": "5.2",
+          "description": "Compare the Hodge–Tate and infinitesimal cocharacters",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/HodgeTate.lean"
+        },
+        {
+          "name": "ParameterConjugacy",
+          "section": "5.2",
+          "description": "Compare labelled classes independently of the finite model and conjugate section",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/HodgeTate/Conjugacy.lean"
+        }
+      ],
+      "waitingFor": [
+        "ParameterTest",
+        "FramedLabelledWeight",
+        "DualCocharacter"
+      ],
+      "outstandingDependencies": 9
+    },
+    {
       "name": "AbsoluteSatake",
       "status": "draft",
       "modules": [
@@ -949,30 +948,6 @@
       "outstandingDependencies": 10
     },
     {
-      "name": "ParameterComparison",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "ParameterComparison",
-          "section": "5.2",
-          "description": "Compare the Hodge–Tate and infinitesimal cocharacters",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/HodgeTate.lean"
-        },
-        {
-          "name": "ParameterConjugacy",
-          "section": "5.2",
-          "description": "Compare labelled classes independently of the finite model and conjugate section",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/HodgeTate/Conjugacy.lean"
-        }
-      ],
-      "waitingFor": [
-        "ParameterTest",
-        "FramedLabelledWeight",
-        "DualCocharacter"
-      ],
-      "outstandingDependencies": 11
-    },
-    {
       "name": "LocalAtPrime",
       "status": "draft",
       "modules": [
@@ -992,7 +967,7 @@
       "waitingFor": [
         "ParameterComparison"
       ],
-      "outstandingDependencies": 12
+      "outstandingDependencies": 10
     },
     {
       "name": "LAlgebraic",
@@ -1069,7 +1044,7 @@
         "LocalAtPrime",
         "InfinitesimalTransport"
       ],
-      "outstandingDependencies": 34
+      "outstandingDependencies": 32
     },
     {
       "name": "RealPacket",
@@ -1108,7 +1083,7 @@
         "UnramifiedComparison",
         "LocalAtPrime"
       ],
-      "outstandingDependencies": 55
+      "outstandingDependencies": 53
     }
   ],
   "merged": [
@@ -1171,6 +1146,14 @@
       },
       "status": "merged",
       "commit": "a4d578291478a97413983d779ce58af5a7087483"
+    },
+    {
+      "number": 73457,
+      "title": "transport labelled period spaces along a coefficient extension",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/73457",
+      "head": "b428faf60adcb4c56752e2f1b119ce7475bb3e6a",
+      "status": "merged",
+      "commit": "19c7336b8977cf1da5cfd901d23e52d9dea811e2"
     },
     {
       "number": 73173,
@@ -1245,6 +1228,14 @@
       "head": "e0acc01592b8f6cc7356ba49357efc46b561cdf6",
       "status": "merged",
       "commit": "936ea1d52812e217e1fb93d1d48efcd269cdeeb8"
+    },
+    {
+      "number": 72250,
+      "title": "Compare cyclotomic eigenspaces of the period action with Hodge–Tate vectors",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/72250",
+      "head": "e6fee36cb9eb53ae945446e7e975697064024fb6",
+      "status": "merged",
+      "commit": "db361c32df3003cb298f0a3be4c412132807dc78"
     },
     {
       "number": 72241,
@@ -1857,7 +1848,7 @@
     "total": 36,
     "merged": 12,
     "open": 24,
-    "staging": 9
+    "staging": 10
   },
   "trackerScope": "reciprocity",
   "roadmaps": [
@@ -1910,23 +1901,23 @@
       "library": [
         {
           "label": "L-homomorphisms",
-          "url": "https://github.com/TauCetiProject/TauCeti/blob/390dc8c59edece4d42cf9ae8e2f84dad640013c3/TauCeti/RepresentationTheory/Langlands/LHom/Basic.lean"
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/a58a4a259a197ec4a0170aa264c9189aa292ad9c/TauCeti/RepresentationTheory/Langlands/LHom/Basic.lean"
         },
         {
           "label": "Admissibility",
-          "url": "https://github.com/TauCetiProject/TauCeti/blob/390dc8c59edece4d42cf9ae8e2f84dad640013c3/TauCeti/RepresentationTheory/Langlands/LHom/Admissible.lean"
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/a58a4a259a197ec4a0170aa264c9189aa292ad9c/TauCeti/RepresentationTheory/Langlands/LHom/Admissible.lean"
         },
         {
           "label": "Restriction to a place",
-          "url": "https://github.com/TauCetiProject/TauCeti/blob/390dc8c59edece4d42cf9ae8e2f84dad640013c3/TauCeti/RepresentationTheory/Langlands/LHom/AtPlace.lean"
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/a58a4a259a197ec4a0170aa264c9189aa292ad9c/TauCeti/RepresentationTheory/Langlands/LHom/AtPlace.lean"
         },
         {
           "label": "Weak transfer",
-          "url": "https://github.com/TauCetiProject/TauCeti/blob/390dc8c59edece4d42cf9ae8e2f84dad640013c3/TauCeti/RepresentationTheory/Langlands/LHom/WeakTransfer/Basic.lean"
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/a58a4a259a197ec4a0170aa264c9189aa292ad9c/TauCeti/RepresentationTheory/Langlands/LHom/WeakTransfer/Basic.lean"
         },
         {
           "label": "Weak lifts for GLₙ → GLₘ",
-          "url": "https://github.com/TauCetiProject/TauCeti/blob/390dc8c59edece4d42cf9ae8e2f84dad640013c3/TauCeti/RepresentationTheory/Langlands/LHom/WeakLift/Basic.lean"
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/a58a4a259a197ec4a0170aa264c9189aa292ad9c/TauCeti/RepresentationTheory/Langlands/LHom/WeakLift/Basic.lean"
         }
       ],
       "contribution": {
@@ -1969,27 +1960,27 @@
       "library": [
         {
           "label": "Global Weil group",
-          "url": "https://github.com/TauCetiProject/TauCeti/blob/390dc8c59edece4d42cf9ae8e2f84dad640013c3/TauCeti/FieldTheory/WeilGroup/Basic.lean"
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/a58a4a259a197ec4a0170aa264c9189aa292ad9c/TauCeti/FieldTheory/WeilGroup/Basic.lean"
         },
         {
           "label": "Weil topology",
-          "url": "https://github.com/TauCetiProject/TauCeti/blob/390dc8c59edece4d42cf9ae8e2f84dad640013c3/TauCeti/FieldTheory/WeilGroup/Topology.lean"
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/a58a4a259a197ec4a0170aa264c9189aa292ad9c/TauCeti/FieldTheory/WeilGroup/Topology.lean"
         },
         {
           "label": "Local Weil group",
-          "url": "https://github.com/TauCetiProject/TauCeti/blob/390dc8c59edece4d42cf9ae8e2f84dad640013c3/TauCeti/NumberTheory/ClassFieldTheory/WeilGroup/Topology.lean"
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/a58a4a259a197ec4a0170aa264c9189aa292ad9c/TauCeti/NumberTheory/ClassFieldTheory/WeilGroup/Topology.lean"
         },
         {
           "label": "Local Weil maps",
-          "url": "https://github.com/TauCetiProject/TauCeti/blob/390dc8c59edece4d42cf9ae8e2f84dad640013c3/TauCeti/NumberTheory/ClassFieldTheory/WeilGroup/LocalMap/Basic.lean"
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/a58a4a259a197ec4a0170aa264c9189aa292ad9c/TauCeti/NumberTheory/ClassFieldTheory/WeilGroup/LocalMap/Basic.lean"
         },
         {
           "label": "Degree formula",
-          "url": "https://github.com/TauCetiProject/TauCeti/blob/390dc8c59edece4d42cf9ae8e2f84dad640013c3/TauCeti/NumberTheory/ClassFieldTheory/WeilGroup/LocalMap/FunctionField.lean"
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/a58a4a259a197ec4a0170aa264c9189aa292ad9c/TauCeti/NumberTheory/ClassFieldTheory/WeilGroup/LocalMap/FunctionField.lean"
         },
         {
           "label": "Adeles",
-          "url": "https://github.com/TauCetiProject/TauCeti/blob/390dc8c59edece4d42cf9ae8e2f84dad640013c3/TauCeti/FieldTheory/FunctionField/Adele/Basic.lean"
+          "url": "https://github.com/TauCetiProject/TauCeti/blob/a58a4a259a197ec4a0170aa264c9189aa292ad9c/TauCeti/FieldTheory/FunctionField/Adele/Basic.lean"
         }
       ],
       "contribution": {
@@ -2018,7 +2009,7 @@
     "docs": "https://github.com/TauCetiProject/TauCetiWorker/blob/32fc1b9a730a002932b260f0fcdf0665af68df47/docs/target-lists.md",
     "sharedPrerequisite": {
       "commit": "26775f4c983130c3faf75c593522d7cc9682b0f1",
-      "library": "https://github.com/TauCetiProject/TauCeti/blob/390dc8c59edece4d42cf9ae8e2f84dad640013c3/TauCeti/RepresentationTheory/Langlands/SphericalParameter.lean",
+      "library": "https://github.com/TauCetiProject/TauCeti/blob/a58a4a259a197ec4a0170aa264c9189aa292ad9c/TauCeti/RepresentationTheory/Langlands/SphericalParameter.lean",
       "number": 77009,
       "url": "https://github.com/TauCetiProject/TauCeti/pull/77009",
       "label": "Spherical parameters as twisted conjugacy classes",
