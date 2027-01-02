@@ -3,7 +3,7 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2027-01-02T09:52:31Z",
+  "generatedAt": "2027-01-02T10:07:17Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -30,12 +30,14 @@
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
     "reviewCandidates": [
+      76900,
       78590
     ],
     "workerScope": [
+      76900,
       78590
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 78590 --dry-run",
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 76900,78590 --dry-run",
     "scope": "reciprocity"
   },
   "counts": {
@@ -44,7 +46,7 @@
     "drafted": 27,
     "draftFiles": 35,
     "staging": 16,
-    "review": 1
+    "review": 2
   },
   "mostDependedOn": [
     {
@@ -65,6 +67,24 @@
     }
   ],
   "open": [
+    {
+      "number": 76900,
+      "title": "the positive square root of the absolute adjoint determinant",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76900",
+      "head": "dcc13611f556b4d1d6a91426d1c947ad5fd527fb",
+      "selfTested": {
+        "head": "dcc13611f556b4d1d6a91426d1c947ad5fd527fb",
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76900#issuecomment-8294952258"
+      },
+      "localCI": {
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "head": "dcc13611f556b4d1d6a91426d1c947ad5fd527fb"
+      },
+      "status": "review",
+      "dependentDrafts": 4,
+      "waitingFor": []
+    },
     {
       "number": 78590,
       "title": "Define labelled Hodge–Tate spaces and transport them in matrix coordinates",
@@ -372,39 +392,21 @@
       "waitingFor": []
     },
     {
-      "number": 73843,
-      "title": "the valuation cocharacter of an unramified torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
-      "head": "02bf9e37fc70e571f410cec64c5801b4987aeb2e",
+      "number": 69016,
+      "title": "positive values and signs of central cocharacters",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/69016",
+      "head": "0a2570030c84b7fb57ef810c09afbbe0946c779c",
       "selfTested": {
-        "head": "02bf9e37fc70e571f410cec64c5801b4987aeb2e",
+        "head": "0a2570030c84b7fb57ef810c09afbbe0946c779c",
         "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/73843#issuecomment-8294870366"
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/69016#issuecomment-8297968234"
       },
       "localCI": {
         "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "head": "02bf9e37fc70e571f410cec64c5801b4987aeb2e"
+        "head": "0a2570030c84b7fb57ef810c09afbbe0946c779c"
       },
       "status": "pending",
-      "dependentDrafts": 4,
-      "waitingFor": []
-    },
-    {
-      "number": 76900,
-      "title": "the positive square root of the absolute adjoint determinant",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76900",
-      "head": "dcc13611f556b4d1d6a91426d1c947ad5fd527fb",
-      "selfTested": {
-        "head": "dcc13611f556b4d1d6a91426d1c947ad5fd527fb",
-        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76900#issuecomment-8294952258"
-      },
-      "localCI": {
-        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "head": "dcc13611f556b4d1d6a91426d1c947ad5fd527fb"
-      },
-      "status": "pending",
-      "dependentDrafts": 4,
+      "dependentDrafts": 3,
       "waitingFor": []
     },
     {
@@ -451,21 +453,21 @@
       "waitingFor": []
     },
     {
-      "number": 69016,
-      "title": "positive values and signs of central cocharacters",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/69016",
-      "head": "b9c5e13f73ac1562a0c71ac9f6a9b9dfd3416d8a",
+      "number": 73843,
+      "title": "the valuation cocharacter of an unramified torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
+      "head": "02bf9e37fc70e571f410cec64c5801b4987aeb2e",
       "selfTested": {
-        "head": "b9c5e13f73ac1562a0c71ac9f6a9b9dfd3416d8a",
-        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/69016#issuecomment-8297968234"
+        "head": "02bf9e37fc70e571f410cec64c5801b4987aeb2e",
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/73843#issuecomment-8294870366"
       },
       "localCI": {
-        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
-        "head": "b9c5e13f73ac1562a0c71ac9f6a9b9dfd3416d8a"
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "head": "02bf9e37fc70e571f410cec64c5801b4987aeb2e"
       },
       "status": "revision",
-      "dependentDrafts": 3,
+      "dependentDrafts": 4,
       "waitingFor": []
     },
     {
@@ -1813,6 +1815,7 @@
         "kind": "review",
         "policy": "All the code is written. We need reviewers of existing Tau Ceti PRs. Do not start new implementations.",
         "workerScope": [
+          76900,
           78590
         ],
         "guide": "https://kbuzzard.github.io/TauCeti/#worker"
