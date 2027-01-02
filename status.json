@@ -3,7 +3,7 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2027-01-01T23:14:52Z",
+  "generatedAt": "2027-01-01T23:58:44Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -39,7 +39,7 @@
     "open": 28,
     "drafted": 30,
     "draftFiles": 38,
-    "staging": 8,
+    "staging": 9,
     "review": 0
   },
   "mostDependedOn": [
@@ -116,6 +116,24 @@
       "waitingFor": []
     },
     {
+      "number": 76312,
+      "title": "realize the Weyl action on dual cocharacters by conjugation",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76312",
+      "head": "7dc01fd9a554a9e9f69cbf1200348fb77717c0df",
+      "selfTested": {
+        "head": "7dc01fd9a554a9e9f69cbf1200348fb77717c0df",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76312#issuecomment-8231081273"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "7dc01fd9a554a9e9f69cbf1200348fb77717c0df"
+      },
+      "status": "staging",
+      "dependentDrafts": 11,
+      "waitingFor": []
+    },
+    {
       "number": 76331,
       "title": "Lie models of the local group and its maximal compact subgroup at infinity",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76331",
@@ -188,29 +206,38 @@
       "waitingFor": []
     },
     {
-      "number": 76312,
-      "title": "realize the Weyl action on dual cocharacters by conjugation",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76312",
-      "head": "7dc01fd9a554a9e9f69cbf1200348fb77717c0df",
+      "number": 66963,
+      "title": "intertwiners and changes of reference for restricted tensor products",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/66963",
+      "head": "488cec295449987ed4dd20a2ed5184a17398fc9a",
       "selfTested": {
-        "head": "7dc01fd9a554a9e9f69cbf1200348fb77717c0df",
+        "head": "488cec295449987ed4dd20a2ed5184a17398fc9a",
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76312#issuecomment-8231081273"
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/66963#issuecomment-8238027129"
       },
       "localCI": {
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "7dc01fd9a554a9e9f69cbf1200348fb77717c0df"
+        "head": "488cec295449987ed4dd20a2ed5184a17398fc9a"
       },
       "status": "approved",
-      "dependentDrafts": 11,
+      "dependentDrafts": 7,
+      "waitingFor": []
+    },
+    {
+      "number": 70280,
+      "title": "transport characters of conjugate diagonalizable subgroups",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/70280",
+      "head": "b481004e0edebbb480161afd025d3b66c2000e90",
+      "status": "pending",
+      "dependentDrafts": 5,
       "waitingFor": []
     },
     {
       "number": 73843,
       "title": "the valuation cocharacter of an unramified torus",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
-      "head": "7c37f45f06eb4c0099edbaa9f86f0e7a062c3a53",
-      "status": "conflict",
+      "head": "0c53b8a1b88c7770fe2ac8f70e8733742264d3c2",
+      "status": "pending",
       "dependentDrafts": 4,
       "waitingFor": []
     },
@@ -239,15 +266,15 @@
       "number": 76705,
       "title": "Realize the absolute based root datum and its Galois action",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76705",
-      "head": "f490b5df5303bd6b616ac7f5f454d6b66cdd12de",
+      "head": "0f53629645c77469a8eb460269120c4509217dd5",
       "selfTested": {
-        "head": "f490b5df5303bd6b616ac7f5f454d6b66cdd12de",
+        "head": "0f53629645c77469a8eb460269120c4509217dd5",
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76705#issuecomment-8247329230"
       },
       "localCI": {
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "f490b5df5303bd6b616ac7f5f454d6b66cdd12de"
+        "head": "0f53629645c77469a8eb460269120c4509217dd5"
       },
       "status": "revision",
       "dependentDrafts": 18,
@@ -257,15 +284,15 @@
       "number": 67937,
       "title": "differentiate the character lattice of a split torus",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/67937",
-      "head": "bc40aa5305f9c740f698da455c0eeb27bc994e21",
+      "head": "5178e3fdec1fde55a4b8c0e6bbd0ab6bf0be84b8",
       "selfTested": {
-        "head": "bc40aa5305f9c740f698da455c0eeb27bc994e21",
+        "head": "5178e3fdec1fde55a4b8c0e6bbd0ab6bf0be84b8",
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/67937#issuecomment-8238014695"
       },
       "localCI": {
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "bc40aa5305f9c740f698da455c0eeb27bc994e21"
+        "head": "5178e3fdec1fde55a4b8c0e6bbd0ab6bf0be84b8"
       },
       "status": "revision",
       "dependentDrafts": 9,
@@ -275,15 +302,15 @@
       "number": 76389,
       "title": "test semilinear identities on points of a split maximal torus",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76389",
-      "head": "6986a61c53cea18945f127d0b57c4e4dcab4e1c0",
+      "head": "6e1199a39bd50aff7c44a003b08a2598bce2b800",
       "selfTested": {
-        "head": "6986a61c53cea18945f127d0b57c4e4dcab4e1c0",
+        "head": "6e1199a39bd50aff7c44a003b08a2598bce2b800",
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76389#issuecomment-8239555215"
       },
       "localCI": {
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "6986a61c53cea18945f127d0b57c4e4dcab4e1c0"
+        "head": "6e1199a39bd50aff7c44a003b08a2598bce2b800"
       },
       "status": "revision",
       "dependentDrafts": 8,
@@ -293,33 +320,15 @@
       "number": 76451,
       "title": "evaluate regular functions on differentiable families at an infinite place",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76451",
-      "head": "4149aec92c331f1543cb49eb218662329ec7bef3",
+      "head": "88370204f01a6368ad2000aae9fc81de3a337cfb",
       "selfTested": {
-        "head": "4149aec92c331f1543cb49eb218662329ec7bef3",
+        "head": "88370204f01a6368ad2000aae9fc81de3a337cfb",
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76451#issuecomment-8287489278"
       },
       "localCI": {
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "4149aec92c331f1543cb49eb218662329ec7bef3"
-      },
-      "status": "revision",
-      "dependentDrafts": 7,
-      "waitingFor": []
-    },
-    {
-      "number": 66963,
-      "title": "intertwiners and changes of reference for restricted tensor products",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/66963",
-      "head": "d3547e1ab2fed2a640bc5cb2094b0b96acf9e106",
-      "selfTested": {
-        "head": "d3547e1ab2fed2a640bc5cb2094b0b96acf9e106",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/66963#issuecomment-8238027129"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "d3547e1ab2fed2a640bc5cb2094b0b96acf9e106"
+        "head": "88370204f01a6368ad2000aae9fc81de3a337cfb"
       },
       "status": "revision",
       "dependentDrafts": 7,
@@ -329,15 +338,15 @@
       "number": 76436,
       "title": "characterize occurrence and compatibility of automorphic representations",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76436",
-      "head": "062d5b88bb233304ad5644b050c4f93cc32b1da2",
+      "head": "c28a0a3752ec94ce7cfdd22daa0441757a6fe3af",
       "selfTested": {
-        "head": "062d5b88bb233304ad5644b050c4f93cc32b1da2",
-        "base": "9a5cc9ccf8e5dc29d6fd1e212de824ac8db53632",
+        "head": "c28a0a3752ec94ce7cfdd22daa0441757a6fe3af",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76436#issuecomment-8243369403"
       },
       "localCI": {
-        "base": "9a5cc9ccf8e5dc29d6fd1e212de824ac8db53632",
-        "head": "062d5b88bb233304ad5644b050c4f93cc32b1da2"
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "c28a0a3752ec94ce7cfdd22daa0441757a6fe3af"
       },
       "status": "revision",
       "dependentDrafts": 6,
@@ -347,27 +356,18 @@
       "number": 76888,
       "title": "deduce irreducibility and admissibility of the factors of a joint external tensor product",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76888",
-      "head": "1339f6b121043bab3ad53db34a1610d90ce8db88",
+      "head": "d572d1a4da12f8edb6edd81293faedbc9443391f",
       "selfTested": {
-        "head": "1339f6b121043bab3ad53db34a1610d90ce8db88",
+        "head": "d572d1a4da12f8edb6edd81293faedbc9443391f",
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76888#issuecomment-8266098859"
       },
       "localCI": {
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "1339f6b121043bab3ad53db34a1610d90ce8db88"
+        "head": "d572d1a4da12f8edb6edd81293faedbc9443391f"
       },
       "status": "revision",
       "dependentDrafts": 6,
-      "waitingFor": []
-    },
-    {
-      "number": 70280,
-      "title": "transport characters of conjugate diagonalizable subgroups",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/70280",
-      "head": "62fcb211c626adee9020da9453e7de286fccad4b",
-      "status": "revision",
-      "dependentDrafts": 5,
       "waitingFor": []
     },
     {
@@ -698,23 +698,6 @@
       "outstandingDependencies": 3
     },
     {
-      "name": "ParameterTest",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "ParameterTest",
-          "section": "5.1",
-          "description": "Faithful linear tests and finite models for a Galois section",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/LinearTest.lean"
-        }
-      ],
-      "waitingFor": [
-        "LinearLift",
-        "DualGroup"
-      ],
-      "outstandingDependencies": 4
-    },
-    {
       "name": "GeometricTorus",
       "status": "draft",
       "modules": [
@@ -729,6 +712,23 @@
         "GeometricBorel",
         76389,
         76312
+      ],
+      "outstandingDependencies": 4
+    },
+    {
+      "name": "ParameterTest",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "ParameterTest",
+          "section": "5.1",
+          "description": "Faithful linear tests and finite models for a Galois section",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/LinearTest.lean"
+        }
+      ],
+      "waitingFor": [
+        "LinearLift",
+        "DualGroup"
       ],
       "outstandingDependencies": 4
     },
@@ -1817,7 +1817,7 @@
     "total": 32,
     "merged": 12,
     "open": 20,
-    "staging": 6
+    "staging": 7
   },
   "trackerScope": "reciprocity",
   "roadmaps": [
