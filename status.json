@@ -3,7 +3,7 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2027-01-02T04:25:26Z",
+  "generatedAt": "2027-01-02T04:45:53Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -260,6 +260,18 @@
       "waitingFor": []
     },
     {
+      "number": 72155,
+      "title": "choose maximal tori at infinity and count both embedding labels",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/72155",
+      "head": "f8b373ee7ba2ef41230875f5f3b01bebe4f37a8e",
+      "status": "conflict",
+      "dependentDrafts": 9,
+      "waitingFor": [
+        72374,
+        67937
+      ]
+    },
+    {
       "number": 76705,
       "title": "Realize the absolute based root datum and its Galois action",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76705",
@@ -273,21 +285,9 @@
         "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
         "head": "c9128c281f46823fd4c37a031e22b68c9f76e1f5"
       },
-      "status": "pending",
+      "status": "revision",
       "dependentDrafts": 18,
       "waitingFor": []
-    },
-    {
-      "number": 72155,
-      "title": "choose maximal tori at infinity and count both embedding labels",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/72155",
-      "head": "f8b373ee7ba2ef41230875f5f3b01bebe4f37a8e",
-      "status": "conflict",
-      "dependentDrafts": 9,
-      "waitingFor": [
-        72374,
-        67937
-      ]
     },
     {
       "number": 67937,
@@ -311,15 +311,15 @@
       "number": 76389,
       "title": "test semilinear identities on points of a split maximal torus",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76389",
-      "head": "92688e5c0d467409135ed1d31a41502a46cf91e1",
+      "head": "ba030dc7df96bd3daaa92e3f7b1b9eef82eba1c8",
       "selfTested": {
-        "head": "92688e5c0d467409135ed1d31a41502a46cf91e1",
+        "head": "ba030dc7df96bd3daaa92e3f7b1b9eef82eba1c8",
         "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76389#issuecomment-8239555215"
       },
       "localCI": {
         "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
-        "head": "92688e5c0d467409135ed1d31a41502a46cf91e1"
+        "head": "ba030dc7df96bd3daaa92e3f7b1b9eef82eba1c8"
       },
       "status": "revision",
       "dependentDrafts": 8,
