@@ -3,7 +3,7 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2027-01-02T10:07:17Z",
+  "generatedAt": "2027-01-02T10:34:02Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -29,15 +29,9 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [
-      76900,
-      78590
-    ],
-    "workerScope": [
-      76900,
-      78590
-    ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 76900,78590 --dry-run",
+    "reviewCandidates": [],
+    "workerScope": [],
+    "dryRun": null,
     "scope": "reciprocity"
   },
   "counts": {
@@ -46,7 +40,7 @@
     "drafted": 27,
     "draftFiles": 35,
     "staging": 16,
-    "review": 2
+    "review": 0
   },
   "mostDependedOn": [
     {
@@ -67,42 +61,6 @@
     }
   ],
   "open": [
-    {
-      "number": 76900,
-      "title": "the positive square root of the absolute adjoint determinant",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76900",
-      "head": "dcc13611f556b4d1d6a91426d1c947ad5fd527fb",
-      "selfTested": {
-        "head": "dcc13611f556b4d1d6a91426d1c947ad5fd527fb",
-        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76900#issuecomment-8294952258"
-      },
-      "localCI": {
-        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "head": "dcc13611f556b4d1d6a91426d1c947ad5fd527fb"
-      },
-      "status": "review",
-      "dependentDrafts": 4,
-      "waitingFor": []
-    },
-    {
-      "number": 78590,
-      "title": "Define labelled Hodge–Tate spaces and transport them in matrix coordinates",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/78590",
-      "head": "bcb3bde45885ecc698b9c6c672594d8ffc3fb968",
-      "selfTested": {
-        "head": "bcb3bde45885ecc698b9c6c672594d8ffc3fb968",
-        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/78590#issuecomment-8297207739"
-      },
-      "localCI": {
-        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "head": "bcb3bde45885ecc698b9c6c672594d8ffc3fb968"
-      },
-      "status": "review",
-      "dependentDrafts": 4,
-      "waitingFor": []
-    },
     {
       "number": 72374,
       "title": "evaluate sums and products over the embeddings at an infinite place",
@@ -392,18 +350,18 @@
       "waitingFor": []
     },
     {
-      "number": 69016,
-      "title": "positive values and signs of central cocharacters",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/69016",
-      "head": "0a2570030c84b7fb57ef810c09afbbe0946c779c",
+      "number": 74331,
+      "title": "essentially square-integrable globalizations of compact-finite modules",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/74331",
+      "head": "8317244dc540356942340828d90d811ffa58c148",
       "selfTested": {
-        "head": "0a2570030c84b7fb57ef810c09afbbe0946c779c",
+        "head": "8317244dc540356942340828d90d811ffa58c148",
         "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/69016#issuecomment-8297968234"
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/74331#issuecomment-8295440019"
       },
       "localCI": {
         "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "head": "0a2570030c84b7fb57ef810c09afbbe0946c779c"
+        "head": "8317244dc540356942340828d90d811ffa58c148"
       },
       "status": "pending",
       "dependentDrafts": 3,
@@ -471,18 +429,54 @@
       "waitingFor": []
     },
     {
-      "number": 74331,
-      "title": "essentially square-integrable globalizations of compact-finite modules",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/74331",
-      "head": "94fafb845b0ececb5ebb27e68edad26266887e29",
+      "number": 76900,
+      "title": "the positive square root of the absolute adjoint determinant",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76900",
+      "head": "dcc13611f556b4d1d6a91426d1c947ad5fd527fb",
       "selfTested": {
-        "head": "94fafb845b0ececb5ebb27e68edad26266887e29",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/74331#issuecomment-8295440019"
+        "head": "dcc13611f556b4d1d6a91426d1c947ad5fd527fb",
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76900#issuecomment-8294952258"
       },
       "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "94fafb845b0ececb5ebb27e68edad26266887e29"
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "head": "dcc13611f556b4d1d6a91426d1c947ad5fd527fb"
+      },
+      "status": "revision",
+      "dependentDrafts": 4,
+      "waitingFor": []
+    },
+    {
+      "number": 78590,
+      "title": "Define labelled Hodge–Tate spaces and transport them in matrix coordinates",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/78590",
+      "head": "bcb3bde45885ecc698b9c6c672594d8ffc3fb968",
+      "selfTested": {
+        "head": "bcb3bde45885ecc698b9c6c672594d8ffc3fb968",
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/78590#issuecomment-8297207739"
+      },
+      "localCI": {
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "head": "bcb3bde45885ecc698b9c6c672594d8ffc3fb968"
+      },
+      "status": "revision",
+      "dependentDrafts": 4,
+      "waitingFor": []
+    },
+    {
+      "number": 69016,
+      "title": "positive values and signs of central cocharacters",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/69016",
+      "head": "0a2570030c84b7fb57ef810c09afbbe0946c779c",
+      "selfTested": {
+        "head": "0a2570030c84b7fb57ef810c09afbbe0946c779c",
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/69016#issuecomment-8297968234"
+      },
+      "localCI": {
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "head": "0a2570030c84b7fb57ef810c09afbbe0946c779c"
       },
       "status": "revision",
       "dependentDrafts": 3,
@@ -1814,10 +1808,7 @@
       "contribution": {
         "kind": "review",
         "policy": "All the code is written. We need reviewers of existing Tau Ceti PRs. Do not start new implementations.",
-        "workerScope": [
-          76900,
-          78590
-        ],
+        "workerScope": [],
         "guide": "https://kbuzzard.github.io/TauCeti/#worker"
       },
       "statement": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/LanglandsConjectures/LAlgebraicReciprocity.lean#L25-L30"
