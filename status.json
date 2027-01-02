@@ -3,7 +3,7 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2027-01-02T02:25:58Z",
+  "generatedAt": "2027-01-02T02:54:02Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -30,21 +30,25 @@
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
     "reviewCandidates": [
+      77428,
+      78590,
       78241
     ],
     "workerScope": [
+      77428,
+      78590,
       78241
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 78241 --dry-run",
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 77428,78590,78241 --dry-run",
     "scope": "reciprocity"
   },
   "counts": {
     "merged": 87,
-    "open": 26,
-    "drafted": 30,
-    "draftFiles": 38,
+    "open": 27,
+    "drafted": 29,
+    "draftFiles": 37,
     "staging": 10,
-    "review": 1
+    "review": 3
   },
   "mostDependedOn": [
     {
@@ -65,6 +69,42 @@
     }
   ],
   "open": [
+    {
+      "number": 77428,
+      "title": "choose Borel representatives for the unramified Satake test",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/77428",
+      "head": "44df4332e7cc96416b73f4f7d9f662e65edefedb",
+      "selfTested": {
+        "head": "44df4332e7cc96416b73f4f7d9f662e65edefedb",
+        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/77428#issuecomment-8287787278"
+      },
+      "localCI": {
+        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
+        "head": "44df4332e7cc96416b73f4f7d9f662e65edefedb"
+      },
+      "status": "review",
+      "dependentDrafts": 4,
+      "waitingFor": []
+    },
+    {
+      "number": 78590,
+      "title": "Define labelled Hodge–Tate spaces and transport them in matrix coordinates",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/78590",
+      "head": "d45082f9cbc7a67646f3877fa05f756ad6a30f2a",
+      "selfTested": {
+        "head": "d45082f9cbc7a67646f3877fa05f756ad6a30f2a",
+        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/78590#issuecomment-8297207739"
+      },
+      "localCI": {
+        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
+        "head": "d45082f9cbc7a67646f3877fa05f756ad6a30f2a"
+      },
+      "status": "review",
+      "dependentDrafts": 4,
+      "waitingFor": []
+    },
     {
       "number": 78241,
       "title": "Normalize real parabolic induction by the adjoint determinant on the unipotent radical",
@@ -356,15 +396,15 @@
       "number": 76436,
       "title": "characterize occurrence and compatibility of automorphic representations",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76436",
-      "head": "c28a0a3752ec94ce7cfdd22daa0441757a6fe3af",
+      "head": "b6dc3bf4bfbb9f9ff10997feae35344e58664239",
       "selfTested": {
-        "head": "c28a0a3752ec94ce7cfdd22daa0441757a6fe3af",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "b6dc3bf4bfbb9f9ff10997feae35344e58664239",
+        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76436#issuecomment-8243369403"
       },
       "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "c28a0a3752ec94ce7cfdd22daa0441757a6fe3af"
+        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
+        "head": "b6dc3bf4bfbb9f9ff10997feae35344e58664239"
       },
       "status": "revision",
       "dependentDrafts": 6,
@@ -419,24 +459,6 @@
       "localCI": {
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
         "head": "8d7476b39ec5822473b668b2af3c82095e3c7e39"
-      },
-      "status": "revision",
-      "dependentDrafts": 4,
-      "waitingFor": []
-    },
-    {
-      "number": 77428,
-      "title": "choose Borel representatives for the unramified Satake test",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/77428",
-      "head": "584c0d88a0e4768e53ac173eb4466015437b8b56",
-      "selfTested": {
-        "head": "584c0d88a0e4768e53ac173eb4466015437b8b56",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/77428#issuecomment-8287787278"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "584c0d88a0e4768e53ac173eb4466015437b8b56"
       },
       "status": "revision",
       "dependentDrafts": 4,
@@ -516,20 +538,6 @@
     }
   ],
   "drafts": [
-    {
-      "name": "FramedLabelledWeight",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "FramedLabelledWeight",
-          "section": "5.2",
-          "description": "Define labelled Hodge–Tate spaces and transport them in matrix coordinates",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/NumberTheory/GaloisRepresentation/LabelledHodgeTate.lean"
-        }
-      ],
-      "waitingFor": [],
-      "outstandingDependencies": 0
-    },
     {
       "name": "LinearLift",
       "status": "draft",
@@ -901,7 +909,7 @@
       ],
       "waitingFor": [
         "ParameterTest",
-        "FramedLabelledWeight",
+        78590,
         "DualCocharacter"
       ],
       "outstandingDependencies": 9
@@ -1845,9 +1853,9 @@
     }
   ],
   "selfTested": {
-    "total": 36,
+    "total": 37,
     "merged": 12,
-    "open": 24,
+    "open": 25,
     "staging": 10
   },
   "trackerScope": "reciprocity",
@@ -1869,6 +1877,8 @@
         "kind": "review",
         "policy": "All the code is written. We need reviewers of existing Tau Ceti PRs. Do not start new implementations.",
         "workerScope": [
+          77428,
+          78590,
           78241
         ],
         "guide": "https://kbuzzard.github.io/TauCeti/#worker"
