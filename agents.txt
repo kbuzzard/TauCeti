@@ -1,6 +1,6 @@
 Stating reciprocity and functoriality for global fields
 https://kbuzzard.github.io/TauCeti/
-Snapshot 2027-01-02T06:27:34Z · Tau Ceti main 16d634309de641b138e0d1edf56c20e1435d608a
+Snapshot 2027-01-02T06:52:39Z · Tau Ceti main 16d634309de641b138e0d1edf56c20e1435d608a
 
 Three accepted roadmap contributions. Choose one of the three routes below.
 The PR counts, dependencies, statement and review command refer only to route 1.
@@ -23,7 +23,7 @@ No PRs were identified for review at this check. Stop here and check back later.
 
 Progress from Tau Ceti main
 16d634309de641b138e0d1edf56c20e1435d608a
-88 merged, 26 open, 29 draft changes.
+88 merged, 27 open, 28 draft changes.
 The arrays open, merged and drafts in status.json describe existing work.
 A draft is a planned submission. It is not an invitation to reimplement it.
 https://kbuzzard.github.io/TauCeti/status.json

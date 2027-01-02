@@ -3,7 +3,7 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2027-01-02T06:27:34Z",
+  "generatedAt": "2027-01-02T06:52:39Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -36,10 +36,10 @@
   },
   "counts": {
     "merged": 88,
-    "open": 26,
-    "drafted": 29,
-    "draftFiles": 37,
-    "staging": 11,
+    "open": 27,
+    "drafted": 28,
+    "draftFiles": 36,
+    "staging": 12,
     "review": 0
   },
   "mostDependedOn": [
@@ -188,6 +188,24 @@
       "waitingFor": []
     },
     {
+      "number": 76436,
+      "title": "characterize occurrence and compatibility of automorphic representations",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76436",
+      "head": "12266c79ed044383468c411be9e95fa2183d7f0a",
+      "selfTested": {
+        "head": "12266c79ed044383468c411be9e95fa2183d7f0a",
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76436#issuecomment-8243369403"
+      },
+      "localCI": {
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "head": "12266c79ed044383468c411be9e95fa2183d7f0a"
+      },
+      "status": "staging",
+      "dependentDrafts": 6,
+      "waitingFor": []
+    },
+    {
       "number": 76562,
       "title": "identify the pair of a finite product of real Lie groups",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76562",
@@ -260,53 +278,12 @@
       "waitingFor": []
     },
     {
-      "number": 76436,
-      "title": "characterize occurrence and compatibility of automorphic representations",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76436",
-      "head": "12266c79ed044383468c411be9e95fa2183d7f0a",
-      "selfTested": {
-        "head": "12266c79ed044383468c411be9e95fa2183d7f0a",
-        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76436#issuecomment-8243369403"
-      },
-      "localCI": {
-        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "head": "12266c79ed044383468c411be9e95fa2183d7f0a"
-      },
-      "status": "pending",
-      "dependentDrafts": 6,
-      "waitingFor": []
-    },
-    {
-      "number": 73843,
-      "title": "the valuation cocharacter of an unramified torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
-      "head": "befe40bc922d71bd64a8dab6983af8c91ae8b11e",
-      "selfTested": {
-        "head": "befe40bc922d71bd64a8dab6983af8c91ae8b11e",
-        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/73843#issuecomment-8294870366"
-      },
-      "localCI": {
-        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "head": "befe40bc922d71bd64a8dab6983af8c91ae8b11e"
-      },
-      "status": "pending",
-      "dependentDrafts": 4,
-      "waitingFor": []
-    },
-    {
-      "number": 76705,
-      "title": "Realize the absolute based root datum and its Galois action",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76705",
-      "head": "80595c60d07c19cd8ed1c523bdd7230eb464b79d",
-      "selfTested": {
-        "head": "80595c60d07c19cd8ed1c523bdd7230eb464b79d",
-        "base": "a58a4a259a197ec4a0170aa264c9189aa292ad9c",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76705#issuecomment-8247329230"
-      },
-      "status": "conflict",
-      "dependentDrafts": 18,
+      "number": 78703,
+      "title": "Test continuous lifts of a fixed homomorphism in a faithful representation",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/78703",
+      "head": "88286f3d0d710b15fa2117c69a42d847318386e1",
+      "status": "queued",
+      "dependentDrafts": 5,
       "waitingFor": []
     },
     {
@@ -349,6 +326,24 @@
       "waitingFor": []
     },
     {
+      "number": 76705,
+      "title": "Realize the absolute based root datum and its Galois action",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76705",
+      "head": "dd702c75dd9facffecc60ad89b8aa5faf84fe5b6",
+      "selfTested": {
+        "head": "dd702c75dd9facffecc60ad89b8aa5faf84fe5b6",
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76705#issuecomment-8247329230"
+      },
+      "localCI": {
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "head": "dd702c75dd9facffecc60ad89b8aa5faf84fe5b6"
+      },
+      "status": "revision",
+      "dependentDrafts": 18,
+      "waitingFor": []
+    },
+    {
       "number": 76888,
       "title": "deduce irreducibility and admissibility of the factors of a joint external tensor product",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76888",
@@ -364,6 +359,24 @@
       },
       "status": "revision",
       "dependentDrafts": 6,
+      "waitingFor": []
+    },
+    {
+      "number": 73843,
+      "title": "the valuation cocharacter of an unramified torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
+      "head": "befe40bc922d71bd64a8dab6983af8c91ae8b11e",
+      "selfTested": {
+        "head": "befe40bc922d71bd64a8dab6983af8c91ae8b11e",
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/73843#issuecomment-8294870366"
+      },
+      "localCI": {
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "head": "befe40bc922d71bd64a8dab6983af8c91ae8b11e"
+      },
+      "status": "revision",
+      "dependentDrafts": 4,
       "waitingFor": []
     },
     {
@@ -512,20 +525,6 @@
     }
   ],
   "drafts": [
-    {
-      "name": "LinearLift",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "LinearLift",
-          "section": "5.1",
-          "description": "Detect lifts and their conjugacy classes by a faithful matrix representation",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/Algebra/AlgebraicGroup/ConstantGroup/SemidirectProduct/Lift.lean"
-        }
-      ],
-      "waitingFor": [],
-      "outstandingDependencies": 0
-    },
     {
       "name": "UnramifiedAtPoint",
       "status": "draft",
@@ -683,7 +682,7 @@
         }
       ],
       "waitingFor": [
-        "LinearLift",
+        78703,
         "DualGroup"
       ],
       "outstandingDependencies": 3
@@ -1837,7 +1836,7 @@
     "total": 38,
     "merged": 13,
     "open": 25,
-    "staging": 11
+    "staging": 12
   },
   "trackerScope": "reciprocity",
   "roadmaps": [
