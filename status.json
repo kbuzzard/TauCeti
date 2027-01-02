@@ -3,7 +3,7 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2027-01-01T23:58:44Z",
+  "generatedAt": "2027-01-02T00:34:00Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -29,9 +29,13 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [],
-    "workerScope": [],
-    "dryRun": null,
+    "reviewCandidates": [
+      70280
+    ],
+    "workerScope": [
+      70280
+    ],
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 70280 --dry-run",
     "scope": "reciprocity"
   },
   "counts": {
@@ -39,8 +43,8 @@
     "open": 28,
     "drafted": 30,
     "draftFiles": 38,
-    "staging": 9,
-    "review": 0
+    "staging": 11,
+    "review": 1
   },
   "mostDependedOn": [
     {
@@ -61,6 +65,24 @@
     }
   ],
   "open": [
+    {
+      "number": 70280,
+      "title": "transport characters of conjugate diagonalizable subgroups",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/70280",
+      "head": "b481004e0edebbb480161afd025d3b66c2000e90",
+      "selfTested": {
+        "head": "b481004e0edebbb480161afd025d3b66c2000e90",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/70280#issuecomment-8294687563"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "b481004e0edebbb480161afd025d3b66c2000e90"
+      },
+      "status": "review",
+      "dependentDrafts": 5,
+      "waitingFor": []
+    },
     {
       "number": 67893,
       "title": "continuous sections of semidirect products up to conjugacy",
@@ -152,6 +174,24 @@
       "waitingFor": []
     },
     {
+      "number": 66963,
+      "title": "intertwiners and changes of reference for restricted tensor products",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/66963",
+      "head": "488cec295449987ed4dd20a2ed5184a17398fc9a",
+      "selfTested": {
+        "head": "488cec295449987ed4dd20a2ed5184a17398fc9a",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/66963#issuecomment-8238027129"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "488cec295449987ed4dd20a2ed5184a17398fc9a"
+      },
+      "status": "staging",
+      "dependentDrafts": 7,
+      "waitingFor": []
+    },
+    {
       "number": 70140,
       "title": "extend cocharacter conjugacy classes along a scalar algebra",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/70140",
@@ -206,30 +246,39 @@
       "waitingFor": []
     },
     {
-      "number": 66963,
-      "title": "intertwiners and changes of reference for restricted tensor products",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/66963",
-      "head": "488cec295449987ed4dd20a2ed5184a17398fc9a",
+      "number": 73180,
+      "title": "transport maximal tori subject to a condition on points",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/73180",
+      "head": "c64d0d9cfd6bd0f384eee3d3fc6618d7abdd4731",
       "selfTested": {
-        "head": "488cec295449987ed4dd20a2ed5184a17398fc9a",
+        "head": "c64d0d9cfd6bd0f384eee3d3fc6618d7abdd4731",
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/66963#issuecomment-8238027129"
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/73180#issuecomment-8288461848"
       },
       "localCI": {
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "488cec295449987ed4dd20a2ed5184a17398fc9a"
+        "head": "c64d0d9cfd6bd0f384eee3d3fc6618d7abdd4731"
       },
-      "status": "approved",
-      "dependentDrafts": 7,
+      "status": "staging",
+      "dependentDrafts": 4,
       "waitingFor": []
     },
     {
-      "number": 70280,
-      "title": "transport characters of conjugate diagonalizable subgroups",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/70280",
-      "head": "b481004e0edebbb480161afd025d3b66c2000e90",
+      "number": 76389,
+      "title": "test semilinear identities on points of a split maximal torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76389",
+      "head": "7f5b0f60bb956b4822b44b5863b956808d32c315",
+      "selfTested": {
+        "head": "7f5b0f60bb956b4822b44b5863b956808d32c315",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76389#issuecomment-8239555215"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "7f5b0f60bb956b4822b44b5863b956808d32c315"
+      },
       "status": "pending",
-      "dependentDrafts": 5,
+      "dependentDrafts": 8,
       "waitingFor": []
     },
     {
@@ -239,6 +288,60 @@
       "head": "0c53b8a1b88c7770fe2ac8f70e8733742264d3c2",
       "status": "pending",
       "dependentDrafts": 4,
+      "waitingFor": []
+    },
+    {
+      "number": 76900,
+      "title": "the positive square root of the absolute adjoint determinant",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76900",
+      "head": "8d7476b39ec5822473b668b2af3c82095e3c7e39",
+      "status": "pending",
+      "dependentDrafts": 4,
+      "waitingFor": []
+    },
+    {
+      "number": 68195,
+      "title": "real radical characters and the action of central signs",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/68195",
+      "head": "713ac40d6063ac7650ff184b9da29c64bdd9d251",
+      "selfTested": {
+        "head": "713ac40d6063ac7650ff184b9da29c64bdd9d251",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/68195#issuecomment-8238021006"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "713ac40d6063ac7650ff184b9da29c64bdd9d251"
+      },
+      "status": "pending",
+      "dependentDrafts": 3,
+      "waitingFor": []
+    },
+    {
+      "number": 74331,
+      "title": "essentially square-integrable globalizations of compact-finite modules",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/74331",
+      "head": "94fafb845b0ececb5ebb27e68edad26266887e29",
+      "status": "pending",
+      "dependentDrafts": 3,
+      "waitingFor": []
+    },
+    {
+      "number": 78241,
+      "title": "Normalize real parabolic induction by the adjoint determinant on the unipotent radical",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/78241",
+      "head": "e6e5ae37c7784a0575715f76ea52c2ef2b8c8f10",
+      "selfTested": {
+        "head": "e6e5ae37c7784a0575715f76ea52c2ef2b8c8f10",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/78241#issuecomment-8286887393"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "e6e5ae37c7784a0575715f76ea52c2ef2b8c8f10"
+      },
+      "status": "pending",
+      "dependentDrafts": 2,
       "waitingFor": []
     },
     {
@@ -284,36 +387,18 @@
       "number": 67937,
       "title": "differentiate the character lattice of a split torus",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/67937",
-      "head": "5178e3fdec1fde55a4b8c0e6bbd0ab6bf0be84b8",
+      "head": "3d702d3d102570e3485e3d322c68881bccd48481",
       "selfTested": {
-        "head": "5178e3fdec1fde55a4b8c0e6bbd0ab6bf0be84b8",
+        "head": "3d702d3d102570e3485e3d322c68881bccd48481",
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/67937#issuecomment-8238014695"
       },
       "localCI": {
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "5178e3fdec1fde55a4b8c0e6bbd0ab6bf0be84b8"
+        "head": "3d702d3d102570e3485e3d322c68881bccd48481"
       },
       "status": "revision",
       "dependentDrafts": 9,
-      "waitingFor": []
-    },
-    {
-      "number": 76389,
-      "title": "test semilinear identities on points of a split maximal torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76389",
-      "head": "6e1199a39bd50aff7c44a003b08a2598bce2b800",
-      "selfTested": {
-        "head": "6e1199a39bd50aff7c44a003b08a2598bce2b800",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76389#issuecomment-8239555215"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "6e1199a39bd50aff7c44a003b08a2598bce2b800"
-      },
-      "status": "revision",
-      "dependentDrafts": 8,
       "waitingFor": []
     },
     {
@@ -356,108 +441,36 @@
       "number": 76888,
       "title": "deduce irreducibility and admissibility of the factors of a joint external tensor product",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76888",
-      "head": "d572d1a4da12f8edb6edd81293faedbc9443391f",
+      "head": "6d32dd7279922d7a68548e5fb45d3e411ddf39ae",
       "selfTested": {
-        "head": "d572d1a4da12f8edb6edd81293faedbc9443391f",
+        "head": "6d32dd7279922d7a68548e5fb45d3e411ddf39ae",
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76888#issuecomment-8266098859"
       },
       "localCI": {
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "d572d1a4da12f8edb6edd81293faedbc9443391f"
+        "head": "6d32dd7279922d7a68548e5fb45d3e411ddf39ae"
       },
       "status": "revision",
       "dependentDrafts": 6,
       "waitingFor": []
     },
     {
-      "number": 73180,
-      "title": "transport maximal tori subject to a condition on points",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/73180",
-      "head": "fa2aa18282674787454ce58893a162718e5d6014",
-      "selfTested": {
-        "head": "fa2aa18282674787454ce58893a162718e5d6014",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/73180#issuecomment-8288461848"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "fa2aa18282674787454ce58893a162718e5d6014"
-      },
-      "status": "revision",
-      "dependentDrafts": 4,
-      "waitingFor": []
-    },
-    {
-      "number": 76900,
-      "title": "the positive square root of the absolute adjoint determinant",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76900",
-      "head": "45b25be771744d69a2d07e586e30d23ecd22454f",
-      "status": "revision",
-      "dependentDrafts": 4,
-      "waitingFor": []
-    },
-    {
       "number": 77428,
       "title": "choose Borel representatives for the unramified Satake test",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/77428",
-      "head": "abc1388d4748da8c345be2beb6639d9bfe9d4ac3",
+      "head": "e4d85843100ba258ee1714316e59b391c807f51a",
       "selfTested": {
-        "head": "abc1388d4748da8c345be2beb6639d9bfe9d4ac3",
+        "head": "e4d85843100ba258ee1714316e59b391c807f51a",
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/77428#issuecomment-8287787278"
       },
       "localCI": {
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "abc1388d4748da8c345be2beb6639d9bfe9d4ac3"
+        "head": "e4d85843100ba258ee1714316e59b391c807f51a"
       },
       "status": "revision",
       "dependentDrafts": 4,
-      "waitingFor": []
-    },
-    {
-      "number": 68195,
-      "title": "real radical characters and the action of central signs",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/68195",
-      "head": "45b8bdcb479d53c782d78c68c269aad90c6089ab",
-      "selfTested": {
-        "head": "45b8bdcb479d53c782d78c68c269aad90c6089ab",
-        "base": "13666476219fa64669236471f7eee9801bf018c9",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/68195#issuecomment-8238021006"
-      },
-      "localCI": {
-        "base": "13666476219fa64669236471f7eee9801bf018c9",
-        "head": "45b8bdcb479d53c782d78c68c269aad90c6089ab"
-      },
-      "status": "revision",
-      "dependentDrafts": 3,
-      "waitingFor": []
-    },
-    {
-      "number": 74331,
-      "title": "essentially square-integrable globalizations of compact-finite modules",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/74331",
-      "head": "65b9eb323be3ca931b94d1df34e0ede4f9138eda",
-      "status": "revision",
-      "dependentDrafts": 3,
-      "waitingFor": []
-    },
-    {
-      "number": 78241,
-      "title": "Normalize real parabolic induction by the adjoint determinant on the unipotent radical",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/78241",
-      "head": "a6de2e729c36b91d7c6e5457b386732f84ba598e",
-      "selfTested": {
-        "head": "a6de2e729c36b91d7c6e5457b386732f84ba598e",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/78241#issuecomment-8286887393"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "a6de2e729c36b91d7c6e5457b386732f84ba598e"
-      },
-      "status": "revision",
-      "dependentDrafts": 2,
       "waitingFor": []
     },
     {
@@ -537,6 +550,22 @@
       "outstandingDependencies": 1
     },
     {
+      "name": "RestrictedIrreducible",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "RestrictedIrreducible",
+          "section": "2.1",
+          "description": "Irreducibility at every place",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Tensor/Restricted/IrreducibleFactors.lean"
+        }
+      ],
+      "waitingFor": [
+        66963
+      ],
+      "outstandingDependencies": 1
+    },
+    {
       "name": "UnramifiedAtPoint",
       "status": "draft",
       "modules": [
@@ -565,22 +594,6 @@
       ],
       "waitingFor": [
         76705
-      ],
-      "outstandingDependencies": 1
-    },
-    {
-      "name": "RestrictedIrreducible",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "RestrictedIrreducible",
-          "section": "2.1",
-          "description": "Irreducibility at every place",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Tensor/Restricted/IrreducibleFactors.lean"
-        }
-      ],
-      "waitingFor": [
-        66963
       ],
       "outstandingDependencies": 1
     },
@@ -1814,10 +1827,10 @@
     }
   ],
   "selfTested": {
-    "total": 32,
+    "total": 33,
     "merged": 12,
-    "open": 20,
-    "staging": 7
+    "open": 21,
+    "staging": 9
   },
   "trackerScope": "reciprocity",
   "roadmaps": [
@@ -1837,7 +1850,9 @@
       "contribution": {
         "kind": "review",
         "policy": "All the code is written. We need reviewers of existing Tau Ceti PRs. Do not start new implementations.",
-        "workerScope": [],
+        "workerScope": [
+          70280
+        ],
         "guide": "https://kbuzzard.github.io/TauCeti/#worker"
       },
       "statement": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/LanglandsConjectures/LAlgebraicReciprocity.lean#L25-L30"
