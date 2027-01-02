@@ -3,7 +3,7 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2027-01-02T08:50:46Z",
+  "generatedAt": "2027-01-02T09:09:54Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -29,13 +29,9 @@
     "newAssignments": [],
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
-    "reviewCandidates": [
-      78703
-    ],
-    "workerScope": [
-      78703
-    ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 78703 --dry-run",
+    "reviewCandidates": [],
+    "workerScope": [],
+    "dryRun": null,
     "scope": "reciprocity"
   },
   "counts": {
@@ -43,8 +39,8 @@
     "open": 28,
     "drafted": 27,
     "draftFiles": 35,
-    "staging": 13,
-    "review": 1
+    "staging": 15,
+    "review": 0
   },
   "mostDependedOn": [
     {
@@ -65,24 +61,6 @@
     }
   ],
   "open": [
-    {
-      "number": 78703,
-      "title": "Test continuous lifts of a fixed homomorphism in a faithful representation",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/78703",
-      "head": "cdef1c845a9e8bd4c2f62292f31dc84a63a17a78",
-      "selfTested": {
-        "head": "cdef1c845a9e8bd4c2f62292f31dc84a63a17a78",
-        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/78703#issuecomment-8301361626"
-      },
-      "localCI": {
-        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "head": "cdef1c845a9e8bd4c2f62292f31dc84a63a17a78"
-      },
-      "status": "review",
-      "dependentDrafts": 5,
-      "waitingFor": []
-    },
     {
       "number": 72374,
       "title": "evaluate sums and products over the embeddings at an infinite place",
@@ -210,6 +188,24 @@
       "waitingFor": []
     },
     {
+      "number": 78703,
+      "title": "Test continuous lifts of a fixed homomorphism in a faithful representation",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/78703",
+      "head": "cdef1c845a9e8bd4c2f62292f31dc84a63a17a78",
+      "selfTested": {
+        "head": "cdef1c845a9e8bd4c2f62292f31dc84a63a17a78",
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/78703#issuecomment-8301361626"
+      },
+      "localCI": {
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "head": "cdef1c845a9e8bd4c2f62292f31dc84a63a17a78"
+      },
+      "status": "staging",
+      "dependentDrafts": 5,
+      "waitingFor": []
+    },
+    {
       "number": 76436,
       "title": "characterize occurrence and compatibility of automorphic representations",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76436",
@@ -240,6 +236,24 @@
       "localCI": {
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
         "head": "d07bdb2cb14001f9ca888cbef18cb1a52ce797cf"
+      },
+      "status": "staging",
+      "dependentDrafts": 6,
+      "waitingFor": []
+    },
+    {
+      "number": 76888,
+      "title": "deduce irreducibility and admissibility of the factors of a joint external tensor product",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76888",
+      "head": "71a60f81bb203b8b5dd471f3d06f469fb9429118",
+      "selfTested": {
+        "head": "71a60f81bb203b8b5dd471f3d06f469fb9429118",
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76888#issuecomment-8266098859"
+      },
+      "localCI": {
+        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
+        "head": "71a60f81bb203b8b5dd471f3d06f469fb9429118"
       },
       "status": "staging",
       "dependentDrafts": 6,
@@ -364,36 +378,18 @@
       "number": 76389,
       "title": "test semilinear identities on points of a split maximal torus",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/76389",
-      "head": "f5e964ef0cd56f5b413d844c8fdeb0aa2f66ad17",
+      "head": "4c257ec81420956dd3a42f88198da2dc8dce10e9",
       "selfTested": {
-        "head": "f5e964ef0cd56f5b413d844c8fdeb0aa2f66ad17",
+        "head": "4c257ec81420956dd3a42f88198da2dc8dce10e9",
         "base": "16d634309de641b138e0d1edf56c20e1435d608a",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76389#issuecomment-8239555215"
       },
       "localCI": {
         "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "head": "f5e964ef0cd56f5b413d844c8fdeb0aa2f66ad17"
+        "head": "4c257ec81420956dd3a42f88198da2dc8dce10e9"
       },
       "status": "revision",
       "dependentDrafts": 8,
-      "waitingFor": []
-    },
-    {
-      "number": 76888,
-      "title": "deduce irreducibility and admissibility of the factors of a joint external tensor product",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76888",
-      "head": "b87d3afaff7a4cc8b544ed5f38ad469460cc0542",
-      "selfTested": {
-        "head": "b87d3afaff7a4cc8b544ed5f38ad469460cc0542",
-        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76888#issuecomment-8266098859"
-      },
-      "localCI": {
-        "base": "16d634309de641b138e0d1edf56c20e1435d608a",
-        "head": "b87d3afaff7a4cc8b544ed5f38ad469460cc0542"
-      },
-      "status": "revision",
-      "dependentDrafts": 6,
       "waitingFor": []
     },
     {
@@ -692,6 +688,23 @@
       "outstandingDependencies": 2
     },
     {
+      "name": "ParameterTest",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "ParameterTest",
+          "section": "5.1",
+          "description": "Faithful linear tests and finite models for a Galois section",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/LinearTest.lean"
+        }
+      ],
+      "waitingFor": [
+        78703,
+        "DualGroup"
+      ],
+      "outstandingDependencies": 3
+    },
+    {
       "name": "SatakeParameter",
       "status": "draft",
       "modules": [
@@ -706,23 +719,6 @@
         77428,
         73843,
         76900
-      ],
-      "outstandingDependencies": 3
-    },
-    {
-      "name": "ParameterTest",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "ParameterTest",
-          "section": "5.1",
-          "description": "Faithful linear tests and finite models for a Galois section",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Langlands/LinearTest.lean"
-        }
-      ],
-      "waitingFor": [
-        78703,
-        "DualGroup"
       ],
       "outstandingDependencies": 3
     },
@@ -928,23 +924,6 @@
       "outstandingDependencies": 9
     },
     {
-      "name": "AbsoluteSatake",
-      "status": "draft",
-      "modules": [
-        {
-          "name": "AbsoluteSatake",
-          "section": "3.2",
-          "description": "Identify the local Borel pair and transport the Satake point",
-          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Satake/Absolute.lean"
-        }
-      ],
-      "waitingFor": [
-        "GeometricTorus",
-        "SatakeParameter"
-      ],
-      "outstandingDependencies": 9
-    },
-    {
       "name": "LocalAtPrime",
       "status": "draft",
       "modules": [
@@ -963,6 +942,23 @@
       ],
       "waitingFor": [
         "ParameterComparison"
+      ],
+      "outstandingDependencies": 9
+    },
+    {
+      "name": "AbsoluteSatake",
+      "status": "draft",
+      "modules": [
+        {
+          "name": "AbsoluteSatake",
+          "section": "3.2",
+          "description": "Identify the local Borel pair and transport the Satake point",
+          "source": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/TauCeti/RepresentationTheory/Satake/Absolute.lean"
+        }
+      ],
+      "waitingFor": [
+        "GeometricTorus",
+        "SatakeParameter"
       ],
       "outstandingDependencies": 9
     },
@@ -1792,7 +1788,7 @@
     "total": 27,
     "merged": 0,
     "open": 27,
-    "staging": 13
+    "staging": 15
   },
   "trackerScope": "reciprocity",
   "roadmaps": [
@@ -1812,9 +1808,7 @@
       "contribution": {
         "kind": "review",
         "policy": "All the code is written. We need reviewers of existing Tau Ceti PRs. Do not start new implementations.",
-        "workerScope": [
-          78703
-        ],
+        "workerScope": [],
         "guide": "https://kbuzzard.github.io/TauCeti/#worker"
       },
       "statement": "https://github.com/kbuzzard/TauCeti/blob/d4d6910f92a2dc11d538fb29153f672dd80020d0/LanglandsConjectures/LAlgebraicReciprocity.lean#L25-L30"
