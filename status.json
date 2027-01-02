@@ -3,7 +3,7 @@
   "project": "Stating reciprocity and functoriality for global fields",
   "reference": "Buzzard–Gee, Conjecture 3.2.1",
   "theorem": "LanglandsConjectures.LAlgebraicReciprocity",
-  "generatedAt": "2027-01-02T00:34:00Z",
+  "generatedAt": "2027-01-02T01:30:16Z",
   "site": "https://kbuzzard.github.io/TauCeti/",
   "paper": "https://arxiv.org/pdf/1009.0785#page=18",
   "roadmap": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/dd73d8e12cef498e77ae4a56b107ae70dd831067/TauCetiRoadmap/GaloisParametersForLAlgebraicRepresentations/README.md",
@@ -30,12 +30,12 @@
     "instructions": "https://kbuzzard.github.io/TauCeti/agents.txt",
     "workerForReviewTeamOnly": true,
     "reviewCandidates": [
-      70280
+      78241
     ],
     "workerScope": [
-      70280
+      78241
     ],
-    "dryRun": "tauceti work --github --no-forgejo --only review --pr 70280 --dry-run",
+    "dryRun": "tauceti work --github --no-forgejo --only review --pr 78241 --dry-run",
     "scope": "reciprocity"
   },
   "counts": {
@@ -66,21 +66,21 @@
   ],
   "open": [
     {
-      "number": 70280,
-      "title": "transport characters of conjugate diagonalizable subgroups",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/70280",
-      "head": "b481004e0edebbb480161afd025d3b66c2000e90",
+      "number": 78241,
+      "title": "Normalize real parabolic induction by the adjoint determinant on the unipotent radical",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/78241",
+      "head": "e6e5ae37c7784a0575715f76ea52c2ef2b8c8f10",
       "selfTested": {
-        "head": "b481004e0edebbb480161afd025d3b66c2000e90",
+        "head": "e6e5ae37c7784a0575715f76ea52c2ef2b8c8f10",
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/70280#issuecomment-8294687563"
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/78241#issuecomment-8286887393"
       },
       "localCI": {
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "b481004e0edebbb480161afd025d3b66c2000e90"
+        "head": "e6e5ae37c7784a0575715f76ea52c2ef2b8c8f10"
       },
       "status": "review",
-      "dependentDrafts": 5,
+      "dependentDrafts": 2,
       "waitingFor": []
     },
     {
@@ -264,93 +264,48 @@
       "waitingFor": []
     },
     {
-      "number": 76389,
-      "title": "test semilinear identities on points of a split maximal torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76389",
-      "head": "7f5b0f60bb956b4822b44b5863b956808d32c315",
+      "number": 70280,
+      "title": "transport characters of conjugate diagonalizable subgroups",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/70280",
+      "head": "b481004e0edebbb480161afd025d3b66c2000e90",
       "selfTested": {
-        "head": "7f5b0f60bb956b4822b44b5863b956808d32c315",
+        "head": "b481004e0edebbb480161afd025d3b66c2000e90",
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76389#issuecomment-8239555215"
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/70280#issuecomment-8294687563"
       },
       "localCI": {
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "7f5b0f60bb956b4822b44b5863b956808d32c315"
+        "head": "b481004e0edebbb480161afd025d3b66c2000e90"
       },
-      "status": "pending",
-      "dependentDrafts": 8,
-      "waitingFor": []
-    },
-    {
-      "number": 73843,
-      "title": "the valuation cocharacter of an unramified torus",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
-      "head": "0c53b8a1b88c7770fe2ac8f70e8733742264d3c2",
-      "status": "pending",
-      "dependentDrafts": 4,
-      "waitingFor": []
-    },
-    {
-      "number": 76900,
-      "title": "the positive square root of the absolute adjoint determinant",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76900",
-      "head": "8d7476b39ec5822473b668b2af3c82095e3c7e39",
-      "status": "pending",
-      "dependentDrafts": 4,
-      "waitingFor": []
-    },
-    {
-      "number": 68195,
-      "title": "real radical characters and the action of central signs",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/68195",
-      "head": "713ac40d6063ac7650ff184b9da29c64bdd9d251",
-      "selfTested": {
-        "head": "713ac40d6063ac7650ff184b9da29c64bdd9d251",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/68195#issuecomment-8238021006"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "713ac40d6063ac7650ff184b9da29c64bdd9d251"
-      },
-      "status": "pending",
-      "dependentDrafts": 3,
-      "waitingFor": []
-    },
-    {
-      "number": 74331,
-      "title": "essentially square-integrable globalizations of compact-finite modules",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/74331",
-      "head": "94fafb845b0ececb5ebb27e68edad26266887e29",
-      "status": "pending",
-      "dependentDrafts": 3,
-      "waitingFor": []
-    },
-    {
-      "number": 78241,
-      "title": "Normalize real parabolic induction by the adjoint determinant on the unipotent radical",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/78241",
-      "head": "e6e5ae37c7784a0575715f76ea52c2ef2b8c8f10",
-      "selfTested": {
-        "head": "e6e5ae37c7784a0575715f76ea52c2ef2b8c8f10",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/78241#issuecomment-8286887393"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "e6e5ae37c7784a0575715f76ea52c2ef2b8c8f10"
-      },
-      "status": "pending",
-      "dependentDrafts": 2,
+      "status": "approved",
+      "dependentDrafts": 5,
       "waitingFor": []
     },
     {
       "number": 69016,
       "title": "positive values and signs of central cocharacters",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/69016",
-      "head": "0de8b2dfcb6a59a3383b8197fdae5a15818f2199",
-      "status": "conflict",
+      "head": "b9c5e13f73ac1562a0c71ac9f6a9b9dfd3416d8a",
+      "status": "queued",
       "dependentDrafts": 3,
+      "waitingFor": []
+    },
+    {
+      "number": 76705,
+      "title": "Realize the absolute based root datum and its Galois action",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76705",
+      "head": "d3e203179090ad253060ff8446fa0132bd10ae82",
+      "selfTested": {
+        "head": "d3e203179090ad253060ff8446fa0132bd10ae82",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76705#issuecomment-8247329230"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "d3e203179090ad253060ff8446fa0132bd10ae82"
+      },
+      "status": "pending",
+      "dependentDrafts": 18,
       "waitingFor": []
     },
     {
@@ -364,24 +319,6 @@
         72374,
         67937
       ]
-    },
-    {
-      "number": 76705,
-      "title": "Realize the absolute based root datum and its Galois action",
-      "url": "https://github.com/TauCetiProject/TauCeti/pull/76705",
-      "head": "0f53629645c77469a8eb460269120c4509217dd5",
-      "selfTested": {
-        "head": "0f53629645c77469a8eb460269120c4509217dd5",
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76705#issuecomment-8247329230"
-      },
-      "localCI": {
-        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "0f53629645c77469a8eb460269120c4509217dd5"
-      },
-      "status": "revision",
-      "dependentDrafts": 18,
-      "waitingFor": []
     },
     {
       "number": 67937,
@@ -399,6 +336,24 @@
       },
       "status": "revision",
       "dependentDrafts": 9,
+      "waitingFor": []
+    },
+    {
+      "number": 76389,
+      "title": "test semilinear identities on points of a split maximal torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76389",
+      "head": "7f5b0f60bb956b4822b44b5863b956808d32c315",
+      "selfTested": {
+        "head": "7f5b0f60bb956b4822b44b5863b956808d32c315",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76389#issuecomment-8239555215"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "7f5b0f60bb956b4822b44b5863b956808d32c315"
+      },
+      "status": "revision",
+      "dependentDrafts": 8,
       "waitingFor": []
     },
     {
@@ -456,21 +411,93 @@
       "waitingFor": []
     },
     {
+      "number": 73843,
+      "title": "the valuation cocharacter of an unramified torus",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/73843",
+      "head": "0c53b8a1b88c7770fe2ac8f70e8733742264d3c2",
+      "selfTested": {
+        "head": "0c53b8a1b88c7770fe2ac8f70e8733742264d3c2",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/73843#issuecomment-8294870366"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "0c53b8a1b88c7770fe2ac8f70e8733742264d3c2"
+      },
+      "status": "revision",
+      "dependentDrafts": 4,
+      "waitingFor": []
+    },
+    {
+      "number": 76900,
+      "title": "the positive square root of the absolute adjoint determinant",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/76900",
+      "head": "8d7476b39ec5822473b668b2af3c82095e3c7e39",
+      "selfTested": {
+        "head": "8d7476b39ec5822473b668b2af3c82095e3c7e39",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/76900#issuecomment-8294952258"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "8d7476b39ec5822473b668b2af3c82095e3c7e39"
+      },
+      "status": "revision",
+      "dependentDrafts": 4,
+      "waitingFor": []
+    },
+    {
       "number": 77428,
       "title": "choose Borel representatives for the unramified Satake test",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/77428",
-      "head": "e4d85843100ba258ee1714316e59b391c807f51a",
+      "head": "584c0d88a0e4768e53ac173eb4466015437b8b56",
       "selfTested": {
-        "head": "e4d85843100ba258ee1714316e59b391c807f51a",
+        "head": "584c0d88a0e4768e53ac173eb4466015437b8b56",
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/77428#issuecomment-8287787278"
       },
       "localCI": {
         "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
-        "head": "e4d85843100ba258ee1714316e59b391c807f51a"
+        "head": "584c0d88a0e4768e53ac173eb4466015437b8b56"
       },
       "status": "revision",
       "dependentDrafts": 4,
+      "waitingFor": []
+    },
+    {
+      "number": 68195,
+      "title": "real radical characters and the action of central signs",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/68195",
+      "head": "713ac40d6063ac7650ff184b9da29c64bdd9d251",
+      "selfTested": {
+        "head": "713ac40d6063ac7650ff184b9da29c64bdd9d251",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/68195#issuecomment-8238021006"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "713ac40d6063ac7650ff184b9da29c64bdd9d251"
+      },
+      "status": "revision",
+      "dependentDrafts": 3,
+      "waitingFor": []
+    },
+    {
+      "number": 74331,
+      "title": "essentially square-integrable globalizations of compact-finite modules",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/74331",
+      "head": "94fafb845b0ececb5ebb27e68edad26266887e29",
+      "selfTested": {
+        "head": "94fafb845b0ececb5ebb27e68edad26266887e29",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/74331#issuecomment-8295440019"
+      },
+      "localCI": {
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "94fafb845b0ececb5ebb27e68edad26266887e29"
+      },
+      "status": "revision",
+      "dependentDrafts": 3,
       "waitingFor": []
     },
     {
@@ -495,15 +522,15 @@
       "number": 69650,
       "title": "characterize actions factoring through a finite Galois level",
       "url": "https://github.com/TauCetiProject/TauCeti/pull/69650",
-      "head": "72b2c5286a6574c8d1a56e162f651440b8cc2814",
+      "head": "567c4ebe44821945dbf5f56ba66df75ca6e3c4c0",
       "selfTested": {
-        "head": "72b2c5286a6574c8d1a56e162f651440b8cc2814",
-        "base": "13666476219fa64669236471f7eee9801bf018c9",
+        "head": "567c4ebe44821945dbf5f56ba66df75ca6e3c4c0",
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
         "confirmation": "https://github.com/TauCetiProject/TauCeti/pull/69650#issuecomment-8192044462"
       },
       "localCI": {
-        "base": "13666476219fa64669236471f7eee9801bf018c9",
-        "head": "72b2c5286a6574c8d1a56e162f651440b8cc2814"
+        "base": "390dc8c59edece4d42cf9ae8e2f84dad640013c3",
+        "head": "567c4ebe44821945dbf5f56ba66df75ca6e3c4c0"
       },
       "status": "revision",
       "dependentDrafts": 0,
@@ -1827,9 +1854,9 @@
     }
   ],
   "selfTested": {
-    "total": 33,
+    "total": 36,
     "merged": 12,
-    "open": 21,
+    "open": 24,
     "staging": 9
   },
   "trackerScope": "reciprocity",
@@ -1851,7 +1878,7 @@
         "kind": "review",
         "policy": "All the code is written. We need reviewers of existing Tau Ceti PRs. Do not start new implementations.",
         "workerScope": [
-          70280
+          78241
         ],
         "guide": "https://kbuzzard.github.io/TauCeti/#worker"
       },
