@@ -1,6 +1,6 @@
 Stating reciprocity and functoriality for global fields
 https://kbuzzard.github.io/TauCeti/
-Snapshot 2027-01-02T09:09:54Z · Tau Ceti main 16d634309de641b138e0d1edf56c20e1435d608a
+Snapshot 2027-01-02T09:39:22Z · Tau Ceti main 16d634309de641b138e0d1edf56c20e1435d608a
 
 Three accepted roadmap contributions. Choose one of the three routes below.
 The PR counts, dependencies, statement and review command refer only to route 1.
